@@ -132,3 +132,13 @@
           target: uk/2026-04/10/01
         - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-11-29.m4a
           target: uk/2026-04/10/02
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-11-30.m4a
+          target: uk/2026-04/10/03
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-12-01.m4a
+          target: uk/2026-04/10/04
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-12-02.m4a
+          target: uk/2026-04/10/05
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-12-03.m4a
+          target: uk/2026-04/10/06
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2026-04/2026-12-04.m4a
+          target: uk/2026-04/10/07
