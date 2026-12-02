@@ -1,3 +1,5 @@
+yt-dlp "https://www.youtube.com/watch?v=bmC3zDhVGXY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ilo/ilo-2026-04-09.mp4"
+
 yt-dlp "https://www.youtube.com/watch?v=J8edG-1UVIA" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "en/af/en-af-2026-04-09.mp4"
 
 yt-dlp "https://www.youtube.com/watch?v=RuOkfsWeWNY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "en/af/en-af-2026-04-10.mp4"
@@ -11,3 +13,7 @@ yt-dlp "https://www.youtube.com/watch?v=LlhtFodDmKA" -S vcodec:h264,res:1080,aco
 yt-dlp "https://www.youtube.com/watch?v=A_aNZeIJ6Qw" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ru/bul/ru-bul-2026-04-10.mp4"
 
 yt-dlp "https://www.youtube.com/watch?v=OhKlgCA42rw" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "hr/hr-2026-04-10.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=yUVxQ9rQrqQ" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ilo/ilo-2026-04-10.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=xJHCt0_Kna0" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pl/pl-2026-04-10.mp4"
