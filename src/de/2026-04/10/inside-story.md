@@ -9,7 +9,7 @@ _Nach: Encyclopedia of Seventh-day Adventists_
 
 Elsa Luukkanen wurde am 20. Mai 1916 in Sortavala, Finnland, geboren und wuchs in ärmlichen Verhältnissen auf. Mit 16 ließ sie sich taufen, nachdem sie an adventistischen Erweckungsversammlungen teilgenommen hatte – eine Entscheidung, die ihr aufgrund ihrer Sabbatheiligung zeitweise das Zuhause und den Arbeitsplatz kostete.
 
-Mit 17 führte Elsa zum ersten Mal jemanden zu Christus. Mit 19 hielt sie bereits Predigten. Ihren ersten großen Vortragsauftrag erhielt sie während eines Oster besuchs in Laukaa, wo die Einheimischen sie als Rednerin für den Karfreitag ankündigten.
+Mit 17 führte Elsa zum ersten Mal jemanden zu Christus. Mit 19 hielt sie bereits Predigten. Ihren ersten großen Vortragsauftrag erhielt sie während eines Osterbesuchs in Laukaa, wo die Einheimischen sie als Rednerin für den Karfreitag ankündigten.
 
 Durch die Unterstützung eines Gemeindemitglieds konnte Elsa die adventistische Missionsschule in Toivonlinna besuchen. Anschließend arbeitete sie als Buchevangelistin und Bibelarbeiterin. Als der Zweite Weltkrieg ausbrach und die Männer zum Militärdienst einberufen wurden, verbreiteten Elsa und ihre Mitstreiterin Aino Varma Lehtoluoto das Evangelium in ganz Finnland und hielten Evangelisationsveranstaltungen in Städten wie Joensuu, Pieksämäki und Varkaus ab.
 
