@@ -5,21 +5,15 @@ date:  27/11/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: 1 John 4:1
 
 Study Focus: Dan. 10:7–19, Deut. 13:1–5, Isa. 8:20, John 11:25, Acts 15:36–39, Jer. 28:9, 15–17.
 
 **Introduction**
 
-Introduction
-
 Testing the prophets is a biblical mandate and ensures that those who claim to speak for God align with His truth. In 1 John 4:1, believers are urged to “test the spirits to see whether they are from God” (ESV), recognizing that false prophets can arise. Similarly, 1 Thessalonians 5:20, 21 instructs Christians not to despise prophecies but to “test everything” and “hold fast what is good” (ESV). These passages highlight discernment and emphasize that prophets must be evaluated based on their faithfulness to Scripture, the fruit of their ministry, and the evidence of their divine calling. This standard applies to biblical prophets and those such as Ellen G. White, who claim to have a prophetic gift and, as such, require careful and prayerful examination. Beyond the four basic tests—alignment with Scripture, Christ-centered testimony, fulfilled predictions, and life/ministry fruits—several other tests can be applied to verify the prophetic gift.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Prophets need to be evaluated according to four basic principles in Scripture.
 
@@ -54,8 +48,6 @@ Edification and Spiritual Benefit: One of the strongest confirmations of Ellen G
 For Further Study: See Denton E. Rebok, Believe His Prophets (Washington, DC: Review and Herald Publishing Association, 1956), chapters 7–9, for additional evidence beyond the eight tests above for Ellen White’s prophetic authenticity, https://egwwritings.org/read?panels=p654.582&index=0.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

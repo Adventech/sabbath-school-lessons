@@ -5,21 +5,15 @@ date:  09/10/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Isaiah 6:8
 
 Study Focus: Gen. 15:6, Gal. 3:6–9, 1 Kings 18:19–39, Isaiah 53, Dan. 2:44–48, Mark 1:2–5, Matt. 11:1–5.
 
 **Introduction**
 
-Introduction
-
 A biblical prophet’s call is a divine summons in which God directly appoints an individual to speak on His behalf, often through a revelatory experience such as a vision, dream, or audible voice. This call typically involves a commission to proclaim God’s message, to confront sin, and to guide His people, sometimes at great personal cost, as seen in the lives of such prophets as Moses, Isaiah, and Jeremiah. This week’s lesson focuses on the prophetic call in various historical settings and how the prophets’ messages generally addressed the themes of judgment, salvation, and restoration. The discussion culminates in Ellen G. White’s calling as a manifestation of God’s desire to continue communicating with His people in a sinful world.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. God chose prophets to be His spokespersons.
 
@@ -50,8 +44,6 @@ Ellen called this her “first vision,” as her heavenly transports became a re
 For Further Study: See Zoltán Szalos-Farkas, The Rise and Development of Seventh-day Adventist Spirituality: The Impact of the Charismatic Guidance of Ellen G. White, Doctoral Dissertation Series (Cernica, Romania: Editura Institutului Teologic Adventist, 2005), vol. 1, pp. 56–61.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

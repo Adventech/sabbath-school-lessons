@@ -5,23 +5,17 @@ date:  04/12/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Hebrews 4:12
 
 Study Focus: Exod. 4:10–16, Luke 8:22–25, John 3:1–10, Acts 16:25–34, 1 Cor. 5:1–5, Luke 7:28.
 
 **Introduction**
 
-Introduction
-
 Prophetic authority in Scripture is grounded in God’s direct revelation, with biblical prophets serving as His messengers to communicate His will. Hebrews 4:12 affirms the power and finality of Scripture, declaring that “the word of God is living and active, sharper than any two-edged sword” (ESV), penetrating the heart and judging thoughts and intentions. This verse underscores the unique and powerful nature of the biblical canon, which stands as God’s definitive revelation, and that guides faith and doctrine for all generations.
 
 Ellen G. White’s prophetic role must be understood in light of this final authority. As postcanonical works, her writings do not add to, or replace, Scripture, but serve to uplift and apply its principles. As other noncanonical prophets throughout history, her role is one of exhortation, encouragement, and guidance for the church, always pointing back to the supreme authority of the Bible. This very important lesson will help your students clarify the proper relationship of Ellen G. White’s writings to the final authority of Scripture.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. The biblical canon is the collection of books (Genesis to Revelation) that are divinely inspired and, therefore, authoritative and normative for the Christian faith.
 
@@ -58,8 +52,6 @@ The following statement best captures Ellen G. White’s attitude and theologica
 For Further Study: See Jud Lake, Ellen White Under Fire, for more on the pioneers’ position on the final authority of Scripture (pp. 132–143) and the relationship of Ellen G. White’s writings to the biblical canon in terms of their scope and function (pp. 151–162).
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

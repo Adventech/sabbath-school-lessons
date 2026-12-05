@@ -5,21 +5,15 @@ date:  20/11/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Luke 24:27
 
 Study Focus: Matt. 5:17–48; 1 Cor. 16:20; Matt. 4:1–11; Luke 10:25–28; Luke 24:25–27, 44–49.
 
 **Introduction**
 
-Introduction
-
 Interpreting Scripture and the writings of Ellen G. White requires careful attention to context, intent, and the guiding work of the Holy Spirit. In Luke 24:27 (ESV), the word “interpreted” (Greek diermēneuō) means to explain, interpret, or expound, as Jesus did when He clarified the Scriptures to some disciples on the road to Emmaus. This meaning highlights the importance of rightly understanding and conveying God’s messages, rather than imposing upon them our personal assumptions. Likewise, interpreting Ellen G. White’s writings involves examining her words within their historical and literary context, while ensuring they align with the biblical foundation she upheld. This lesson thus appropriately moves from principles of interpreting Scripture to interpreting Ellen G. White’s writings.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. A correct understanding of the Bible requires correct principles of interpretation.
 
@@ -72,8 +66,6 @@ Following these eight principles, readers can approach Ellen G. White’s writin
 For Further Study: George R. Knight, Reading Ellen White: How to Understand and Apply Her Writings (Hagerstown, MD: Review and Herald Publishing Association, 1997); George R. Knight, Ellen White’s World (Hagerstown, MD: Review and Herald Publishing Association, 1998); Denis Fortin and Jerry Moon, eds., The Ellen G. White Encyclopedia, 2nd ed. (Hagerstown, MD: Review and Herald Publishing Association, 2013).
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

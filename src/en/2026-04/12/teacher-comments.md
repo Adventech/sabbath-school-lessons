@@ -5,15 +5,11 @@ date:  18/12/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Joel 2:28, 29
 
 Study Focus: Joel 2:28–32, Acts 2:1–21, Eph. 4:11–14, Rev. 12:17, Rev. 19:10, Acts 2:36–42.
 
 **Introduction**
-
-Introduction
 
 Joel 2:28 promises a special manifestation of the prophetic gift before the coming of the Lord: “ ‘And it shall come to pass afterward that I will pour out My Spirit on all flesh; your sons and your daughters shall prophesy’ ” (NKJV), indicating there will be an intensification of prophetic utterance before the day of the Lord. Revelation 12:17 describes the final remnant on earth as those who “have the testimony of Jesus,” a distinctly Christian prophetic utterance.
 
@@ -22,8 +18,6 @@ Seventh-day Adventists have always believed in the continuance of spiritual gift
 This lesson focuses on the nature of the prophetic gift at the end of time. It provides the teacher an opportunity to guide the class in reflecting on Ellen G. White’s prophetic ministry as a part of fulfilling the end-time promise of the prophetic gift.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. The gift of prophecy and the other spiritual gifts will continue until the second coming of Christ.
 
@@ -58,8 +52,6 @@ A grave danger exists in preaching that omits the blood of Christ, resembling Ca
 For Further Study: On the centrality of Christ to the Seventh-day Adventist message, see Ellen G. White, Evangelism, pp. 184–199.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

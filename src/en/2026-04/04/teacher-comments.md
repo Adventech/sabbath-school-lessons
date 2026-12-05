@@ -5,21 +5,15 @@ date:  23/10/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: 1 Corinthians 12:4–6
 
 Study Focus: Matt. 16:13–16, Eph. 2:20, Rev. 22:6, Luke 2:36–38, Acts 21:9, Eph. 6:10–18.
 
 **Introduction**
 
-Introduction
-
 The theme of this week’s lesson naturally follows that of last week’s but addresses the nature of New Testament prophets, who functioned as Spirit-empowered messengers and who provided guidance, encouragement, and exhortation to the early church. The role of these prophets was to proclaim God’s message, sometimes revealing future events, but primarily strengthen­ing believers and calling them to faithfulness. Unlike Old Testament prophets, whose authority was foundational to Israel’s covenant relationship with God, New Testament prophets operated within the church community, complementing apostolic teaching and pointing to Christ as the ultimate revelation of God’s will. As the New Testament prophets uplifted Christ as the Messiah, so did Ellen G. White.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Jesus was the greatest prophet.
 
@@ -64,8 +58,6 @@ In the aftermath of the 1888 General Conference Session at Minneapolis, Ellen G.
 For Further Study: See Peter M. van Bemmelen, “ ‘The Matchless Charms of Christ’ : Theological Significance of This Phrase in Ellen White’s Writings,” in Daniel Heinz et al., Christ, Salvation, and the Eschaton: Essays in Honor of Hans K. LaRondelle (Berrien Springs, MI: Old Testament Department, Seventh-day Adventist Theological Seminary, 2009), pp. 231–240.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 
