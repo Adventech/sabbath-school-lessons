@@ -5,21 +5,15 @@ date:  13/11/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: 1 Corinthians 10:11
 
 Study Focus: Num. 13:26–30; Jer. 36:20–26; 2 Chron. 36:15, 16; Matt. 23:30–35; 1 Cor. 10:6–12.
 
 **Introduction**
 
-Introduction
-
 So far, the lessons this quarter have focused on the prophet’s reception and transmission of God’s messages. This week’s lesson focuses on how the biblical audience responded to the prophet’s message. Unfortunately, the prophetic message was rejected more often than it was accepted. These accounts were recorded for our admonition and encouragement so that we can learn from, and avoid, the same mistakes. This lesson can help lay a foundation for understanding the acceptance, and rejection, of Ellen G. White’s prophetic ministry.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Biblical prophets were unpopular because their messages were unpopular.
 
@@ -52,8 +46,6 @@ In his above-mentioned book, Uriah Smith responded to Ellen G. White’s critics
 Thus, as the biblical prophets before her, Ellen G. White experienced her share of personal attacks and the rejection of her prophetic ministry. But her legacy has remained resilient, then as well as now!
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

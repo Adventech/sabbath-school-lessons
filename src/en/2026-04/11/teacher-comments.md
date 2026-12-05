@@ -5,23 +5,17 @@ date:  11/12/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Amos 3:7
 
 Study Focus: 2 Pet. 2:5; Judg. 4:4–16; 1 Kings 18:21, 38, 39; Isa. 59:1–4; Neh. 9:30; Rev. 1:1–3.
 
 **Introduction**
 
-Introduction
-
 Throughout history, God has raised prophets at crucial moments to reveal His will and guide His people. Amos 3:7 affirms, “Surely the Lord God does nothing, unless He reveals His secret to His servants the prophets” (NKJV), emphasizing that divine revelation often precedes significant events. Whether warning of impending judgment, calling for repentance, or providing encouragement in times of crisis, prophets have played a vital role in shaping the spiritual course of God’s people. Their messages were not self-derived but divinely inspired, ensuring that God’s purposes were clearly communicated when His people needed them most.
 
 This lesson examines how prophetic voices emerge in pivotal moments of history and the principles by which they are tested. While Scripture stands as the final authority, God has continued to provide prophetic guidance to His people, including through Ellen G. White. Her writings, as those of past prophets, appeared at a defining moment in history, offering clarity, correction, and encouragement to God’s Advent people. Understanding the role of prophetic manifestation in critical times helps us appreciate how God leads His people while keeping Scripture as our ultimate standard of truth.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. God intervened at crucial points in salvation history through His prophets.
 
@@ -58,8 +52,6 @@ Trinity Crisis: At the turn of the century, The Desire of Ages (1898) especially
 For Further Study: For details on Ellen G. White’s impact on the crucial periods of doctrinal clarification, health emphasis, education, and publication, see Herbert Douglass, Messenger of the Lord (Nampa, ID: Pacific Press Publishing Association, 1998), pp. 256–369; also available at https://egwwritings.org/read?panels=p656.2317(656.2320)&index=0.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

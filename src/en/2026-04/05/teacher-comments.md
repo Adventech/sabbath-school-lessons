@@ -5,21 +5,15 @@ date:  30/10/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Revelation 1:1, 2
 
 Study Focus: Heb. 1:1, 2; 2 Tim. 3:15–17; 2 Pet. 1:18–21; Exod. 17:14; Rev. 1:19; Ezek. 4:1–8.
 
 **Introduction**
 
-Introduction
-
 This week’s lesson focuses on how God communicated to the prophets and how this communication resulted in the variety of writings that we see in the Bible. Since the Fall, as the first lesson pointed out, humans have lost direct access to God. Through revelation-inspiration, however, God connected with fallen humanity and communicated His will through the prophets and other contributors to the Bible. Scripture testifies to both revelation and inspiration in the biblical writers and should be the starting place for understanding this divine-human process. Ellen G. White understood this process from experience and from her own study of Scripture. The lesson thus moves from Scripture to her own experience of revelation-inspiration.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. General Revelation Versus Special Revelation
 
@@ -76,8 +70,6 @@ Seventh-day Adventists believe that Ellen G. White’s experience of inspiration
 At this point, questions may arise about the relationship between Ellen G. White’s writings and the Bible. If her inspiration was the same as the Bible writers, then aren’t her visions and writings equal to the Bible in every way and, thus, an addition to the canon of Scripture? This issue will be dealt with later, in lesson 10, which deals with prophetic authority. For now, we may point out that, although it is logical to maintain equality of revelation-inspiration experience among the Old Testament, New Testament, and the postcanonical gift of prophecy, the subject of authority and the canon of Scripture are different. While there are no degrees of inspiration, there are degrees of authority, and postcanonical prophets (such as Ellen G. White) do not have the same authority as the biblical canon (this commentary was based on Jud Lake, Ellen White Under Fire: Identifying the Mistakes of Her Critics [Nampa, ID: Pacific Press, 2010], chapter 5, pp. 90–102).
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

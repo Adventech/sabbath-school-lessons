@@ -5,23 +5,17 @@ date:  25/12/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: 2 Timothy 3:16, 17
 
 Study Focus: 1 Cor. 2:2; John 1:1–5; 2 Tim. 4:1–5; Isa. 40:1–5; John 17:20–23; 1 Cor. 1:10–13.
 
 **Introduction**
 
-Introduction
-
 In the conclusion to his dissertation on Ellen G. White, Roy Graham noted that Ellen G. White’s “role and position in Seventh-day Adventism is still central. The intrinsic quality of her work is still evident both in what was accomplished during her lifetime, and in the direction to which she pointed her denomination through her writings. Her concern was to see the development of a conservative, but progressive, non-sectarian, Christian movement which would offer an alternative ecumenical concept—a reconciled people in an international body, united in purpose and service for their world. Their motivation was to be God’s love manifested in Christ and ultimately demonstrated in the parousia and eschaton. Such an eschatology would be their raison d’etre and their universal banner.”—Graham, Ellen White: Co-Founder of the Seventh-day Adventist Church (New York: Peter Lang Publishing Inc., 1985), pp. 429, 430. This final lesson is a good time to reflect on Ellen G. White’s central role and position in the church and how each member relates to her work.
 
 As you see and experience the benefits of the gift of prophecy in Scripture, prepare your class to discuss the blessings of the postbiblical prophetic gift, as manifested in Ellen G. White.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Prophecy in Scripture exalts Christ and leads us deeper into the Bible.
 
@@ -60,8 +54,6 @@ G. Unity in the Church: Finally, Ellen G. White’s writings bring unity to the 
 For Further Study: See Gerhard Pfandl, The Gift of Prophecy: The Role of Ellen White in God’s Remnant Church, pp. 106–114;  see https://egwwritings|.org/read?panels=p13965.704&index=0 for another list of blessings from reading Ellen G. White; see also Roy Graham, Ellen White: Co-Founder of the Seventh-day Adventist Church (New York: Peter Lang Publishing, Inc., 1985), pp. 414–430.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 
