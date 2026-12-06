@@ -5,21 +5,15 @@ date:  02/10/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Hebrews 1:1, 2
 
 Study Focus: Gen. 1:27, 28; Gen. 3:1–8, 14–24; Luke 15:11–32; Exod. 19:16–22; John 10:27–30.
 
 **Introduction**
 
-Introduction
-
 In Genesis 2:4–25, Adam and Eve enjoyed intimate fellowship with God, walking and talking with Him face-to-face. However, after Adam and Eve’s tragic fall into sin disrupted this communion, humanity’s origi­nal parents lost their direct line of communication with the Creator. Yet, God did not abandon His pursuit of humanity. Instead, He established new ways to communicate, mediating His presence through prophets, the Written Word, and, ultimately, His Son, Jesus Christ. This first lesson affirms that, although God’s mode of communication changed after the Fall, His desire to speak with humanity has never ceased. Today, God continues communicating through the Scriptures, where the prophets and apostles bear unified witness to Christ. As a contemporary manifestation of this divine communication, Ellen G. White also points to Christ by affirming the biblical witness.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Adam and Eve enjoyed perfect fellowship with one another and intimate, face-to-face communion with God in the Garden of Eden.
 
@@ -54,8 +48,6 @@ The prophetic gift beyond biblical times will not add anything to the New Testam
 In one of her most moving statements, Ellen White wrote: “All the paternal love which has come down from generation to generation through the channel of human hearts, all the springs of tenderness which have opened in the souls of men, are but as a tiny rill to the boundless ocean when compared with the infinite, exhaustless love of God. Tongue cannot utter it; pen cannot portray it. You may meditate upon it every day of your life; you may search the Scriptures diligently in order to understand it; you may summon every power and capability that God has given you, in the endeavor to comprehend the love and compassion of the heavenly Father; and yet there is an infinity beyond. You may study that love for ages; yet you can never fully comprehend the length and the breadth, the depth and the height, of the love of God in giving His Son to die for the world. Eternity itself can never fully reveal it. Yet as we study the Bible and meditate upon the life of Christ and the plan of redemption, these great themes will open to our understanding more and more.”—Testimonies for the Church, vol. 5, p. 740.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

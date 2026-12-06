@@ -5,21 +5,15 @@ date:  16/10/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: 2 Chronicles 20:20
 
 Study Focus: James 5:17, 18; 1 Kings 19:1–16; 1 Kings 22:1–14; Exod. 15:20; 2 Kings 22:11–14; Jer. 14:1–15.
 
 **Introduction**
 
-Introduction
-
 Last week dealt with the prophetic calling itself; this week’s lesson describes the characteristics of the prophetic gift in the Old Testament as a context for understanding Ellen G. White’s prophetic ministry. The prophetic books of the Old Testament occupy a portion of the Bible roughly equivalent to the entire New Testament. Their messages were timely and significant for their various audiences. There is much we can learn from the experience of the Old Testament prophets in their ministries and how these experiences may help us to understand the prophetic ministry of Ellen G. White.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. Although the prophets experienced an extraordinary gift, they were still human.
 
@@ -62,8 +56,6 @@ Despite her extraordinary gift, Ellen G. White remained deeply aware of her huma
 In both the Old Testament and in Ellen G. White’s experience, the prophetic gift was a profound calling, often accompanied by personal trials and deep humility. Though chosen for an extraordinary task, these messengers remained human, relying on God’s strength to fulfill their divine mission.
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the commentary of this lesson, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 

@@ -5,21 +5,15 @@ date:  06/11/2026
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Romans 15:4
 
 Study Focus: Exod. 17:14; Isa. 13:1; Jer. 36:17, 18; Rom. 16:22; Luke 1:1–4; Jude 14, 15; 2 Cor. 4:7.
 
 **Introduction**
 
-Introduction
-
 This week’s lesson continues the discussion of inspiration and focuses on understanding how the prophets communicated God’s message. Inspiration allowed the biblical writers to express in Scripture what God, in different writing styles and genres, had given them. Human language was the vehicle that God used to speak His word to human beings. Prophets thus used whatever was at their disposal to communicate what God commissioned them to say as precisely as possible. Sometimes this communication involved using literary assistants and borrowing from secular writings to make their point. Discussing these matters will enhance the class’s appreciation of the surprising way in which God incarnated His message so that we could understand it.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 1. The final step in God’s communication with the prophets is the written form in which they express the divine message.
 
@@ -72,8 +66,6 @@ Personal letters were another essential avenue through which Ellen G. White comm
 Her written ministry also extended to books and periodicals, through which she addressed broader audiences. During her lifetime, she produced an extensive body of literature—nearly 24,000 pages of books and more than 4,500 articles. These writings provided doctrinal guidance, spiritual encouragement, and practical counsel, shaping the beliefs and practices of the Seventh-day Adventist Church. Despite the emotional and physical toll, Ellen G. White remained faithful to her calling, often expressing the deep personal burden she felt in delivering difficult messages, yet always committed to her mission of guiding the church according to God’s will (for more detail, see Arthur White, “Delivering the Messages,” in Ellen G. White: Messenger to the Remnant [Washington, D.C.: Review and Herald, 1969], chapter 3, pp. 12–14, https://media4.egwwritings.org/pdf/en_EGWMR.pdf).
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 The following life application questions, drawn from the above commentary, are offered to enrich your class discussion. Choose from among them, and from those in the lesson, the ones that will best engage your class in meaningful reflection.
 
