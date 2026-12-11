@@ -3,13 +3,11 @@ title:  Misijní příběh
 date:  11/12/2026
 ---
 
-_(Text přeložený pomocí automatického překladače)_
-
 #### Démoni a smrt: 1. část
 
 _Misijní redaktor_
 
-Během studia Bible v bytě ve městě Raahe, finském městečku ležícím asi 600 kilometrů severně od hlavního města Helsinek, se Leena náhle obrátila ke svým přátelům Anneli a Timovi.
+Během studia Bible v bytě ve městě Raahe (finském městečku ležícím asi 600 kilometrů severně od hlavního města Helsinek), se Leena náhle obrátila ke svým přátelům Anneli a Timovi.
 
 „Mám špatný pocit,“ řekla. „Pojďme se modlit.“
 
@@ -27,16 +25,16 @@ Později se studenti dozvěděli, že k tomuto útoku došlo přesně v době, k
 
 Anneli prolomila mlčení a přiznala se, že se v minulosti věnovala spiritismu a že ji zlí duchové stále obtěžují. Bůh je však mocnější, dodala. Když po útoku ležela sama v posteli, viděla, jak do jejího pokoje vstoupila zářivá postava a seděla na posteli až do svítání.
 
-Démonické útoky ustaly poté, co byla Anneli pokřtěna a stala se členkou Církve adventistů sedmého dne.
+Útoky démonů ustaly, když byla Anneli pokřtěna v Církvi adventistů sedmého dne.
 
 Bylo to poprvé, co se Timo setkal s velkým sporem mezi Kristem a satanem takto zblízka. A nebylo to naposledy. Timo, který obvykle spal velmi tvrdě, se jedné noci probudil s pocitem, že na něj v temnotě někdo upřeně hledí. Pak uslyšel hlas.
 
-„Nenechávej se křtít,“ řekl ten hlas.
+„Nenechávej se pokřtít,“ řekl ten hlas.
 
-Timo, student softwarového inženýrství, se právě připravoval na křest v Církvi adventistů. Zahleděl se do tmy. Nic neviděl, ale cítil něčí přítomnost. Začal se modlit a přítomnost zmizela.
+Timo, student softwarového inženýrství, se právě připravoval na křest v Církvi adventistů. Zahleděl se do tmy. Nic neviděl, ale cítil něčí přítomnost. Začal se modlit a to něco zmizelo.
 
 Druhý den Leena Timovi řekla, že předešlé noci spáchal někdo blízko jeho domova sebevraždu.
 
 „Víš, v kolik hodin?“ zeptal se Timo.
 
-Věděla to. Bylo to přesně v tu chvíli, kdy se probudil.
+Věděla to. Bylo to přesně v tu dobu, kdy se probudil.
