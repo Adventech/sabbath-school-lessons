@@ -12,7 +12,7 @@ date:   18/12/2026
 **Startfrage:**
 
 -   Meint ihr, dass die Menschen heute noch an etwas wie Prophetie
-    glauben?
+    glauben? (Nostradamus, Astrologie)
 
 **Joel 3,1-5**
 
