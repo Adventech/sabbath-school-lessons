@@ -1,0 +1,20 @@
+---
+  title: "Mari Profeții Apocaliptice"
+  description: "Anul acesta marchează o aniversare specială. Nu este vorba despre întemeierea unei țări, despre sfârșitul unui război sau despre o mare realizare științifică."
+  human_date: "Ianuarie · Februarie · Martie 2027"
+  start_date: "26/12/2026"
+  end_date: "26/03/2027"
+  color_primary: "#7D7D7D"
+  color_primary_dark: "#333333"
+  splash: true
+  credits:
+    - name: Autor
+      value: "Ángel Manuel Rodríguez"
+    - name: Lectură
+      value: "Daniel Brînzan"
+    - name: Redactare și corectură
+      value: "Delia-Mirela Buciuman"
+    - name: Grafică și tehnoredactare
+      value: "Irina Toncu"
+    - name: Copertă
+      value: "Liliana Dincă"
