@@ -21,6 +21,9 @@ jobs:
         with:
           ffmpeg-version: release
           github-token: ${{ github.server_url == 'https://github.com' && github.token || '' }}
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
       - name: Setup yt-dlp
         uses: AnimMouse/setup-yt-dlp@v3
         with:
