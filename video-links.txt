@@ -1,5 +1,61 @@
-yt-dlp "https://www.youtube.com/watch?v=_FJo7LzlJsY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "in/hope/in-hope-2026-04-12.mp4"
+yt-dlp "https://www.youtube.com/watch?v=huMkzozFDmM" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "en/hopess/en-hopess-2026-04-13.mp4"
 
-yt-dlp "https://www.youtube.com/watch?v=Z4RbPsbptA0" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "af/insig/af-insig-2026-04-12.mp4"
+yt-dlp "https://www.youtube.com/watch?v=4HOjDjH0YwI" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "inv/en-2026-04-inv-13.mp4"
 
-yt-dlp "https://www.youtube.com/watch?v=OpoRosMSOeo" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pl/pl-2026-04-12.mp4"
+yt-dlp "https://www.youtube.com/watch?v=DITmyZ8SkGc" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "en/365/365-en-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=Nm80fifa17M" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "iiw/iiw-en-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=hdlMckSqPeI" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "tp/tp-en-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=ePReV6eUKSY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/inv/es-2026-04-inv-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=wVu3kigqncM" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/ee/es-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=N1Q9ASGoibw" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/viva/es-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=Cde9l2PhsWY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/her/es-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=Vb-UT3-5SOM" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/hope/es-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=Vhb0jhmn5VA" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/sum/es-sum-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=hXTVmXfxlmk" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pt/lago/pt-lago-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=gf6j0yrG0w8" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pt/vivo/pt-vivo-inv-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=5zMg0Gh-Abw" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pt/vivo/pt-vivo-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=y-dtSvrt2wc" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "fr/ca/fr-ca-inv-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=jlFKwi8gQz8" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "fr/em/fr-em-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=eJAJ1H0SaKM" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "fr/esj/fr-esj-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=-xttxn04glA" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "fr/ffn/fr-ffn-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=UssfzgFkn2Y" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "it/it-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=rTpGpeWdFvQ" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "it/inv/it-2026-04-inv-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=HQvBglOiPCc" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "cs/cs-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=e9rUJy6yzyg" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "de/jm/de-jm-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=4oGBA1cX20M" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "de/af/de-af-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=92_EkWKzTko" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ru/zau/ru-zau-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=CIBB2ZgqgQw" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ru/cdp/ru-cdp-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=2-ZNtXdB_XY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "uk/uk-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=6YypZhmaZX4" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ta/ta-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=tzLQCtGFVhU" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "zh/hopetv/zh-hopetv-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=QK0zv8WKvd8" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "hr/hr-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=FG4QHXZNmoM" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "hu/hope/hu-hope-2026-04-13.mp4"
+
+yt-dlp "https://www.youtube.com/watch?v=TeK9agadwKg" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ko/dsn/ko-dsn-2026-04-13.mp4"
