@@ -5,8 +5,6 @@ date:  19/03/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Revelation 21:1, 2
 
 Study Focus: Gen. 2:1, 2; Rev. 22:20.
@@ -18,8 +16,6 @@ The plain of Jordan, where Sodom and Gomorrah were situated before they were des
 The Bible promises that one day we shall return to the real Garden of Eden. As we will see in our study this week, this hope and this desire are signified in the Sabbath, which is traditionally saluted by the Jews with the greeting “Shabbat Shalom,” implying the hope for shalōm, the “complete” (shā̀lĕm) peace that is repeated each Sabbath. It is also the same hope that the early Christians expressed in the greeting “Maranatha,” which they repeated each Sabbath.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 The Sabbath Day of Hope. The Sabbath is a day of hope because it is a time that promises the end of evil and because it evokes the lost Garden of Eden.
 
@@ -43,52 +39,31 @@ Incidentally, in the Hebrew language, the present tense does not exist, simply b
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 **Sabbath Sign of Hope:**
 
-Sabbath Sign of Hope:
-
-1.	How should I keep the Sabbath to make it a sign of hope?
-
-2.	Is it enough to “keep” the right day, as a memorial to the seventh day of Creation, or does God expect more of us? And if so, what more does He expect?
-
-3.	What can I do to observe the Sabbath?
-
-4.	How can I honor the Sabbath as a day of hope that commemorates the present joy of life in God’s creation?
-
-5.	How does keeping the Sabbath anticipate God’s kingdom of “complete” peace?
+1. How should I keep the Sabbath to make it a sign of hope?
+2. Is it enough to “keep” the right day, as a memorial to the seventh day of Creation, or does God expect more of us? And if so, what more does He expect?
+3. What can I do to observe the Sabbath?
+4. How can I honor the Sabbath as a day of hope that commemorates the present joy of life in God’s creation?
+5. How does keeping the Sabbath anticipate God’s kingdom of “complete” peace?
 
 **Read Psalm 23:5 and Isaiah 58:13, 14.**
 
-Read Psalm 23:5 and Isaiah 58:13, 14.
-
 Pick one of the following activities to do with your class in preparation for, or in honor of, the Sabbath. Alternately, encourage your class members to engage in one of the activities with their family or friends this week.
 
-1.	Prepare a table and cook a meal to signify your hope in the banquet with God that will take place in heaven.
-
-2.	Arrange a nature walk for Sabbath afternoon with your family and your friends. In your conversations with your family and friends, avoid sad and unpleasant topics.
-
-3.	Hold a vespers program or Bible study in your home on Friday evening as a way of welcoming the Sabbath. When you study, focus on aspects that bring hope, comfort, and peace, rather than on topics that cause sadness or anger. Avoid divisive discussions and find, instead, topics that promote friendship and reconciliation.
+1. Prepare a table and cook a meal to signify your hope in the banquet with God that will take place in heaven.
+2. Arrange a nature walk for Sabbath afternoon with your family and your friends. In your conversations with your family and friends, avoid sad and unpleasant topics.
+3. Hold a vespers program or Bible study in your home on Friday evening as a way of welcoming the Sabbath. When you study, focus on aspects that bring hope, comfort, and peace, rather than on topics that cause sadness or anger. Avoid divisive discussions and find, instead, topics that promote friendship and reconciliation.
 
 **Live the Message of Maranatha.**
 
-Live the Message of Maranatha.
-
 Invite your students to reflect on the following questions as part of their personal devotions in the coming week:
 
-1.	How does my life reflect Christ’s example?
-
-2.	How does my life reflect my hope in His kingdom?
-
-3.	How do my words and my conversations testify to my hope in a kingdom of peace and justice?
-
-4.	In what ways does my hope in the coming of Christ affect my daily work?
-
-5.	How does my hope in the Second Coming affect my relationship with my spouse and my colleagues?
-
-6.	When was the last time I shared my hope in Jesus’ coming with someone outside the church?
+1. How does my life reflect Christ’s example?
+2. How does my life reflect my hope in His kingdom?
+3. How do my words and my conversations testify to my hope in a kingdom of peace and justice?
+4. In what ways does my hope in the coming of Christ affect my daily work?
+5. How does my hope in the Second Coming affect my relationship with my spouse and my colleagues?
+6. When was the last time I shared my hope in Jesus’ coming with someone outside the church?
 
 `Notes`
-
-Notes

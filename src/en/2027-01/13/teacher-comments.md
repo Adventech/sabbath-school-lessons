@@ -5,8 +5,6 @@ date:  26/03/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Isaiah 53:4–6
 
 Study Focus: Isaiah 53; Dan. 12:12, 13; Rev. 14:6.
@@ -19,31 +17,26 @@ Reflecting on the mystery of this act of love and the promise of our future resu
 
 #### Part II: Commentary
 
-Part II: Commentary
-
 The Suffering Servant as a Sacrifice (Isaiah 53)
 
 Isaiah 53 is located at the end of a section of songs in the book of Isaiah (chapters 40–53), often referred to as the “Servant Songs,” because the dominant figure is the “Servant of the Lord.” The word “servant” (ēʹbed) occurs there 20 times. Four songs have generally been recognized, according to the following divisions:
 
 1. Isa. 42:1–9
-
 2. Isa. 49:1–13
-
 3. Isa. 50:4–11
-
 4. Isa. 52:13–53:12
 
 The fourth song, Isaiah 53, which is the longest of the Servant Songs, marks the literary and thematic climax of the songs. The text of the fourth song is divided into five strophes of three verses each and follows a chiastic structure:
 
-A	Exaltation of the Servant (Isa. 52:13–15)
+A Exaltation of the Servant (Isa. 52:13–15)
 
-B	Humiliation of the Servant (Isa. 53:1–3)
+B Humiliation of the Servant (Isa. 53:1–3)
 
-C	Atonement by the Servant (Isa. 53:4–6)
+C Atonement by the Servant (Isa. 53:4–6)
 
-B1	Humiliation of the Servant (Isa. 53:7–9)
+B1 Humiliation of the Servant (Isa. 53:7–9)
 
-A1	Exaltation of the Servant (Isa. 53:10–12)
+A1 Exaltation of the Servant (Isa. 53:10–12)
 
 The central idea of the passage is the suffering and dying of the Servant for atoning purposes. This idea appears in eight out of the twelve verses (Isa. 53:4–8 and Isa. 53:10–12). It is also intensified in the central section (Isa. 53:4–6) and described with terms and motifs directly borrowed from the Levitical world.
 
@@ -73,40 +66,23 @@ The book of Daniel describes the impact of the hope of the resurrection (Dan. 12
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Instructions: Discuss the questions below with your class.
 
 **I. The Response of Gratitude**
 
-I. The Response of Gratitude
-
-1.	Why, and how, will you be grateful to Christ for His sacrifice?
-
-2.	Read 1 John 1:9, 10. In what way does the awareness of our sinful nature impact our gratitude toward Christ?
-
-3.	Can those who truly think they are sinless thank God for His forgiveness? Why, or why not?
-
-4.	Read 1 John 2:1, 2. Ask God to help you in your personal struggle with sin “that you may not sin.” Pray also that God will forgive you, thanks to Christ your Advocate. How do you explain this tension between victory and forgiveness in the two petitions?
-
-5.	Read 2 Corinthians 5:18–21 and Matthew 6:12. Read also Genesis 33:10 and Genesis 32:30. What experience with God led Jacob to reconcile with his brother?
-
-6.	How do you testify to the fact that God has forgiven you, thus transforming you into an “ambassador for Christ”?
+1. Why, and how, will you be grateful to Christ for His sacrifice?
+2. Read 1 John 1:9, 10. In what way does the awareness of our sinful nature impact our gratitude toward Christ?
+3. Can those who truly think they are sinless thank God for His forgiveness? Why, or why not?
+4. Read 1 John 2:1, 2. Ask God to help you in your personal struggle with sin “that you may not sin.” Pray also that God will forgive you, thanks to Christ your Advocate. How do you explain this tension between victory and forgiveness in the two petitions?
+5. Read 2 Corinthians 5:18–21 and Matthew 6:12. Read also Genesis 33:10 and Genesis 32:30. What experience with God led Jacob to reconcile with his brother?
+6. How do you testify to the fact that God has forgiven you, thus transforming you into an “ambassador for Christ”?
 
 **II. The Response of Joy**
 
-II. The Response of Joy
-
-1.	How, and why, will you be joyful in Christ?
-
-2.	How do you testify to God’s act of salvation in your life?
-
-3.	What can you point to in your life that demonstrates that God has freed you from the bondage of sin and given you a life of righteousness?
-
-4.	Read Genesis 50:20 and Daniel 12:1–3; Proverbs 25:21, 22 and Romans 12:20. Why does the act of turning your enemy into a friend qualify as a testimony to God’s act of redemption in your life?
-
-5.	Ask class members to recall episodes in their past when God transformed evil into good. Invite a volunteer to share an episode with the class.
+1. How, and why, will you be joyful in Christ?
+2. How do you testify to God’s act of salvation in your life?
+3. What can you point to in your life that demonstrates that God has freed you from the bondage of sin and given you a life of righteousness?
+4. Read Genesis 50:20 and Daniel 12:1–3; Proverbs 25:21, 22 and Romans 12:20. Why does the act of turning your enemy into a friend qualify as a testimony to God’s act of redemption in your life?
+5. Ask class members to recall episodes in their past when God transformed evil into good. Invite a volunteer to share an episode with the class.
 
 `Notes`
-
-Notes

@@ -5,8 +5,6 @@ date:  05/02/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Daniel 8:13, 14
 
 Study Focus: Leviticus 16; Isa. 65:18, 19; Dan. 9:24–27.
@@ -18,8 +16,6 @@ This phase of judgment, with its twofold purpose, is called “the investigative
 The fulfillment of this “atonement” will not happen instantly. The perfect form of the verb nitṣdaq, “cleansed” (Dan. 8:14), denotes lasting duration, suggesting that this judgment will be thorough. The parallel vision of Daniel 7 reveals that this heavenly event will begin at the time of the end and finish sometime shortly before the coming of the Son of man. Our lesson this week will focus on the significance of this event in connection with the event of the cross.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 What is the historical significance of both the 70-weeks prophecy and the 2,300 evenings-mornings prophecy? And what new thing does the event of the eschatological judgment bring to ensure the forgiveness of our sins? Did not Christ finish His job of forgiveness and atonement at the cross (see John 19:30)?
 
@@ -43,8 +39,6 @@ By the same token, without the atoning sacrifice of Christ, the eschatological d
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Read the practical applications about love and justice below with your class. Then discuss the questions that follow.
 
 Love Without Justice
@@ -55,17 +49,15 @@ Do you think that this man was convinced of your love? Discuss.
 
 Education. You behave with your child as if he were always right. You give him whatever he wants and asks for. You defend him before his teacher, who complains about his bad behavior in class. You never punish him when he does anything wrong.
 
-1.	Is this approach to education right? Why, or why not?
-
-2.	What is the correct approach?
+1. Is this approach to education right? Why, or why not?
+2. What is the correct approach?
 
 Justice Without Love
 
 Charity.
 
-1.	If you give food to the person who is hungry but you do not love him, is your gift enough to trigger love in his heart? Explain.
-
-2.	Should those who help others, such as missionaries, expect to receive love from those they have helped? Discuss.
+1. If you give food to the person who is hungry but you do not love him, is your gift enough to trigger love in his heart? Explain.
+2. Should those who help others, such as missionaries, expect to receive love from those they have helped? Discuss.
 
 Education. You correct your child, and punish him when he does something wrong, but you never hug him or show him any affection. You never give him nice things because you think this could spoil him, or you feel that he has not earned such gifts.
 
@@ -76,5 +68,3 @@ Justice With Love
 What should have been the right approach of love with justice toward the homeless man? Toward the child?
 
 `Notes`
-
-Notes

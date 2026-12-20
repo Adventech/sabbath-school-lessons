@@ -5,8 +5,6 @@ date:  19/02/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Revelation 12:17
 
 Study Focus: Revelation 12.
@@ -16,8 +14,6 @@ During his exile on Patmos, the apostle John is given a vision of the divine san
 The woman is a significant symbol in the conjugal metaphor prevalent in biblical culture. The woman represents God’s people and conveys the idea of the bride, God’s beloved. The Song of Songs and the prophets testify to this love affair between God and His people. The woman also conveys the idea of the promise of life and Messianic salvation. We see this idea echoed in the name of the first woman, Eve, ḥawwāh, a name that derives from the word ḥayyîm, “living.” The meaning of Eve’s name is a prophetic allusion to the Messianic prophecy in Genesis 3:15, which initiates the great conflict in heaven and on earth between the serpent and the Messianic Child.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 Tension in Heaven. The problem of evil is not limited to the human sphere. Evil is a cosmic problem. The prophets Isaiah and Ezekiel testify of this ancient conflict, which first broke out in heaven (Isa. 14:12–15; Ezek. 28:14–18). The prophetic texts do not provide any particular cause or context to explain what happened then. The irruption of evil is irrational. This event was so unexpected and astonishing that the prophet Isaiah introduces his remark, concerning this irruption, with an interjection, which he repeats twice: “How . . . !” “How . . . !” (Isa. 14:12). These repe­titions of the word “how” refer to an obscure thought, which erupted from out of nowhere in the heart of Lucifer, whose name meant “light.” Thus, paradoxically—aberrantly—darkness rose out of light.
 
@@ -41,21 +37,15 @@ The end-time truth that is proclaimed will collapse the artificial distinction b
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Discuss the following questions with your class.
 
 Evil Is Real (read Rev. 12:12).
 
-1.	When Jacques traveled in Africa, he met with many people who spoke about the devil as a frightening reality. For John, the author of Revelation, Satan is the one who “deceives the whole world” (Rev. 12:9, NKJV). But in our secular culture, the devil is not deemed real. He is often relegated to the status of myth or ridiculous superstition. How do you share the truth about evil with people who do not believe in a literal devil?
-
-2.	Think of an incident in your life in which you were the victim of deception. How did you feel when you learned you had been duped?
-
-3.	In this age of fake news, we can no longer assume that what we are watching or reading is always real. For many people, evil does not exist. How does this way of thinking lend itself to deception?
-
-4.	What are the ethical implications of the refusal to face the reality of evil?
-
-5.	Give examples of people who committed murder because they had lost a sense of evil.
+1. When Jacques traveled in Africa, he met with many people who spoke about the devil as a frightening reality. For John, the author of Revelation, Satan is the one who “deceives the whole world” (Rev. 12:9, NKJV). But in our secular culture, the devil is not deemed real. He is often relegated to the status of myth or ridiculous superstition. How do you share the truth about evil with people who do not believe in a literal devil?
+2. Think of an incident in your life in which you were the victim of deception. How did you feel when you learned you had been duped?
+3. In this age of fake news, we can no longer assume that what we are watching or reading is always real. For many people, evil does not exist. How does this way of thinking lend itself to deception?
+4. What are the ethical implications of the refusal to face the reality of evil?
+5. Give examples of people who committed murder because they had lost a sense of evil.
 
 The Tension of Truth (read Eccles. 7:18).
 

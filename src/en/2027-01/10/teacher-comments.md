@@ -5,8 +5,6 @@ date:  05/03/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Revelation 13:11–18
 
 Study Focus: Rev. 13:15.
@@ -18,8 +16,6 @@ The beast from the land is fundamentally different from the beast from the sea. 
 In this lesson, we will endeavor to unveil the identity of the lamblike beast and to discern the events and characteristics associated with it.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 The Power of the Land Beast in Revelation 13. The land beast that arrives on the scene does not overtly receive any worship, as does the sea beast. However, the land beast interacts with the dragon and the sea beast so much so that it speaks like a dragon, which means its words resonate with the same ideals as the dragon’s. The land beast also promotes the worship of the sea beast (Rev. 13:12, 15).
 
@@ -39,8 +35,6 @@ The Mark of the Beast. The mark of the beast is received in the right hand or in
 
 **The Number of His Name (Rev. 13:18)**
 
-The Number of His Name (Rev. 13:18)
-
 In Revelation 15:2, we are presented with an arresting spectacle: John sees “as it were a sea of glass mingled with fire.” There, on that fiery glass sea, stand those who have gained a fourfold victory “over the beast, and over his image, and over his mark, and over the number of his name.” Whatever form the victory over these four affiliations with the sea beast ultimately takes, we can be certain of one thing. The meaning of the beast’s mysterious number must be capable of being deduced by those standing on the sea of glass, else they, the 144,000, could not have triumphed over it. This certainty is reinforced in Revelation 13:18, in which those with understanding are urged to “count the number of the beast.” The imperative to count discloses the method by which the number can be reckoned and affirms the certainty that its identity can be successfully computed—indeed, we are encouraged to do so. The verb “to count” means to determine or calculate by mathematical means. Calculating the number of a name through letter-number equivalence is called gematria.
 
 John further reveals that the number of the beast’s name is “the number of a man” (Rev. 13:18). Elsewhere, Scripture identifies this man as “that man of sin” (2 Thess. 2:3). This designation points to the papal power, symbolized by the sea beast, whose blasphemous name on his seven heads, in turn, signifies a divine title he claims for himself, a title whose component letters have a numerical value of 666.
@@ -59,26 +53,16 @@ So, the title Vicarius Filii Dei has been used to support papal claims to both e
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 **The USA and the Land Beast**
 
-The USA and the Land Beast
-
-1.	Because the land beast is a symbol for the United States of America, how should Seventh-day Adventist Americans relate to that ­prophecy?
-
-2.	What is the danger of nationalist thinking in this particular context?
-
-3.	How should we proclaim this relatively unpopular prophecy?
+1. Because the land beast is a symbol for the United States of America, how should Seventh-day Adventist Americans relate to that ­prophecy?
+2. What is the danger of nationalist thinking in this particular context?
+3. How should we proclaim this relatively unpopular prophecy?
 
 **Current Events and Prophecy**
 
-Current Events and Prophecy
-
 How should we interpret current events in light of apocalyptic prophecy? Consider, and discuss, how the following guidelines can act as safeguards:
 
-1.	Start with the inspired text, God’s Word.
-
-2.	Avoid speculation and conspiracy theories.
-
-3.	Weigh your personal ideas against the views of other people in the church.
+1. Start with the inspired text, God’s Word.
+2. Avoid speculation and conspiracy theories.
+3. Weigh your personal ideas against the views of other people in the church.

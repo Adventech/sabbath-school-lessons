@@ -5,8 +5,6 @@ date:  29/01/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Isaiah 53:5
 
 Study Focus: Ezra 7:27; Dan. 9:24–27; Luke 4:16–21.
@@ -16,8 +14,6 @@ The first words of Daniel 9 indicate the historical context of this prophecy: �
 Daniel will verify the fulfillment of these prophecies with his own eyes. Thus, his present interest in them is even more intensified. He then consults the book of Jeremiah, in which it is revealed that the Babylonian exile was to last 70 years (Dan. 9:2). The starting point of the 70 years is 605 b.c., the very year of the defeat of Jerusalem (Daniel 1). Now, 68 years have elapsed since that time. The Jewish people still live in Babylonian captivity, and Jerusalem has been in ruins since 586 b.c. Daniel is filled with intense longing for the fulfillment of God’s promises on behalf of His people. So, Daniel prays. In answer to Daniel’s prayer, which is concerned with the fate of the people and the city of Jerusalem (Dan. 9:19), God’s response takes the form of another Messianic prophecy. Known as the 70-weeks prophecy, it will deal with the restoration of God’s people and the rebuilding of their city (Dan. 9:25).
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 Literary Structure. The literary analysis of Daniel 9 reveals that the prophetic word shifts back and forth between two themes, namely, the Messiah on one hand and Jerusalem with its sanctuary on the other. The theme of the Messiah in Daniel 9:25, 26 is regularly related to the word shavu‘a, “week,” which focuses on time; whereas the theme of the city in Daniel 9:25–27 is regularly related to the word kherets, “moat” or “decree,” which focuses on space.
 
@@ -40,11 +36,8 @@ The Starting Point. The book of Ezra tells us that the city of Jerusalem was ind
 The third decree was issued by Artaxerxes I Longimanus. A number of clues, as follows, suggest that it is the decree that is to be used in the prophetic computation in the 70-weeks prophecy of Daniel 9:24–27, as follows:
 
 1. The third decree in Ezra is the last decree and, therefore, the only one that is effective in establishing the starting date of the 70-weeks prophecy.
-
 2. It is noteworthy that the reference to the earthly decree in Ezra is, as in Daniel 9, associated with a reference to God’s decree. The decrees are one and the same. In both passages, for example, the authors use the same word to refer to the decrees from the two different sources. In Daniel, the same Hebrew word, dābār, designates the earthly decree and God’s decree. In Ezra, the same Aramaic word, cem, designates the three kings’ decrees and God’s decree. Furthermore, it is remarkable that the association between God’s decree and the earthly decree is found only regarding the decree of Artaxerxes (Ezra 7:27, 28).
-
 3. The decree of Artaxerxes is the only decree under which the work is completed, as it relates to the reconstruction of the temple, as well as to the restoration of the political and administrative structure of the city of Jerusalem (Ezra 7:25).
-
 4. The decree of Artaxerxes is also the only decree that is followed by a blessing to God (Ezra 7:27, 28).
 
 Furthermore, it is significant that from that time forth, the text shifts from the Aramaic language, the tongue of the exile, to the Hebrew language, the national tongue of Israel.
@@ -57,8 +50,6 @@ To be sure, the Jews of the time of Jesus did not have all the historical and ex
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Two precious lessons may be learned from Daniel’s behavior. The first lesson concerns the domain of intellectual life and is related to Daniel’s humble response to the Word of God. The second lesson concerns the realm of spiritual life and is related to Daniel’s prayer.
 
 The Search of Scriptures. It is interesting that when Daniel received the prophetic revelation of the 2,300 days, in chapter 8, he did not immediately rush into an interpretation. Daniel’s immediate response was to acknowledge that the Word of God was beyond human understanding, for “no one understood it” (Dan. 8:27, NKJV). Actually, the Hebrew phrase ’eyn mebin means, literally, “I did not understand.” Then, in the next chapter, the negative becomes positive: “Daniel understood” (Dan. 9:2, NKJV), referring to the 70-years prophecy of Jeremiah. Daniel begins the process of approaching the revelation of God with humility, acknowledging the difficulty of understanding it. Then Daniel searches the writings of Jeremiah with the passion to understand.
@@ -67,10 +58,7 @@ True or False: The prerequisite for understanding the Scriptures is the humble r
 
 The Supplicating Prayer. After searching the texts, Daniel begs God to forgive and to act on behalf of His people. This supplication, which contains seven explicit prayers, is the longest prayer in the book of Daniel.
 
-1.	Identify the seven parts of Daniel’s prayer in Daniel 9.
-
-2.	Ironically, the angel responds by saying that he had heard Daniel’s prayer “at the beginning” (Dan. 9:23), though he was delayed in answering. Yet, why can it be argued that this prayer, and the subsequent delay of an answer, was necessary for Daniel’s understanding of the vision?
+1. Identify the seven parts of Daniel’s prayer in Daniel 9.
+2. Ironically, the angel responds by saying that he had heard Daniel’s prayer “at the beginning” (Dan. 9:23), though he was delayed in answering. Yet, why can it be argued that this prayer, and the subsequent delay of an answer, was necessary for Daniel’s understanding of the vision?
 
 `Notes`
-
-Notes

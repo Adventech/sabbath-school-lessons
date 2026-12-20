@@ -5,8 +5,6 @@ date:  12/02/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Mathew 24:30
 
 Study Focus: Matt. 24:1–31.
@@ -16,8 +14,6 @@ In chapter 24 of his Gospel, Matthew reports Jesus’ last sermon before His dea
 Thus, in Matthew 24, it is against this false expectation of a glorious coming that Jesus will now draw the true picture of His actual glorious coming. Matthew 24 is all about the coming of the Messiah. In this sermon, Jesus will correct His disciples’ misapprehension of the Messianic event. The Messiah will not only come from heaven, which is not in line with the people’s natural and political hope of an earthly deliverance, but His glorious coming will be associated on earth with somber events. Jesus warns that there will be deception, tribulation, and wars prior to the Second Coming. Jesus’ message is rooted in the ancient Hebrew Scriptures, with a particular focus on the book of Daniel. Jesus promises that only at that final moment of earth’s history will He be able to “gather . . . together” His people in full.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 Destruction of the Temple. The temple of Jerusalem was admired by all the Jews of that time, including Jesus’ disciples, who showed it to Him with pride (Matt. 24:1). The Talmud reports a statement that reflected the awe that the temple inspired among the Jews: “He that never saw the Temple of Herod never saw a fine building” (Baba Bathra 4a). The Jews thought that the city was eternal. So, when the temple was destroyed by the Romans, the event was experienced by the Jews as an eschatological event that was related to the coming of the Messiah, an idea that can be deduced from the 70-weeks prophecy (Dan. 9:24–27). Indeed, to the Jews, the destruction of the temple signaled nothing less than the end of the world.
 
@@ -55,48 +51,37 @@ Immanence of Judgment (Matt. 25:31–46). Only those who ministered to the needs
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Preparation is the main lesson we can learn from Jesus’ parables in Matthew 24, 25. Read these parables with your class and discuss the questions and activities below.
 
 The Fig Tree (Matt. 24:32–35)
 
-1.	What are some of the signs of the times that you can already discern today?
-
-2.	Personal activity: bring examples of the signs of the times from the news, your personal experience, and historical events.
-
-3.	Find biblical texts supporting your choices and discuss their significance in class.
+1. What are some of the signs of the times that you can already discern today?
+2. Personal activity: bring examples of the signs of the times from the news, your personal experience, and historical events.
+3. Find biblical texts supporting your choices and discuss their significance in class.
 
 The Thief (Matt. 24:42–44)
 
-1.	How does Jesus’ parable of the thief apply to your interpretation of biblical prophecies?
-
-2.	What does this parable imply for you practically? That is, based on this parable, what life choices would you make? (For example, would you choose not to marry? Or would you choose to live in the mountains?)
+1. How does Jesus’ parable of the thief apply to your interpretation of biblical prophecies?
+2. What does this parable imply for you practically? That is, based on this parable, what life choices would you make? (For example, would you choose not to marry? Or would you choose to live in the mountains?)
 
 The Evil Servant (Matt. 24:45–51)
 
-1.	Discuss with your class the reasons Jesus could not have come sooner.
-
-2.	To what extent does Jesus’ delay affect how you view the world, and your future?
-
-3.	Would you feel more comfortable investing your money in building a house, in continuing your studies, etc., if you thought that Jesus was coming later, rather than sooner? Explain.
+1. Discuss with your class the reasons Jesus could not have come sooner.
+2. To what extent does Jesus’ delay affect how you view the world, and your future?
+3. Would you feel more comfortable investing your money in building a house, in continuing your studies, etc., if you thought that Jesus was coming later, rather than sooner? Explain.
 
 The Ten Virgins (Matt. 25:1–13)
 
-1.	Compare the description of the virgins with the life of the church and with your personal life.
-
-2.	Do you think that we have enough oil? Why, or why not?
-
-3.	What should we do to ensure our provision of oil?
+1. Compare the description of the virgins with the life of the church and with your personal life.
+2. Do you think that we have enough oil? Why, or why not?
+3. What should we do to ensure our provision of oil?
 
 The Talents (Matt. 25:14–30)
 
-1.	How do you use your personal and “smaller” talents to serve God and hasten the coming of Christ?
-
-2.	Give examples of how your “little” talent has served, or could serve, the cause of the coming of Christ.
+1. How do you use your personal and “smaller” talents to serve God and hasten the coming of Christ?
+2. Give examples of how your “little” talent has served, or could serve, the cause of the coming of Christ.
 
 Immanence of Judgment (Matt. 25:31–46)
 
-1.	Class activity: organize and/or be involved in a project of charity to provide food and clothing to the poor.
-
-2.	In what ways can we practice the spiritual gift of hospitality? Discuss.
+1. Class activity: organize and/or be involved in a project of charity to provide food and clothing to the poor.
+2. In what ways can we practice the spiritual gift of hospitality? Discuss.

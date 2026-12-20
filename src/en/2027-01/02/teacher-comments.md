@@ -5,8 +5,6 @@ date:  08/01/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Daniel 7:27
 
 Study Focus: Daniel 2 and 7.
@@ -18,8 +16,6 @@ Four-Step Progression. The number “four” plays an important role in both Dan
 Focus on the End. The most characteristic feature of Daniel’s prophecy is its emphasis on the end times. Remarkably, the prophet devotes more attention to the time of the end than to all other historical periods put together (Dan. 2:41–45 versus Dan. 2:37–40, and Dan. 7:18–27 versus Dan. 7:17). The eschatological accent of both prophecies invites special attention to the prophetic events of the end.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 A careful examination of Daniel 2:41–45 and Daniel 7:18–27, the biblical passages describing the end of human history, should provide us with important information about the events that constitute that period.
 
@@ -53,36 +49,27 @@ The material of clay, therefore, has a suspect connotation, suggesting that this
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Review Daniel 2 with your class. Then lead class members in a discussion of the questions that follow.
 
 Dynamics of “Iron and Clay”
 
 Ask your class to observe the literary play on the association of “clay” with “iron” in Daniel 2. What does the biblical author intend to suggest through the following literary features:
 
-(a)	Mingling
-
-(b)	Reciprocity
-
-(c)	Wrestling
-
-(d)	Rivalry
-
-(e)	Importance of the clay over the iron
+(a) Mingling
+(b) Reciprocity
+(c) Wrestling
+(d) Rivalry
+(e) Importance of the clay over the iron
 
 Political Application
 
-1.	Discuss and clarify the political and social identity of the powers that are represented by iron and clay. (Remember, iron refers to the political realm, with its secular emphasis on ethics, while clay refers to the religious realm, with its reference to religious values and its reference to God and the church.)
-
-2.	What lessons do you infer from your observations as to how God’s people should behave “politically” regarding these two powers?
+1. Discuss and clarify the political and social identity of the powers that are represented by iron and clay. (Remember, iron refers to the political realm, with its secular emphasis on ethics, while clay refers to the religious realm, with its reference to religious values and its reference to God and the church.)
+2. What lessons do you infer from your observations as to how God’s people should behave “politically” regarding these two powers?
 
 Personal Application
 
 The interaction between the two symbols, iron and clay, suggests lessons that also concern the personal life and character of the Christian Seventh-day Adventist.
 
-1.	Does the denunciation and the identification of the religious power represented by the clay and the little horn, on one hand, and the iron and the beasts, on the other, prevent us, individually and corporately, from falling into their same failures? Discuss.
-
-2.	The little horn and the clay show us what happens when concern for political power and personal interest prevails over faith and hope in God. What are the dangers of this happening in our lives? How can we avoid this trap?
-
-3.	The iron and the fourth beast show us what happens when our concern for social and political values prevails over Bible truth. What are the dangers to our faith when this happens? What steps can we take to avoid this pitfall?
+1. Does the denunciation and the identification of the religious power represented by the clay and the little horn, on one hand, and the iron and the beasts, on the other, prevent us, individually and corporately, from falling into their same failures? Discuss.
+2. The little horn and the clay show us what happens when concern for political power and personal interest prevails over faith and hope in God. What are the dangers of this happening in our lives? How can we avoid this trap?
+3. The iron and the fourth beast show us what happens when our concern for social and political values prevails over Bible truth. What are the dangers to our faith when this happens? What steps can we take to avoid this pitfall?

@@ -5,8 +5,6 @@ date:  12/03/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Revelation 14:7
 
 Study Focus: Rev. 14:1–12.
@@ -19,11 +17,7 @@ In this context, the three angels’ messages have never been so timely. Now, mo
 
 #### Part II: Commentary
 
-Part II: Commentary
-
 **1. The Time of the Message**
-
-1. The Time of the Message
 
 The three angels’ messages concern the time of the end. Specifically, they concern the totality of people living upon the earth to whom these messages are proclaimed. In a special sense, they pertain to God’s people at the time of the end who proclaim these messages. More than any other biblical prophet, Daniel speaks about the end. About half of the occurrences of the word “end” in the Bible appear in his book. When we study Daniel’s prophecies (Daniel 2, 7, 8, 9, 11, 12) that cover the course of human history, the portions devoted to the time of the end always predominate and occupy the most space.
 
@@ -37,13 +31,9 @@ The second message, warning people that “Babylon is fallen” (Rev. 14:8), was
 
 **2. The Voice of the Message**
 
-2. The Voice of the Message
-
 Ellen G. White identifies Seventh-day Adventists as the proclaimers of the three angels’ messages: “In a special sense Seventh-day Adventists have been set in the world as watchmen and light bearers. . . . They have been given a work of the most solemn import—the proclamation of the first, second, and third angels’ messages.”—Testimonies for the Church, vol. 9, p. 19. In another passage, Ellen G. White explains that the name “Seventh-day Adventist” corresponds to the description of “the remnant people of God,” given in the third angel’s message. They are those who “ ‘keep the commandments of God, and the faith of Jesus’ (Rev. 14:12),” which “is the law and the gospel” (see Selected Messages, book 2, p. 385). It is also significant that the name “Seventh-day Adventist” has been legally adopted on the basis of this line of reasoning, concerning the third angel (see The Review and Herald, Oct. 8, 1861, pp. 148, 151).
 
 **3. The Meaning of the Message**
-
-3. The Meaning of the Message
 
 It is not enough to understand, and repeat, that the three angels’ messages are the message of the Seventh-day Adventist Church for the end times. It is equally critical and important to understand the meaning of these messages, lest we preach something else under this label. The message of the three angels, in Revelation 14, is quite specific: it concerns the eschatological event of the day of atonement. This understanding is established and based on the two central texts of Daniel and Revelation. The day of atonement is indicated by the parallel between the prophecies of Daniel 7 and 8, which include the day of atonement and the prophecies of Revelation 13 and 14, which include the three angels’ messages.
 
@@ -51,15 +41,11 @@ The day of atonement also is indicated by the content of the three angels’ mes
 
 **4. The Centrality of the Message**
 
-4. The Centrality of the Message
-
 The structure of Daniel 8 suggests that verse 14 is the most important verse of the chapter, as it contains the climax of the vision. This line appears at the middle of chapter 8, marking the conclusion of its first part, and is echoed at the end of the chapter, with the unique repetition of the key phrase “evenings and mornings,” marking its conclusion (Dan. 8:26; compare with Dan. 8:14, where “evenings and mornings” is translated as “days”). If one considers that Daniel 8:14 marks the climax of the central part of the book of Daniel, it may be possible to conclude that this line is the heart of the entire book itself and contains its most important revelation. Daniel 8:14 is the only prophecy that is sealed (Dan. 8:26), thus requiring mental effort to bin, or to “understand” (Dan. 8:15, 16; Dan. 9:23; Dan. 12:9, 10). This verse, therefore, deserves particular attention.
 
 The centrality of this text to the doctrine and identity of the Seventh-day Adventist Church is significant. So, it is no accident that the centrality of this prophetic text has been highlighted by a number of Seventh-day Adventist authors who confronted this prophecy at the time of its fulfillment. Thus, in 1853, James White stated: “No subject has greater claims on the attention of the Advent people than the Sanctuary and 2300 days of Dan. viii. This has been considered the most important pillar of our faith” (James White, “The Sanctuary and 2300 Days,” The Review and Herald, March 17, 1853, p. 172).
 
 #### Part III: Life Application
-
-Part III: Life Application
 
 Instructions: Read the applications below with your class. Discuss the significance of each one to us individually, as members, and corporately as a church.
 
@@ -72,5 +58,3 @@ Worship Application: The first angel’s injunction to “worship Him” (Rev. 1
 Theological Application: The three angels’ messages are about the law and the gospel, which means “the commandments of God, and the faith of Jesus” (Rev. 14:12). When you study, preach, or teach, consider what God has to say from both Testaments, which are the two witnesses that stand before the Lord of all the earth (Rev. 11:3–6; also read Zech. 4:3, 11–14).
 
 `Notes`
-
-Notes

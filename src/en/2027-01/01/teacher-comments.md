@@ -5,8 +5,6 @@ date:  01/01/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Daniel 2:28
 
 Study Focus: Dan. 8:16; Matt. 24:15, 16; Dan. 2:41, 44, 45; Dan. 8:27; Luke 24:27.
@@ -18,8 +16,6 @@ The irony is that the word “apocalypse” originates from a biblical term with
 The purpose of this lesson, first and foremost, will be to understand what biblical “apocalyptic prophecy” really means, how it differs from classical prophecy, and what constitutes its literary and theological features. Then we  will provide principles to ensure that we reach a correct interpretation, in line with a given prophecy’s original intention. Finally, in the last stage, we will draw existential lessons from each prophecy and apply them in ways that are relevant and meaningful for our personal lives today.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 Because the Bible is the Word of God, it is a book that will do much more than simply guide us on the right path (Ps. 119:105) and comfort us in times of pain (Isa. 51:12; Ps. 119:50); its words also will inform us about the future course of events, especially end-time events, that will culminate in the ultimate deliverance of God’s people from sin and death. Daniel tells us that only God can reveal the “secrets” of the future, which is hidden from men (Dan. 2:28, NKJV). For only God has the capacity to declare “the end from the beginning” (Isa. 46:10, NKJV; read also verse 9; compare with Isa. 44:7), or what the Bible calls “prophecy.”
 
@@ -61,32 +57,26 @@ Biblical. The danger we must avoid in interpreting apocalyptic prophecy is in fo
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Discuss with your class the ways that apocalyptic prophecies put us in touch with reality, wisdom, and even with culture. Use the questions below to guide your discussion.
 
 In Touch With Both Present and Future Realities
 
 An important element of apocalyptic prophecy concerns its relevance. With this perspective in mind, consider the following three questions:
 
-1.	How does the prophecy in question focus on both the future and on heavenly realities, which often are associated with mystical speculation and fanaticism, as well as with dogmatic, and simplistic, communication?
-
-2.	What is the existential message that is implied in the coming of Christ?
-
-3.	How does the Second Coming affect your present life?
+1. How does the prophecy in question focus on both the future and on heavenly realities, which often are associated with mystical speculation and fanaticism, as well as with dogmatic, and simplistic, communication?
+2. What is the existential message that is implied in the coming of Christ?
+3. How does the Second Coming affect your present life?
 
 In Touch With Wisdom
 
 In the biblical context, apocalyptic visions, which focus on the end and on heavenly realities, are often associated with wisdom, calling for reflection and understanding.
 
-1.	In what ways is Daniel, the prophet of apocalyptic visions and heavenly realities, also a wise man, “gifted in all wisdom, possessing knowledge and quick to understand” (Dan. 1:4, NKJV)?
-
-2.	Discuss with your class the value of learning, knowing, and thinking in relation to the study of apocalyptic prophecy.
+1. In what ways is Daniel, the prophet of apocalyptic visions and heavenly realities, also a wise man, “gifted in all wisdom, possessing knowledge and quick to understand” (Dan. 1:4, NKJV)?
+2. Discuss with your class the value of learning, knowing, and thinking in relation to the study of apocalyptic prophecy.
 
 In Touch With the World Around Us
 
 How interesting that the apocalyptic perspective is particularly popular today, as evidenced in culture, mass media, and science fiction.
 
-1.	Discuss how apocalyptic messages are relevant to our culture today.
-
-2.	Daniel, who was holy, singular, and separate from the world, maintained friendly relationships with people of the world (Dan. 1:9). Discuss the dangers and challenges of living in an insular environment, disconnected from the people of the world.
+1. Discuss how apocalyptic messages are relevant to our culture today.
+2. Daniel, who was holy, singular, and separate from the world, maintained friendly relationships with people of the world (Dan. 1:9). Discuss the dangers and challenges of living in an insular environment, disconnected from the people of the world.

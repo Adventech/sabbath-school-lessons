@@ -5,8 +5,6 @@ date:  15/01/2027
 
 #### Part I: Overview
 
-Part I: Overview
-
 Key Text: Daniel 7:9, 10
 
 Study Focus: Gen. 3:8–19; Dan. 7:9, 10, 13, 22; Dan. 8:14; Eccl. 12:14; Heb. 9:27, 28; Rev. 14:6, 7; Rev. 20:12–15.
@@ -20,8 +18,6 @@ While the day of atonement, which commences in heaven shortly after the time of 
 With these ideas in mind, our study this week will proceed in three steps. We will first consider the place of judgment and creation at the Day of Atonement. We will then discuss the significance of judgment and crea­tion on earth at the time of the end. Finally, we will analyze the function of Christ in both the Cross and the judgment.
 
 #### Part II: Commentary
-
-Part II: Commentary
 
 Judgment and Creation. The Day of Atonement was the only day of the calendar year when the ancient Israelites of biblical times associated judgment with the Creation of the world. It is a feature that is present in the key text of the Day of Atonement in Leviticus 16, located in the exact middle of the Pentateuch, where the Day of Atonement displays a cosmic dimension that concerns judgment and creation. The reference to the totality of evil through the phrases “all their sins,” “all their iniquities,” and “all their transgressions” appears seven times as a leitmotif in the chapter (Lev. 16:16, 21 [3x], 22, 30, 34). The Day of Atonement was the day when all the sins of Israel were atoned for. It was the only day when the totality of Israel and the whole space of the sanctuary, which represented the space of creation (Ps. 78:69; compare with Ps. 134:2, 3), were cleansed (Lev. 16:17, 33, 34). This cleansing symbolized the totality of a new creation. It was the only time sin was symbolically eradicated from the camp; at this time, the goat Azazel, a personification of evil, was banished to the desert by the hand of a fit man (Lev. 16:21). The Day of Atonement enacted the drama of the great controversy and total victory over evil, thus culminating in a new creation.
 
@@ -47,8 +43,6 @@ Thus, in Hebrews 9:27, 28, the author places the day of judgment in parallel to 
 
 #### Part III: Life Application
 
-Part III: Life Application
-
 Read the responses below with your class members, bearing in mind the following question: Why is the apocalyptic message concerning the time of the end relevant today?
 
 Response to Judgment
@@ -59,34 +53,28 @@ How do the apocalyptic messages of Daniel and Revelation help us cultivate happi
 
 Absence of Evil. We live in a world in which the very notion of evil, the distinction between right and wrong, is blurred and confused.
 
-1.	How does the message of Daniel 7 inspire you to live according to the law of God?
-
-2.	How does the message of Daniel 7 help you to be a God-fearing person who can discern between good and evil?
+1. How does the message of Daniel 7 inspire you to live according to the law of God?
+2. How does the message of Daniel 7 help you to be a God-fearing person who can discern between good and evil?
 
 Responsibility
 
-1.	What are ways that you can meaningfully share the message you learned this week with other people?
-
-2.	How can you take this message to the world?
-
-3.	In what ways can you present the message of judgment and crea­tion as both a historical reality and as a meaningful truth that is relevant to all, thus inspiring others to answer the call to repentance as found in the proclamation of the three angels?
+1. What are ways that you can meaningfully share the message you learned this week with other people?
+2. How can you take this message to the world?
+3. In what ways can you present the message of judgment and crea­tion as both a historical reality and as a meaningful truth that is relevant to all, thus inspiring others to answer the call to repentance as found in the proclamation of the three angels?
 
 Response to Creation
 
 Whom Should We Worship?
 
-1.	At the heart of this question is the idea that our focus, first and foremost, must be on our Creator God, as evinced in the first angel’s message to “worship Him.” What does it mean to worship God as our Creator? Why is it so important in our increasingly secular world to do so?
-
-2.	This week, be intimately aware of God when you worship Him in your personal study time and in prayer. Try to speak to Him as to a Friend, and, in turn, listen to Him in His Word, as a Friend speaking to your heart.
+1. At the heart of this question is the idea that our focus, first and foremost, must be on our Creator God, as evinced in the first angel’s message to “worship Him.” What does it mean to worship God as our Creator? Why is it so important in our increasingly secular world to do so?
+2. This week, be intimately aware of God when you worship Him in your personal study time and in prayer. Try to speak to Him as to a Friend, and, in turn, listen to Him in His Word, as a Friend speaking to your heart.
 
 Why Should We Worship God?
 
-1.	How does the way that we keep the seventh-day Sabbath impact our worship experience with God?
-
-2.	Sabbath, as the time of worship, is the first human response to God’s creation (Gen. 2:1–3). How can you deepen your appreciation for God as your Creator and for His creation on the Sabbath?
+1. How does the way that we keep the seventh-day Sabbath impact our worship experience with God?
+2. Sabbath, as the time of worship, is the first human response to God’s creation (Gen. 2:1–3). How can you deepen your appreciation for God as your Creator and for His creation on the Sabbath?
 
 How Should We Worship?
 
-1.	How should the fact that worship is the response to Creation inspire our way of worship?
-
-2.	Reflect upon the two Creation accounts (Gen. 1:1–2:4 and Gen. 2:4-25). What do you notice as you reflect upon these narratives that helps you to “serve the Lord with reverence and rejoice with trembling” (Ps. 2:11, NASB)?
+1. How should the fact that worship is the response to Creation inspire our way of worship?
+2. Reflect upon the two Creation accounts (Gen. 1:1–2:4 and Gen. 2:4-25). What do you notice as you reflect upon these narratives that helps you to “serve the Lord with reverence and rejoice with trembling” (Ps. 2:11, NASB)?

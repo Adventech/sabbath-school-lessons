@@ -23,4 +23,4 @@ Solange’s enthusiasm for Adventist education is common among parents in the ar
 
 Stories such as these have long been a part of the Adventist tradition in Côte d’Ivoire, a West African country. Education has been a way to open doors, build relationships, and serve the community. It is also a powerful tool for evangelism. Your Thirteenth Sabbath Offering will help build a Seventh-day Adventist bilingual school in Abidjan that will help reach even more students through Adventist education.
 
-_*Julie Z. Lee is vice president of marketing for Maranatha Volunteers International. Story adapted from “New Church and School Buildings Boost Membership Growth in Côte d’Ivoire,” Adventist Review, https://bit.ly/AdventistSchools._
+_*Julie Z. Lee is vice president of marketing for Maranatha Volunteers International. Story adapted from “New Church and School Buildings Boost Membership Growth in Côte d’Ivoire,” Adventist Review, <https://bit.ly/AdventistSchools>._
