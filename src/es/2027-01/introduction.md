@@ -1,0 +1,17 @@
+### Introducción
+
+#### El aniversario del Mesías: 27-2027 d. C.
+
+Este año se cumple un aniversario especial, pero no el de la fundación de una nación, el fin de una guerra o un gran logro científico. Por muy importantes que puedan ser esas conmemoraciones, palidecen en comparación con el aniversario número 2000 del bautismo de Jesús (ver Mat. 3:13-17; Mar. 1:9-11; Luc. 3:21-22), que manifestó públicamente su ungimiento como el Mesías, por medio de cuyo ministerio, muerte y resurrección «fuimos reconciliados con Dios» (Rom. 5:10), y que recibimos la seguridad de la vida eterna en un mundo donde ya no existirá el dolor y sufrimiento que empañan nuestra dicha en esta tierra.
+
+Hace 2000 años, y en cumplimiento de la asombrosa profecía de las 70 semanas (Dan. 9:24-27), anunciada por Dios más de medio milenio antes, Jesús de Nazaret fue bautizado en el río Jordán. «Tan pronto como Jesús fue bautizado, subió del agua. En ese momento el cielo se abrió, y Jesús vio al Espíritu de Dios que descendía como paloma y venía sobre él» (Mat. 3:16). La confirmación divina de dicho cumplimiento profético no se hizo esperar, ya que, acto seguido, quienes estaban allí presentes oyeron desde lo alto la siguiente declaración del Padre: «Este es mi Hijo, mi Elegido. Escúchenlo a él» (Luc. 9:35).
+
+En ese momento, Jesús comenzó su ministerio terrenal de tres años y medio, también descrito en Daniel 9:24-27, que culminó en el Calvario, donde él mismo «llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros podamos morir a los pecados y vivir a la justicia» (1 Ped. 2:24). Pero, aunque nos regocijamos enormemente por la primera venida de Cristo, la consumación de nuestra esperanza en Jesús se encuentra en su pronto regreso. Nuestros seres amados que han fallecido dormirán hasta entonces, al igual que quienes muramos antes de la segunda venida. Dos mil años difíciles e implacables han transcurrido desde la primera venida de Cristo, y la situación empeora. Por eso anhelamos tanto su regreso, el del Cordero que vuelve como León para librarnos de nuestra naturaleza pecaminosa y del mundo doloroso que el mal ha creado.
+
+Para ayudarnos en el camino, para evitar que nos desanimemos durante los largos y duros años, se nos han revelado profecías apocalípticas acerca del fin de los tiempos, las cuales muestran a Jesús en sus múltiples roles divinos. Por ejemplo, en Daniel 2, como aquel que pone fin a este mundo y da paso a uno nuevo, el Jesús de la segunda venida. Lo vemos en Daniel 7 como «un Hijo de Hombre» que pronuncia un veredicto judicial «en favor de los santos» (Dan. 7:13, 22). Daniel 8 lo retrata como el «Príncipe del ejército» en el santuario celestial (Dan. 8:11). A su vez, Daniel 9 lo presenta como el Mesías ungido, a quien «le quitarán la vida» (Dan. 9:26). Por su parte, Apocalipsis 12 lo muestra como el Hijo de la mujer conducido al trono celestial. Y así sucesivamente.
+
+A través de estas y otras profecías, el Señor retira «el velo que se interpone entre el mundo visible y el invisible» (Elena G. de White, _La educación_, p. 304) y nos revela lo que de otro modo permanecería oculto.
+
+El centro mismo de todo lo que estas profecías apocalípticas revelan es Jesús, aquel cuyo bautismo conmemoramos ahora, 2000 años después, mientras nos regocijamos en la esperanza que nos concede en medio de un mundo incapaz de ofrecer algo bueno.
+
+_Ángel Manuel Rodríguez es doctor en Teología Sistemática y está jubilado tras una extensa trayectoria como pastor, profesor y teólogo._
