@@ -125,13 +125,13 @@ Ainsi, la petite corne de Daniel 7 ne peut désigner Antiochus Épiphane, car el
 
 Parce que la prophétie apocalyptique concerne des événements historiques situés dans le temps, elle ne peut être interprétée seulement de manière spirituelle, existentielle ou éthique sans que son identité historique ait d’abord été établie.
 
-Symbolique
+**Symbolique**
 
 Compte tenu du caractère symbolique de la prophétie apocalyptique, il serait erroné d’interpréter littéralement ses symboles.
 
 Ni l’argile ni la petite corne ne doivent être comprises de manière littérale.
 
-Biblique
+**Biblique**
 
 Le danger, dans l’interprétation des prophéties apocalyptiques, est d’accorder plus d’attention aux événements actuels qu’au texte biblique lui-même.
 

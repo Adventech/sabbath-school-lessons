@@ -5,7 +5,7 @@ date:   19/03/2027
 
 ### La voix dans l’obscurité : 1re partie
 
-Par Abraham
+_Par Abraham_
 
 Pendant quarante longues années, j’ai presque bu jusqu’à la mort. Je ne me souviens même plus pourquoi j’ai commencé — peut-être la solitude, peut-être le stress — mais bientôt la bouteille est devenue ma plus fidèle compagne.
 

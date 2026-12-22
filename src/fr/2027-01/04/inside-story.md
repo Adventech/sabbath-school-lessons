@@ -57,7 +57,7 @@ Vos prières et vos dons financiers rendent possible ce ministère qui transform
 
 Merci de contribuer à l’édification du royaume de Dieu — une vie précieuse à la fois.
 
-*Nom modifié.
+_*Nom modifié._
 
 ---
 

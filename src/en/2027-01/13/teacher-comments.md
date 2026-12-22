@@ -28,15 +28,11 @@ Isaiah 53 is located at the end of a section of songs in the book of Isaiah (cha
 
 The fourth song, Isaiah 53, which is the longest of the Servant Songs, marks the literary and thematic climax of the songs. The text of the fourth song is divided into five strophes of three verses each and follows a chiastic structure:
 
-A Exaltation of the Servant (Isa. 52:13–15)
-
-B Humiliation of the Servant (Isa. 53:1–3)
-
-C Atonement by the Servant (Isa. 53:4–6)
-
-B1 Humiliation of the Servant (Isa. 53:7–9)
-
-A1 Exaltation of the Servant (Isa. 53:10–12)
+- A Exaltation of the Servant (Isa. 52:13–15)
+	- B Humiliation of the Servant (Isa. 53:1–3)
+		- C Atonement by the Servant (Isa. 53:4–6)
+	- B' Humiliation of the Servant (Isa. 53:7–9)
+- A' Exaltation of the Servant (Isa. 53:10–12)
 
 The central idea of the passage is the suffering and dying of the Servant for atoning purposes. This idea appears in eight out of the twelve verses (Isa. 53:4–8 and Isa. 53:10–12). It is also intensified in the central section (Isa. 53:4–6) and described with terms and motifs directly borrowed from the Levitical world.
 
@@ -44,7 +40,7 @@ The Servant is compared to a lamb, ready for slaughter (Isa. 53:7; compare with 
 
 This language and association of ideas are quite prominent in Scripture, suggesting that the Servant is like the sacrificial offering, which, in the Levitical system, bore the sin of the penitent and thus permitted justification and forgiveness from God (see Lev. 4:32–35).
 
-The Suffering Servant as God
+**The Suffering Servant as God**
 
 The strong cultic accent in this text upholds the idea that the Suffering Servant plays the role of a vicarious sacrifice, taking the place of the sinner to provide forgiveness.
 
@@ -52,13 +48,13 @@ As strange as it may seem, the Servant is identified with God Himself. This spec
 
 Also, the divine quality of the Servant is suggested in the fact that He is able to “justify many” (Isa. 53:11), a qualification that belongs to God alone (1 Kings 8:32). The universal scope of the Servant’s influence confirms, indeed, His supreme status. His domain affects “many (rabbîm) nations” and “kings” (Isa. 52:15). The word rabbîm (many), which is repeated four times in our texts (Isa. 52:15; Isa. 53:11, 12), is a technical term, often used in the Bible to cover a universal scope (see especially Dan. 9:27; Dan. 11:33; Dan. 12:4, etc.).
 
-It is also significant that Isaiah 53:6, the center of the song, is literally framed as an “inclusio,” with the Hebrew word kōl, meaning “all,” a term traditionally used to express a universal scope (Gen. 2:1–3), appearing as both the first word and the last word of the sentence. In our passage, the “all” applies to the people who are speaking: “all of us.”
+It is also significant that Isaiah 53:6, the center of the song, is literally framed as an _“inclusio_,” with the Hebrew word _kōl_, meaning “all,” a term traditionally used to express a universal scope (Gen. 2:1–3), appearing as both the first word and the last word of the sentence. In our passage, the “all” applies to the people who are speaking: “all of us.”
 
-The last evidence for the identification of the Servant with God is implicitly given through the metaphor of the “hidden face” (histîr pānîm): “We hid, as it were, our faces from Him” (Isa. 53:3, NKJV). This is an important motif in the book of Isaiah. Of the 31 occurrences of the hidden-face motif in the Bible, seven are found in the book of Isaiah, in which this expression conveys a particular dimension of God’s relationship with His people. One characteristic example occurs just a few verses after the song of the Suffering Servant, in which God declares: “ ‘With a little wrath I hid My face from you for a moment’ ” (Isa. 54:8, NKJV). Nearly all biblical translations of this passage indicate that God is the subject of this expression. Thus, it is God who hides His face. The prophet Isaiah goes so far as to make the hiding of the face a distinctive feature of the true God: “Truly You are God, who hide Yourself, O God of Israel, the Savior!” (Isa. 45:15, NKJV).
+The last evidence for the identification of the Servant with God is implicitly given through the metaphor of the “hidden face” (_histîr pānîm_): “We hid, as it were, our faces from Him” (Isa. 53:3, NKJV). This is an important motif in the book of Isaiah. Of the 31 occurrences of the hidden-face motif in the Bible, seven are found in the book of Isaiah, in which this expression conveys a particular dimension of God’s relationship with His people. One characteristic example occurs just a few verses after the song of the Suffering Servant, in which God declares: “ ‘With a little wrath I hid My face from you for a moment’ ” (Isa. 54:8, NKJV). Nearly all biblical translations of this passage indicate that God is the subject of this expression. Thus, it is God who hides His face. The prophet Isaiah goes so far as to make the hiding of the face a distinctive feature of the true God: “Truly You are God, who hide Yourself, O God of Israel, the Savior!” (Isa. 45:15, NKJV).
 
 The very fact that this expression is used in Isaiah 53, in relation to the Servant, suggests that in this passage, the Suffering Servant is to be identified with God Himself. It is also significant that the same Suffering Servant declares of Himself, in another passage: “ ‘I gave My back to those who struck Me, and My cheeks to those who plucked out the beard; I did not hide My face from shame and spitting’ ” (Isa. 50:6, NKJV). The expression “hide My face,” which is, in most cases, used by God to describe His relation to humanity, is here applied to the Servant, but this time as its subject.
 
-The Presence of the Future
+**The Presence of the Future**
 
 Our hope in the future coming of Christ should inspire us not to be aloof and disconnected from reality or from others. More specifically, our vision of the future life with Christ should inform our hopes and aspirations in this present life.
 
@@ -84,5 +80,3 @@ Instructions: Discuss the questions below with your class.
 3. What can you point to in your life that demonstrates that God has freed you from the bondage of sin and given you a life of righteousness?
 4. Read Genesis 50:20 and Daniel 12:1–3; Proverbs 25:21, 22 and Romans 12:20. Why does the act of turning your enemy into a friend qualify as a testimony to God’s act of redemption in your life?
 5. Ask class members to recall episodes in their past when God transformed evil into good. Invite a volunteer to share an episode with the class.
-
-`Notes`
