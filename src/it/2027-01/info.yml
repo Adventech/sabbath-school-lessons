@@ -1,0 +1,22 @@
+---
+  title: "Le grandi profezie apocalittiche"
+  description: "Quest’anno avremo un anniversario speciale."
+  human_date: "Gennaio · Febbraio · Marzo 2027"
+  start_date: "26/12/2026"
+  end_date: "26/03/2027"
+  color_primary: "#2E4161"
+  color_primary_dark: "#1E2C44"
+  splash: true
+  credits:
+    - name: Autore
+      value: "Ángel Manuel Rodríguez"
+    - name: Traduzione dall’inglese
+      value: "Maurizio Caracciolo"
+    - name: Coordinamento redazionale
+      value: "Saverio Scuccimarri"
+    - name: Redazione
+      value: "Enza Laterza, Silvia Vadi"
+    - name: Impaginazione
+      value: "Valeria Cesarale"
+    - name: Progetto grafico
+      value: "Chiara Ronconi"
