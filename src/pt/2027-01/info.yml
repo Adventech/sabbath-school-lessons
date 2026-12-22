@@ -1,0 +1,34 @@
+---
+  title: "Grandes profecias apocalípticas"
+  description: "Neste ano, celebramos um aniversário especial. Não do surgimento de uma nação, do fim de uma guerra ou de uma grande conquista científica."
+  human_date: "Janeiro · Fevereiro · Março 2027"
+  start_date: "26/12/2026"
+  end_date: "26/03/2027"
+  color_primary: "#2E4161"
+  color_primary_dark: "#1E2C44"
+  splash: true
+  credits:
+    - name: Autor
+      value: "Ángel Manuel Rodríguez"
+    - name: Tradutor
+      value: "Matheus Cardoso"
+    - name: Coordenador editorial
+      value: "André Oliveira Santos"
+    - name: Editor
+      value: "Oscar Lopes"
+    - name: Revisora
+      value: "Adriana Teixeira e Esther Fernandes"
+    - name: Editor de arte
+      value: "Thiago Lobo"
+    - name: Líder de design
+      value: "Flávio Oak"
+    - name: Líder de ilustração
+      value: "Rogério Chimello"
+    - name: Projeto gráfico
+      value: "Eduardo Olszewski"
+    - name: Capa e layout
+      value: "Fábio Fernandes"
+    - name: Ilustração de capa
+      value: "Thiago Lobo"
+    - name: Ilustrações internas
+      value: "Andrei Vieira"
