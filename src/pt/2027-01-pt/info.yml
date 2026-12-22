@@ -1,0 +1,22 @@
+---
+  title: "Grandes Profecias Apocalípticas"
+  description: "Este ano alcançámos um aniversário especial. Não o da fundação de uma nação, o do fim de uma guerra ou o de uma grande descoberta científica."
+  human_date: "Janeiro · Fevereiro · Março 2027"
+  start_date: "26/12/2026"
+  end_date: "26/03/2027"
+  color_primary: "#941515"
+  color_primary_dark: "#6B0F0F"
+  splash: true
+  credits:
+    - name: Autor
+      value: "Ángel Manuel Rodríguez"
+    - name: Direção-Geral
+      value: "António Carvalho"
+    - name: Direção de Redação
+      value: "Lara Figueiredo"
+    - name: Tradução e Revisão
+      value: "Redação Publicadora SerVir"
+    - name: Projeto Gráfico
+      value: "Arte Publicadora SerVir"
+    - name: Capa e Diagramação
+      value: "André Carrolo Fernandes"
