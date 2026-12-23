@@ -13,8 +13,9 @@ date:   25/12/2026
 -   Im Studienheft heißt es: „Gott verlangt niemals von uns, blind zu
     glauben.“ Stimmt das? Welche „Beweise“ haben euch persönlich
     überzeugt?
--   Wir haben ein ganzes Quartal über Prophetie gesprochen. Was nehmt
-    ihr mit – was ist offen geblieben?
+-   Wir haben ein ganzes Quartal über Prophetie gesprochen. Welche
+    Fragen sind bei euch aufgetaucht, als ihr euch damit beschäftigt
+    habt – und was nehmt ihr für euren Glauben mit?
 
 ## [Prophetie verherrlicht Christus](https://sabbath-school.adventech.io/de/2026-04/13/02)
 
@@ -32,8 +33,8 @@ date:   25/12/2026
         Warum rühmt sich Paulus ausgerechnet des Kreuzes – eines
         Hinrichtungsinstruments?
     -   [Johannes 1,1-5](https://www.bibleserver.com/ELB/Johannes1,1-5):
-        Was sagen diese Verse darüber, wer Jesus ist? Warum beginnt
-        Johannes „im Anfang“ und nicht in Bethlehem?
+        Was ist das Besondere daran, wie diese Verse Jesus beschreiben?
+        Warum beginnt Johannes „im Anfang“ und nicht in Bethlehem?
 -   Fragen zur Botschaft:
     -   Wenn Jesus „das Wort“ ist: Inwiefern spricht dann jede echte
         Prophetie letztlich von ihm, auch wenn sie ihn nicht nennt?
@@ -42,9 +43,9 @@ date:   25/12/2026
         anderes in den Mittelpunkt stellt?
     -   Im Studienheft heißt es: Rettender Glaube ist eine Herzens-,
         keine Kopfsache – „Wenn Menschen ihr Herz verschließen, folgt
-        leider auch ihr Verstand.“ Stimmt ihr zu?
+        leider auch ihr Verstand.“ Wie versteht ihr diesen Satz?
     -   Der Schöpfer des Universums ist der, der für uns gestorben ist.
-        Was löst das in euch aus?
+        Was bedeutet euch das persönlich?
 -   *Zitat: „Wer nur ein Mensch wäre und solche Dinge sagte wie Jesus,
     wäre kein großer Morallehrer. Ihr müsst euch entscheiden: Entweder
     war und ist dieser Mensch Gottes Sohn – oder er war ein Wahnsinniger
@@ -53,8 +54,8 @@ date:   25/12/2026
     -   Lewis meint: Wer Jesus nur für einen guten Lehrer hält, nimmt
         nicht ernst, was Jesus über sich selbst gesagt hat. Stimmt ihr
         ihm zu?
-    -   Was würdet ihr jemandem antworten, der sagt: „Jesus war ein
-        guter Mensch – mehr nicht“?
+    -   Was würdet ihr jemandem raten, der sagt: „Jesus war ein guter
+        Mensch – mehr nicht“, ihn aber gern näher kennenlernen möchte?
 
 ## [Prophetie bestätigt die Bibel](https://sabbath-school.adventech.io/de/2026-04/13/03)
 
@@ -76,20 +77,21 @@ Petrus 1,21](https://www.bibleserver.com/ELB/2.Petrus1,21) · [Lukas
         zu erkennen gibt?
 -   Fragen zur Botschaft:
     -   Zur Zeit Jesu hatten einfache Leute kaum Zugang zu Schriftrollen
-        – heute stehen oft mehrere Bibeln im Regal. Schätzen wir das
-        Wort deshalb weniger?
+        – heute stehen oft mehrere Bibeln im Regal. Was motiviert euch,
+        sie auch aufzuschlagen?
     -   Die echte Gabe der Prophetie ordnet sich der Bibel unter und
         weist auf sie hin. Was bedeutet das für unseren Umgang mit Ellen
         White?
-    -   Wo hat ein Bibelwort euer „Herz brennen“ lassen ([Lukas
+    -   An welche eigenen Erfahrungen mit einem Bibelwort erinnert euch
+        das „brennende Herz“ der Emmausjünger ([Lukas
         24,32](https://www.bibleserver.com/ELB/Lukas24,32))?
 -   *Zitat: „Ich halte die Evangelien alle vier für durchaus echt, denn
     es ist in ihnen der Abglanz einer Hoheit wirksam, die von der Person
     Christi ausging.“* – Johann Wolfgang von Goethe, Gespräch mit
     Eckermann, 11. März 1832
     -   Goethe stand dem kirchlichen Christentum eher kritisch
-        gegenüber. Was bedeutet es, dass gerade er in den Evangelien
-        etwas „Hoheitliches“ spürt?
+        gegenüber. Wie denkt ihr darüber, dass gerade er in den
+        Evangelien etwas „Hoheitliches“ spürt?
 
 ## [Prophetie deckt Gottes Wahrheit auf](https://sabbath-school.adventech.io/de/2026-04/13/04)
 
@@ -106,22 +108,22 @@ Petrus 1,21](https://www.bibleserver.com/ELB/2.Petrus1,21) · [Lukas
         „weil es ihnen in den Ohren kitzelt“? Was ist die moderne
         Version davon?
     -   [Matthäus 4](https://www.bibleserver.com/ELB/Matth%C3%A4us4):
-        Satan zitiert selbst die Schrift (V6). Wie unterscheidet Jesus
-        Wahrheit von verdrehter Wahrheit?
+        Satan zitiert selbst die Schrift (V6). Welche Unterschiede seht
+        ihr zwischen seinem Umgang mit der Bibel und dem von Jesus?
 -   Fragen zur Botschaft:
-    -   Seit dem Garten Eden vermischt Satan Wahrheit mit Irrtum. Wo
-        begegnen uns im Alltag Halbwahrheiten – und was hilft uns, sie
-        zu erkennen?
+    -   Seit dem Garten Eden vermischt Satan Wahrheit mit Irrtum. Wie
+        geht ihr damit um, wenn euch im Alltag Halbwahrheiten begegnen –
+        und was hilft euch, sie zu erkennen?
     -   Weltweit gibt es über 45.000 christliche Denominationen (nach
         Center for the Study of Global Christianity,
         Gordon-Conwell-Seminar; gezählt pro Land – länderübergreifend
-        sind es einige tausend). Ein Skandal oder auch ein Zeichen von
-        Freiheit?
+        sind es einige tausend). Welche Gedanken kommen euch bei dieser
+        Zahl?
     -   Im Studienheft wird eine interessante Rechnung aufgemacht: Nur
         in rund 0,5 Prozent aller Kirchen bewahren die Glieder den
         biblischen Sabbat – und nimmt man das biblische Verständnis vom
-        Tod dazu, bleibt davon kaum eine Kirche übrig. Was löst dieser
-        Gedanke bei euch aus?
+        Tod dazu, bleibt davon kaum eine Kirche übrig. Wie reagiert ihr
+        auf diesen Gedanken?
     -   Was macht diese Lehren für euch persönlich wertvoll – und wie
         können wir davon erzählen und dabei Christen anderer Kirchen mit
         Respekt und Wertschätzung begegnen?
@@ -130,7 +132,8 @@ Petrus 1,21](https://www.bibleserver.com/ELB/2.Petrus1,21) · [Lukas
 -   *Zitat: „Wenn Menschen aufhören, an Gott zu glauben, glauben sie
     nicht an nichts – sie glauben an alles.“* – meist G. K. Chesterton
     zugeschrieben; stammt sinngemäß von Émile Cammaerts (1937)
-    -   Stimmt das? Beobachtet ihr das in eurem Umfeld?
+    -   Was meint ihr zu diesem Satz? Inwiefern beobachtet ihr das in
+        eurem Umfeld?
 
 ## [Prophetie ermutigt Gottes Volk](https://sabbath-school.adventech.io/de/2026-04/13/05)
 
@@ -148,17 +151,19 @@ Korinther 1,3-4](https://www.bibleserver.com/ELB/2.Korinther1,3-4)**
         „Tröstet, tröstet mein Volk! … Redet zum Herzen Jerusalems“ –
         Gott schreibt nicht nur den Inhalt vor, sondern auch den Ton.
         Warum ist ihm das so wichtig?
-    -   V3-5: Welche Bilder verwendet Jesaja? Wie erfüllt sich diese
-        Prophetie im Neuen Testament (vgl. [Matthäus
+    -   V3-5: Auf welche Weise veranschaulichen Jesajas Bilder den Trost
+        Gottes? Wie erfüllt sich diese Prophetie im Neuen Testament
+        (vgl. [Matthäus
         3,1-3](https://www.bibleserver.com/ELB/Matth%C3%A4us3,1-3))?
 -   Fragen zur Botschaft:
-    -   Prophetie verbinden viele mit Warnung und Gericht. Warum wird
-        ihre tröstende Funktion so oft übersehen?
+    -   Prophetie verbinden viele mit Warnung und Gericht. Warum ist es
+        wichtig, auch ihre tröstende Seite zu sehen?
     -   Gott musste Juda strafen, hat es aber nicht verstoßen. Wie gehen
         Strafe und Trost bei Gott zusammen?
-    -   Wie überbringen wir selbst schwierige Wahrheiten – eher wie
-        [Jesaja 40](https://www.bibleserver.com/ELB/Jesaja40) oder wie
-        ein Strafzettel?
+    -   Weshalb fällt es uns manchmal schwer, heikle Wahrheiten so
+        behutsam weiterzugeben wie in [Jesaja
+        40](https://www.bibleserver.com/ELB/Jesaja40) – und nicht wie
+        einen Strafzettel?
     -   [2. Korinther
         1,4](https://www.bibleserver.com/ELB/2.Korinther1,4): Wozu
         befähigt uns Gott, nachdem er uns getröstet hat? Wen könnt ihr
@@ -191,8 +196,9 @@ Korinther 1,3-4](https://www.bibleserver.com/ELB/2.Korinther1,3-4)**
         Wozu sind die Geistesgaben gegeben? Woran merkt man, dass eine
         Gemeinde „erwachsen“ wird?
 -   Fragen zur Botschaft:
-    -   Einheit ist nicht Gleichförmigkeit. Wo endet gesunde Vielfalt –
-        wo beginnt Spaltung?
+    -   Was versteht ihr unter „Einheit“ – im Unterschied zu
+        Gleichförmigkeit? Wo endet gesunde Vielfalt, wo beginnt
+        Spaltung?
     -   Schon in [Apostelgeschichte
         6,1](https://www.bibleserver.com/ELB/Apostelgeschichte6,1) gab
         es Streit zwischen Kulturgruppen. Welche Kräfte bedrohen heute
@@ -211,13 +217,13 @@ Korinther 1,3-4](https://www.bibleserver.com/ELB/2.Korinther1,3-4)**
 
 ## Abschlussgedanke
 
--   Im Studienheft wird ein Werbeslogan aufgegriffen: „Probier es noch
-    einmal ganz neu!“ Wir hören viel *über* Ellen White, lesen aber
-    wenig *von* ihr. Trifft das auf euch zu?
--   Welches Bibelwort oder welchen prophetischen Gedanken aus diesem
-    Quartal wollt ihr in die neue Woche mitnehmen?
--   „Schmeckt und seht, dass der HERR gütig ist!“ ([Psalm
-    34,9](https://www.bibleserver.com/ELB/Psalm34,9)) –
+Echte Prophetie weist nicht auf sich selbst hin, sondern auf Jesus. Sie
+bestätigt die Bibel, tröstet, ermutigt und führt Menschen zusammen. Im
+Studienheft wird dazu ein Werbeslogan aufgegriffen: „Probier es noch
+einmal ganz neu!“ Das Ende dieses Quartals ist eine gute Gelegenheit
+dafür – in der Bibel zu lesen und auch Ellen White einmal wieder selbst
+zu Wort kommen zu lassen. Denn die Einladung gilt jedem von uns:
+„Schmeckt und seht, dass der HERR gütig ist!“ (
 
 Weitere Fragen oder Ideen? - du bist herzlich zur Mitarbeit eingeladen:
 https://wiki.sabbatschule.at
