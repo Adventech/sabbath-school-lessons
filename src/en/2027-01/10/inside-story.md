@@ -19,4 +19,4 @@ But I couldn’t sleep. All through the night I tossed and turned, praying that 
 
 But it was during that all-night prayer vigil that God had mercy on me. Amazingly, He gave a dream to an elderly woman named Yung who lived in South Korea. He gave her very specific information about me, just as He had given Ananias about Saul.
 
-To be continued.
+_To be continued._

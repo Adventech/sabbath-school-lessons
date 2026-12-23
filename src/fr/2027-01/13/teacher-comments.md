@@ -40,15 +40,11 @@ Le quatrième chant, Ésaïe 53, qui est le plus long, constitue le sommet litt�
 
 Le texte est composé de cinq strophes de trois versets chacune et suit une structure chiastique :
 
-A Exaltation du Serviteur (Es 52:13-15)
-
-B Humiliation du Serviteur (Es 53:1-3)
-
-C Expiation accomplie par le Serviteur (Es 53:4-6)
-
-B’ Humiliation du Serviteur (Es 53:7-9)
-
-A’ Exaltation du Serviteur (Es 53:10-12)
+- A Exaltation du Serviteur (Es 52:13-15)
+	- B Humiliation du Serviteur (Es 53:1-3)
+		- C Expiation accomplie par le Serviteur (Es 53:4-6)
+	- B’ Humiliation du Serviteur (Es 53:7-9)
+- A’ Exaltation du Serviteur (Es 53:10-12)
 
 L’idée centrale du passage est la souffrance et la mort du Serviteur dans un but expiatoire.
 

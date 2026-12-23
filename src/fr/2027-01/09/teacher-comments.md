@@ -21,19 +21,19 @@ D’une manière générale, le livre de l’Apocalypse est enraciné dans les �
 
 La première bête d’Apocalypse 13 est liée au dragon, comme le montrent les observations suivantes :
 
-1. Une apparence identique
+_1. Une apparence identique_
 
 La première bête et le dragon possèdent tous deux sept têtes et dix cornes (Ap 12:3 ; cf. Ap 13:1). Cette similitude souligne l’identité satanique de la première bête.
 
-2. Une même origine terrestre
+_2. Une même origine terrestre_
 
 Le dragon a été précipité sur la terre (Ap 12:9). La première bête monte de la mer, laquelle provient de la terre. L’origine marine de cette bête suggère également son identité maléfique en tant qu’ennemie du Créateur (Es 27:1 ; Ps 74:13, 14 ; cf. Gn 3:15).
 
-3. Une même puissance
+_3. Une même puissance_
 
 La première bête reçoit sa puissance du dragon (Ap 13:2).
 
-4. Une même adoration
+_4. Une même adoration_
 
 Le dragon et la première bête sont tous deux adorés par le monde.
 
@@ -57,23 +57,23 @@ La bête qui monte de la mer manifeste le même esprit d’usurpation des préro
 
 La première bête d’Apocalypse 13 rappelle la quatrième bête de Daniel 7. Les parallèles entre les deux sont nombreux.
 
-1. Une même introduction
+_1. Une même introduction_
 
 Les deux visions sont introduites de la même manière :
 
 « Je regardais » (Dn 7:2 ; cf. Ap 13:1). C’est comme si Jean partageait la même expérience prophétique que Daniel.
 
-2. Une même origine maritime
+_2. Une même origine maritime_
 
 Les deux bêtes montent de la mer (Ap 13:1 ; cf. Dn 7:2, 3). Dans Daniel, l’expression « la grande mer » (Dn 7:2) désigne spécifiquement la Méditerranée (Nb 34:6 ; Ez 47:20), une caractéristique géographique qui renvoie à Rome, dont la puissance était perçue par les peuples du Proche-Orient comme venant de la Méditerranée.
 
-3. Les mêmes caractéristiques
+_3. Les mêmes caractéristiques_
 
 Les traits de la première bête d’Apocalypse 13 évoquent les quatre animaux de Daniel 7 : le léopard, l’ours et le lion, mentionnés dans l’ordre inverse.
 
 Cette inversion constitue un procédé littéraire soulignant la complémentarité des deux prophéties.
 
-4. L’accent sur la petite corne
+_4. L’accent sur la petite corne_
 
 La vision d’Apocalypse 13 accorde une attention particulière à la quatrième bête de Daniel 7 avec ses dix cornes, et plus précisément à la puissance représentée par la petite corne.
 
@@ -85,7 +85,7 @@ De même, Apocalypse 13:2-10 se concentre sur le caractère, les activités et l
 
 La première bête apocalyptique partage plusieurs caractéristiques avec la petite corne de Daniel 7 et de Daniel 8.
 
-1. Une même période d’apparition
+_1. Une même période d’apparition_
 
 L’apparition de la première bête se situe après la naissance du Christ (Ap 12:13), durant la période de Rome (Ap 12:14-17).
 
@@ -97,7 +97,7 @@ Dans Daniel 8, la présence de Rome païenne est implicite (Dn 8:8, 9), dans l�
 
 La petite corne accède à la puissance lorsque les quatre royaumes précédents de Daniel 7 ont déjà accompli leur parcours ; le dragon, le léopard, l’ours et le lion sont déjà apparus (voir Ap 13:2).
 
-2. Un même langage d’arrogance et d’usurpation
+_2. Un même langage d’arrogance et d’usurpation_
 
 La première bête possède une bouche qui blasphème le nom de Dieu, s’élève contre lui (Ap 13:5, 6) et revendique son autorité « sur toute tribu, tout peuple, toute langue et toute nation » (Ap 13:7).
 
@@ -105,13 +105,13 @@ De même, la petite corne de Daniel 7 et 8 manifeste cette arrogance (Dn 7:8, 25
 
 Tous les habitants de la terre dont les noms ne sont pas inscrits dans le livre de vie adoreront la première bête (Ap 13:4, 8), tout comme la domination de la petite corne est universelle et « dévorera toute la terre » (Dn 7:23 ; cf. Dn 8:23-25).
 
-3. Une même activité de persécution
+_3. Une même activité de persécution_
 
 La première bête persécute ceux qui refusent de la suivre et de l’adorer (Ap 13:7), tout comme la petite corne de Daniel 7 et 8 (Dn 7:25 ; Dn 8:10, 24, 25).
 
 La durée de cette persécution — « un temps, des temps et la moitié d’un temps » (Ap 12:14) ou son équivalent « quarante-deux mois » (Ap 13:5) — renvoie à la même période prophétique qui commence en 538 apr. J.-C. et s’achève en 1798 (voir Dn 7:25).
 
-4. Une même espérance et une même promesse de justification
+_4. Une même espérance et une même promesse de justification_
 
 Contrairement à ceux qui adorent la première bête, ceux qui lui résistent ont leur nom inscrit dans le livre de vie de l’Agneau (Ap 13:8).
 
