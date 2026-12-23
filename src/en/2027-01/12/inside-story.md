@@ -27,4 +27,4 @@ Then, one evening, the voice spoke again: _“Don’t just sit in church—work 
 
 I was startled. Work for Jesus? I thought. But what can I do? I’m old. I have little strength left. I waited for more instructions, but the voice was silent.
 
-To be continued.
+_To be continued._

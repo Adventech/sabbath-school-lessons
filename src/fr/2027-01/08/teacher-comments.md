@@ -83,7 +83,7 @@ Le fait même que le dragon-serpent soit en colère et impatient est le signe qu
 
 Ainsi, la colère du serpent constitue la preuve certaine que notre délivrance est proche et imminente.
 
-Le reste
+**Le reste**
 
 La vision de Jean concernant le reste eschatologique suit les guerres précédentes que le serpent a menées dans le ciel et sur la terre.
 
@@ -110,14 +110,10 @@ Discutez des questions suivantes avec votre classe.
 **Le mal est réel (Lisez Ap 12:12.)**
 
 1. Lors de ses voyages en Afrique, Jacques a rencontré de nombreuses personnes qui parlaient du diable comme d’une réalité redoutable. Pour l’auteur de l’Apocalypse, Satan est celui qui « séduit toute la terre » (Ap 12:9, LSG). Mais dans notre culture sécularisée, le diable n’est pas considéré comme réel. Il est souvent relégué au rang de mythe ou de superstition ridicule. Comment partager la vérité concernant le mal avec des personnes qui ne croient pas à l’existence littérale du diable ?
-
-**2. Pensez à un épisode de votre vie où vous avez été victime d’une tromperie. Qu’avez-vous ressenti lorsque vous avez découvert que vous aviez été dupé ?**
-
+2. Pensez à un épisode de votre vie où vous avez été victime d’une tromperie. Qu’avez-vous ressenti lorsque vous avez découvert que vous aviez été dupé ?
 3. À l’époque des fausses informations, nous ne pouvons plus supposer que tout ce que nous regardons ou lisons est vrai. Pour beaucoup de gens, le mal n’existe pas. En quoi cette manière de penser favorise-t-elle la tromperie ?
-
-**4. Quelles sont les implications éthiques du refus d’affronter la réalité du mal ?**
-
-**5. Donnez des exemples de personnes qui ont commis un meurtre parce qu’elles avaient perdu le sens du mal.**
+4. Quelles sont les implications éthiques du refus d’affronter la réalité du mal ?
+5. Donnez des exemples de personnes qui ont commis un meurtre parce qu’elles avaient perdu le sens du mal.
 
 **La tension de la vérité (Lisez Ecclésiaste 7:18.)**
 

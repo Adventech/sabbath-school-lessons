@@ -153,7 +153,7 @@ Puis vous le quittez, la conscience satisfaite de votre propre bienveillance.
 
 **Pensez-vous que cet homme ait été convaincu de votre amour ? Discutez.**
 
-L’éducation
+**L’éducation**
 
 Vous traitez votre enfant comme s’il avait toujours raison.
 
@@ -175,7 +175,7 @@ Vous ne le corrigez jamais lorsqu’il agit mal.
 
 2. Les missionnaires et les colonisateurs avaient-ils raison d’attendre de l’amour de la part des peuples colonisés simplement parce qu’ils leur apportaient des médicaments et de l’éducation ? Discutez.
 
-L’éducation
+**L’éducation**
 
 Vous corrigez votre enfant et le punissez lorsqu’il agit mal, mais vous ne le prenez jamais dans vos bras et ne lui manifestez jamais d’affection.
 

@@ -56,5 +56,3 @@ Ethical Application: The three angels’ messages also concern the way we treat 
 Worship Application: The first angel’s injunction to “worship Him” (Rev. 14:7, NKJV) refers to the way we respond to God as the Creator, as we study and share His Word and as we pray and sing hymns. The injunction “worship Him” also includes the way we treat the earth as His creation (ecology), enjoy God’s gift of food (diet), and the way we treat our body (health).
 
 Theological Application: The three angels’ messages are about the law and the gospel, which means “the commandments of God, and the faith of Jesus” (Rev. 14:12). When you study, preach, or teach, consider what God has to say from both Testaments, which are the two witnesses that stand before the Lord of all the earth (Rev. 11:3–6; also read Zech. 4:3, 11–14).
-
-`Notes`

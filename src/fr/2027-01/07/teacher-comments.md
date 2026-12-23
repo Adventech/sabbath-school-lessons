@@ -37,13 +37,13 @@ Dans Daniel 9:27, nous trouvons l’expression shiqutsim meshomem, rendue dans l
 
 Dans Daniel 12:11, nous trouvons une autre expression semblable : shiquts shomem, « abomination de la désolation ». Ici, cette expression renvoie probablement au commencement du mélange entre le pouvoir de l’État et l’Église romaine, initié par Clovis en 508 apr. J.-C. Cette prophétie atteint son apogée au temps de la fin, annonçant comment les populations des derniers jours s’engageront dans des mouvements d’unité politique et religieuse. Les hommes manifesteront la même mentalité que celle qui caractérisait les bâtisseurs de la tour de Babel (Dn 2:43, 44 ; cf. Gn 11:4 ; Dn 11:45 ; Ap 16:16).
 
-La tribulation
+**La tribulation**
 
 Jésus renvoie également au livre de Daniel lorsqu’il annonce la tribulation qui frappera le peuple de Dieu dans la phase finale du temps de la fin, après l’intervention victorieuse de Michaël, qui vient d’achever le processus du jugement (Dn 12:1). Ce moment est crucial. Jésus a achevé son œuvre d’intercession.
 
 Pour donner une idée de la nature de cette détresse, Jésus associe deux événements : la destruction de Jérusalem, survenue en l’an 70 sous le général romain Titus, et la destruction du monde qui aura lieu à la fin de l’histoire humaine. Le premier événement sert de signe annonciateur du second. Une double lecture est donc nécessaire. Puis, vers la fin de son sermon, Jésus met plus particulièrement l’accent sur la « grande tribulation » unique et incomparable (Mt 24:21), que Daniel appelle un « temps de détresse » (Dn 12:1) ou une grande affliction. Cette période est également connue sous le nom de détresse de Jacob. L’expression est surtout employée pendant la période de l’exil (voir Jr 14:8 ; Jr 15:11 ; Jr 30:7 ; cf. Es 33:2 ; Ps 37:39), époque où Jérusalem et le temple ne sont plus présents pour garantir le salut du peuple.
 
-La venue
+**La venue**
 
 Jésus conclut Son dernier sermon par une référence explicite à sa venue comme « Fils de l’homme » (Mt 24:44). Il n’y a ici aucune place pour une imposture ou une contrefaçon, humaine ou autre (Mt 24:23-28). Le Fils de l’homme viendra du ciel, en dehors de tout paramètre terrestre. Jésus avertit que toute prétention selon laquelle sa venue se produirait dans la sphère humaine doit être considérée avec suspicion, car elle est souvent liée à l’imposture et à la tromperie (Mt 24:23-26). La seconde venue du Christ n’est pas un événement spirituel se produisant dans l’esprit ou dans l’âme, de manière existentielle ou mystique. Cet événement est décrit comme un événement objectif, littéral et historique, de dimension cosmique.
 
@@ -53,34 +53,34 @@ La venue sera visible « de l’orient [...] jusqu’en occident » (Mt 24:27, L
 
 Le reste du sermon de Jésus (Mt 24:32-25:46) se compose de paraboles qui enseignent six leçons concernant la préparation à sa venue.
 
-Le figuier (Mt 24:32-35). La venue du Fils de l’homme aura lieu en son temps. Préparez-vous donc et discernez les temps !
+_Le figuier (Mt 24:32-35)._ La venue du Fils de l’homme aura lieu en son temps. Préparez-vous donc et discernez les temps !
 
-Le voleur (Mt 24:42-44). Personne ne connaît le moment de sa venue. Soyez donc prêts et vigilants !
+_Le voleur (Mt 24:42-44)._ Personne ne connaît le moment de sa venue. Soyez donc prêts et vigilants !
 
-Le mauvais serviteur (Mt 24:45-51). La venue du Maître peut sembler tarder, mais il viendra. N’oubliez donc pas et ne doutez pas !
+_Le mauvais serviteur (Mt 24:45-51)._ La venue du Maître peut sembler tarder, mais il viendra. N’oubliez donc pas et ne doutez pas !
 
-Les vierges (Mt 25:1-13). Seules les vierges qui avaient de l’huile dans leurs vases purent entrer aux noces à minuit. Continuez donc à attendre !
+_Les vierges (Mt 25:1-13)._ Seules les vierges qui avaient de l’huile dans leurs vases purent entrer aux noces à minuit. Continuez donc à attendre !
 
-Les talents (Mt 25:14-30). Seuls ceux qui auront été de bons intendants des dons reçus du Seigneur seront récompensés. Soyez donc responsables !
+_Les talents (Mt 25:14-30)._ Seuls ceux qui auront été de bons intendants des dons reçus du Seigneur seront récompensés. Soyez donc responsables !
 
-L’imminence du jugement (Mt 25:31-46). Seuls ceux qui auront répondu aux besoins des pauvres seront reconnus par Jésus. Soyez donc charitables !
+_L’imminence du jugement (Mt 25:31-46)._ Seuls ceux qui auront répondu aux besoins des pauvres seront reconnus par Jésus. Soyez donc charitables !
 
 ### IIIe partie: Application
 
 La préparation est la principale leçon que nous pouvons tirer des paraboles de Jésus dans Matthieu 24 et 25. Lisez ces paraboles avec votre classe et discutez des questions et activités ci-dessous.
 
-Le figuier (Mt 24:32-35)
+**Le figuier (Mt 24:32-35)**
 
 1. Quels sont les signes des temps que vous discernez déjà aujourd’hui ?
 2. Activité personnelle : apportez des exemples de signes des temps tirés de l’actualité, de votre expérience personnelle et des événements historiques.
 3. Trouvez des textes bibliques soutenant vos choix et discutez de leur signification en classe.
 
-Le voleur (Mt 24:42-44)
+**Le voleur (Mt 24:42-44)**
 
 1. Comment la parabole du voleur donnée par Jésus s’applique-t-elle à votre interprétation des prophéties bibliques ?
 2. Qu’implique cette parabole pour vous sur le plan pratique ? Autrement dit, à partir de cette parabole, quels choix de vie feriez-vous ? Par exemple, choisiriez-vous de ne pas vous marier, ou choisiriez-vous de vivre dans les montagnes ?
 
-Le mauvais serviteur (Mt 24:45-51)
+**Le mauvais serviteur (Mt 24:45-51)**
 
 1. Discutez avec votre classe des raisons pour lesquelles Jésus n’aurait pas pu revenir plus tôt.
 2. Dans quelle mesure le retard apparent de Jésus influence-t-il votre manière de voir le monde et votre avenir ?
@@ -92,12 +92,12 @@ Le mauvais serviteur (Mt 24:45-51)
 2. Pensez-vous que nous avons suffisamment d’huile ? Pourquoi, ou pourquoi pas ?
 3. Que devons-nous faire pour nous assurer d’avoir une provision d’huile ?
 
-Les talents (Mt 25:14-30)
+**Les talents (Mt 25:14-30)**
 
 1. Comment utilisez-vous vos talents personnels, même les plus « modestes », pour servir Dieu et hâter la venue du Christ ?
 2. Donnez des exemples de la manière dont votre « petit » talent a servi, ou pourrait servir, la cause de la venue du Christ.
 
-L’imminence du jugement (Mt 25:31-46)
+**L’imminence du jugement (Mt 25:31-46)**
 
 1. Activité de classe : organisez un projet caritatif, ou engagez-vous dans un projet existant, afin de fournir de la nourriture et des vêtements aux pauvres.
 2. De quelles manières pouvons-nous exercer le don spirituel de l’hospitalité ? Discutez-en.
