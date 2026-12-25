@@ -4,6 +4,6 @@
   human_date: "Јануари · Февруари · Март 2027"
   start_date: "26/12/2026"
   end_date: "26/03/2027"
-  color_primary: '#4D2E48'
-  color_primary_dark: '#381E34'
+  color_primary: '#191B3E'
+  color_primary_dark: '#0F102A'
   splash: true
