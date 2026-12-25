@@ -4,11 +4,9 @@ Uyu mwaka tugeze ku isabukuru yihariye. Ntabwo ari ukwizihiza ishingwa ry igihug
 
 Icyo gihe ni bwo Yesu yatangiye umurimo we wo ku isi wimyaka itatu n'igice, na wo ugaragazwa muri Daniyeli 9:24-27, kandi wageze ku ndunduro yawo i Kaluvari, aho “ubwe yikoreye ibyaha byacu mu mubiri we, abibambanwa ku giti; kugira ngo dupfe ku byaha, duhereko tubeho ku gukiranuka” (1 Petero 2:24). Ariko kandi, nubwo twishimira cyane ukuza kwa Kristo bwa mbere, isohozwa ry'ibyiringiro byacu muri Yesu riboneka mu kugaruka kwe. Kugeza icyo gihe, abacu bapfuye baracyasinziriye, ndetse na benshi muri twe niko bizamera. Hashize imyaka 2,000 ibabaje kandi itoroshye kuva Kristo aje bwa mbere, kandi ibintu biragenda birushaho kuba bibi.
 
-
 Niyo mpamvu dutegerezanyije amatsiko kugaruka kwe—Umwana w'Intama azagaruka ameze nk'Intare—kugira ngo adukize kamere yacu y'ubunyacyaha twebwe abantu bacumuye, kandi akureho umubabaro wazanywe n'iyi si. Kandi, kugira ngo bidufashe gukomeza urugendo, kugira ngo biturinde gucika intege muri iyo myaka miremire kandi iruhije, twahawe ubuhanuzi bwerekeranye n'iminsi yimperuka (ubuhanuzi bw'ibihe biheruka) — bwose bukaba buduhishurira Yesu mu nshingano ze nyinshi z Ubumana. Urugero, tubona Yesu yerekanwa muri Daniyeli 2 nk'Uzarangiza iyi si maze akatwakira mu yindi si, ari We Yesu ugiye Kugaruka. Tumubona muri Daniyeli 7 avugwa nk “usa n'umwana w'umuntu," uha ubutabera kandi agatsindishiriza “abera b'Isumbabyose” (Daniyeli 7:13, 22). Tubona Yesu muri Daniyeli 8 avugwa nk “Umugaba w'ingabo” uri mu buturo bwo mu ijuru (Daniyeli 8:11). Tumubona muri Daniyeli 9 avugwa nka Mesiya Wasizwe “uzakurwaho” (Daniyeli 9:26). Tuzamubona mu Ibyahishuwe 12:5 avugwa nk'Umwana “wasahuwe akajyanwa ku Mana no ku ntebe yayo.”
 
 Umwana w'Intama azagaruka ameze nk'Intare-kugira ngo? adukize kamere yacu y'ubunyacyaha twebwe abantu bacumuye, kandi akureho umubabaro wazanywe n'iyi si.
-
 
 N'ibindi n'ibindi. Mur’ubu buhanuzi mubundi bwinshi, Uhoraho akuraho “umwenda ukinze utandukanya isi y'ibigaragara n'ibitagaragara” (_Uburezi_, p. 315) maze akaduhishurira ibyo tutari twarigeze tubona. Kandi, izingiro ryibyo byose tuzahishurirwa muri ubwo
 buhanuzi buvuga ibizaba mu minsi iheruka, nta gushidikanya, ni Yesu — Yesu twizihiriza
