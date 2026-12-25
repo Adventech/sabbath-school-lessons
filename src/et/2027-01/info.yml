@@ -4,6 +4,6 @@
   human_date: "Jaanuar • Veebruar • Märts 2027"
   start_date: "26/12/2026"
   end_date: "26/03/2027"
-  color_primary: "#00335C"
-  color_primary_dark: "#002645"
+  color_primary: "#012360"
+  color_primary_dark: "#00163F"
   splash: true
