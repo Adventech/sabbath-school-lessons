@@ -4,6 +4,6 @@
   human_date: "იანვარი · თებერვალი · მარტი 2027"
   start_date: "26/12/2026"
   end_date: "26/03/2027"
-  color_primary: "#54292F"
-  color_primary_dark: "#3E1E22"
+  color_primary: "#2E4161"
+  color_primary_dark: "#1E2C44"
   splash: true
