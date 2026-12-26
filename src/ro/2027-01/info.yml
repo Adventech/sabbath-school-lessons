@@ -4,8 +4,8 @@
   human_date: "Ianuarie · Februarie · Martie 2027"
   start_date: "26/12/2026"
   end_date: "26/03/2027"
-  color_primary: "#7D7D7D"
-  color_primary_dark: "#333333"
+  color_primary: "#012360"
+  color_primary_dark: "#00163F"
   splash: true
   credits:
     - name: Autor
