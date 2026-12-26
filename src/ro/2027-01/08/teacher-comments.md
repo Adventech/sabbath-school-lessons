@@ -1,0 +1,50 @@
+---
+title:  Material Pentru Instructori
+date:   19/02/2027
+---
+
+### Privire generală
+
+În timpul exilului pe Patmos, apostolul Ioan primește o viziune a sanctuarului divin din cer, cu un accent deosebit asupra chivotului legământului din Locul Preasfânt (Apocalipsa 11:19). Yom Kippur/ziua ispășirii/ziua judecății este contextul viziunii despre Copil, biserică și balaur (subiectul studiului nostru). În mijlocul cerurilor, care dezvăluie chivotul legământului și evidențiază vestea bună a iertării, apare semnul unei femei frumoase, învăluită de soare și de lună și încoronată cu 12 stele – o aluzie la Iacov, Lea (Geneza 37:9-11) și Rahela, care au dat naștere celor 12 seminții ale lui Israel (Geneza 49:28), și posibil și o aluzie la cei 12 apostoli.
+
+Femeia este un simbol important în metafora conjugală predominantă în cultura biblică. Femeia reprezintă poporul lui Dumnezeu și transmite ideea de mireasă, de iubită a lui Dumnezeu. Cântarea cântărilor și profeții confirmă această relație de iubire dintre Dumnezeu și poporul Său. Femeia transmite și ideea de perspectivă a vieții și a salvării mesianice. Vedem această idee evocată în numele primei femei, Eva, ḥawwāh, care derivă din cuvântul ḥayyîm, „viață”. Semnificația numelui Eva este o aluzie profetică la profeția mesianică din Geneza 3:15, care inițiază marele conflict din cer și de pe pământ dintre șarpe și Copilul mesianic.
+
+### Comentariu
+
+Tensiune în cer – Problema răului nu se limitează la sfera umană. Răul este o problemă cosmică. Profeții Isaia și Ezechiel se exprimă pe tema acestui conflict străvechi izbucnit în cer (Isaia 14:12-15; Ezechiel 28:14-18). Textele profetice nu exprimă o cauză sau un context anume pentru a explica ce s-a întâmplat atunci. Izbucnirea răului este irațională. Acest eveniment a fost atât de neașteptat și de uimitor încât profetul Isaia își precedă exclamația repetând: „Cum [...]!” „Cum [...]!” (Isaia 14:12). Această repetare a cuvântului „cum” face trimitere la un gând obscur izbucnit de nicăieri în inima lui Lucifer, al cărui nume însemna „lumină”. Astfel paradoxal – în mod aberant – întunericul a răsărit din lumină.
+
+Evocând această idee, Ezechiel se miră și el de această naștere neașteptată a răului din cineva care fusese „făcut” „fără prihană” (Ezechiel 28:15). Ambii profeți, Ezechiel și Isaia, denunță aceeași intenție a răului în Lucifer, și anume dorința de a lua locul lui Dumnezeu. Isaia dezvăluie această intenție din mintea îngerului: „Tu ziceai în inima ta: «Mă voi sui în cer [...] voi fi ca Cel Preaînalt»” (Isaia 14:13,14). Și Ezechiel identifică aceeași mișcare de înălțare: „Ți s-a îngâmfat inima” (Ezechiel 28:17). Cei doi profeți prezic aceeași consecință: o coborâre de la cel mai înalt loc la cel mai de jos (Isaia 14:15; Ezechiel 28:18). Satana, diavolul, va fi aruncat din cer pe pământ (Apocalipsa 12:9).
+
+Tensiune pe pământ – Alungat pe pământ, Lucifer se va stabili imediat în grădina Eden, locul care îi este cel mai familiar, deoarece îi amintește de Edenul ceresc, loc în care el, heruvimul ocrotitor, locuise odinioară (Ezechiel 28:13,14). În Edenul pământesc, deghizat într-un șarpe frumos, simbol al răului în Orientul Apropiat antic și în Biblie (vezi Isaia 27:1; compară cu Psalmii 74:13,14), el a „amăgit-o” pe Eva (vezi Geneza 3:13 și 3:1-5), anticipând înșelarea întregii lumi (Apocalipsa 12:9). Profeția descrie destinul lumii prin imaginea unei lupte între șarpe și sămânța femeii. Pe fundalul deznădejdii și căderii omenirii, răscumpărarea omenirii căzute este prezisă în termenii unei lupte cosmice între Mesia, care este viitoarea Sămânță a femeii, și șarpele prezent. Victoria asupra șarpelui însă va costa moartea acestui luptător.
+
+Profeția din Geneza 3:15 este prezentată în textul biblic ca răspunsul lui Dumnezeu la tragedia umană a păcatului și a morții. Vorbindu-i șarpelui, care este sursa problemei, Dumnezeu introduce – în contextul blestemului și în perspectiva cosmică a morții – promisiunea și strategia Sa de a aborda și rezolva problema păcatului omenesc. Situată la începutul Sfintelor Scripturi și reluată de-a lungul celorlalte texte profetice, această profeție pune bazele teologiei biblice. Primul mesaj însușit din Geneza 3:15 privește destinul condiției noastre umane; în esență este o luptă cu semnificație cosmică, o confruntare între forțele vieții și ale binelui și forțele morții și ale răului.
+
+Mesajul de speranță se conturează deja din sintaxa textului din Geneza 3:15, unde sămânța aflată în luptă, reprezentând omenirea, este înlocuită de pronumele „el” (BTF), care face trimitere la Domnul. Dumnezeu a luat locul oamenilor pe câmpul de luptă. Această incredibilă substituire se repetă de mai multe ori în paginile Pentateuhului, răsunând ca un refren: „Domnul Se va lupta pentru voi”, ca și cum autorul biblic ar fi uimit de această intervenție divină (Exodul 14:13,14; Deuteronomul 1:30; 3:22; 20:2-4). Același principiu este afirmat în textul mesianic din Geneza 3:15, unde Dumnezeu promite să lupte pentru noi, luând locul nostru în lupta împotriva lui Satana.
+
+Salvarea/mântuirea prin har, ca lucrare a lui Dumnezeu, nu a noastră, este oferită așadar încă de la începutul istoriei omenirii ca singura soluție la tragedia păcatului. Mișcarea lui Dumnezeu însă Îl va costa viața. „El” (BTF)/„Sămânța” (EDCR) din Geneza 3:15, identificat ca Mesia davidic în 2 Samuel 7:12 (BTF) și ca Domnul în Psalmii 110:5, va lovi șarpele în cap, dar în același timp va fi lovit de șarpe la călcâi și va muri. Moartea șarpelui, care înseamnă eliberarea noastră de moarte și de rău, coincide cu moartea „Lui”/„Seminței”.
+
+Acest proces amintește de mecanismul misterios al jertfei levitice, în care iertarea și prin urmare viața păcătosului costau viața animalului. Această trimitere la jertfa levitică nu ar trebui să ne surprindă în acest context, deoarece este adusă o jertfă propriu-zisă chiar acolo, imediat după rostirea blestemului. Într-un gest dramatic, Dumnezeu coboară și face haine pentru Adam și Eva din piei de animale (Geneza 3:21).
+
+Astfel, primul mesaj pe care îl aflăm din Geneza 3:15 privește salvarea lumii. După cum explică Ioan, această mântuire are loc „prin sângele Mielului” (Apocalipsa 12:11). De acest sânge Ioan leagă, anticipativ, sângele poporului lui Dumnezeu care a suferit sub persecuția șarpelui (Apocalipsa 12:11). În paragraful următor Ioan schițează în linii mari această persecuție, din momentul în care femeia (Maria/Israel) a născut Copilul mesianic (Apocalipsa 12:13) până la vremea sfârșitului, o perioadă care urma să dureze „o vreme, două vremuri și o jumătate de vreme”, așa cum profetizase Daniel (Daniel 7:25; compară cu Apocalipsa 12:14). În acel context de deznădejde, Ioan revine la scânteia de speranță pe care o exprimase mai devreme în legătură cu mânia șarpelui (Apocalipsa 12:17; compară cu 12:12). Însuși faptul că balaurul/ șarpele este mânios și nerăbdător este semnul că el știe că a ajuns la vremea sfârșitului și că mai are puțin timp; astfel, mânia șarpelui este semnul sigur al apropiatei, iminentei noastre răscumpărări.
+
+Rămășița – Viziunea lui Ioan despre rămășița escatologică vine după prezentarea războaielor purtate de șarpe în cer și pe pământ. Acest război vizează poporul lui Dumnezeu de la sfârșitul vremii, care nu doar păzește poruncile lui Dumnezeu, ci și ține mărturia Domnului Isus. În aceste zile finale șarpele își va concentra toate energiile împotriva ultimei semințe a femeii, readucându-ne astfel la contextul din Geneza 3:15. Șarpele vede acest moment ca pe ultima lui ocazie de a influența lumea potrivit planurilor sale. Adevărul proclamat atunci îl înfurie, deoarece restabilește ceea ce el a distrus în mod conștient și viclean. Acest adevăr reunește lucruri pe care Satana a căutat consecvent să le separe: legea și Evanghelia, sau „poruncile lui Dumnezeu și credința lui Isus” (Apocalipsa 14:12).
+
+Adevărul proclamat în vremea sfârșitului va desființa distincția artificială dintre lege și har, dreptate și iubire, judecată și creație, Vechiul și Noul Testament, deoarece este un adevăr care cuprinde întreaga Biblie, de la creație și Sabatul din ziua a șaptea până la ziua escatologică a ispășirii. Acest adevăr constituie miezul soliilor celor trei îngeri. Astfel acest adevăr despre ziua ispășirii va favoriza reconcilierea dintre iudei și creștini, precum și dintre inimile părinților și inimile copiilor lor (Maleahi 4:6).
+
+### Aplicație
+
+Răul este real (citiți Apocalipsa 12:12)
+
+`1. Când a călătorit în Africa, George a întâlnit mulți oameni care vorbeau despre diavol ca despre o realitate înfricoșătoare. Pentru autorul Apocalipsei, Satana este cel care „înșală întreaga lume” (Apocalipsa 12:9). Dar, în cultura noastră seculară, diavolul nu este considerat real. El este adesea redus la statutul de mit sau de superstiție ridicolă. Cum le prezentați adevărul despre rău unor oameni care nu cred într-un diavol propriu-zis?`
+
+`2. Gândiți-vă la un incident din viața personală în care ați fost victima unei înșelăciuni! Cum v-ați simțit când ați aflat că ați fost păcăliți?`
+
+`3. În această epocă a știrilor false, nu mai putem presupune că ceea ce vedem sau citim este întotdeauna real. Pentru mulți oameni, răul nu există. Cum favorizează amăgirea acest mod de gândire?`
+
+`4. Care sunt implicațiile etice ale refuzului de a conștientiza realitatea răului?`
+
+`5. Dați exemple de persoane care au comis crimă pentru că și-au pierdut simțul răului!`
+
+Tensiunea internă a adevărului (citiți Eclesiastul 7:18)
+
+`Un om a venit la un judecător și și-a exprimat opinia că viața este frumoasă. Judecătorul a răspuns: „Ai dreptate.” Un altul a susținut că, dimpotrivă, viața este urâtă. Judecătorul a răspuns: „Ai dreptate.” Apoi o a treia persoană care asistase la discuție s-a ridicat și a strigat către judecător: „Cum pot avea amândoi dreptate?” Judecătorul, zâmbind, a răspuns: „Și tu ai dreptate!” Găsiți, în domeniul fizicii, al vieții și al Bibliei, exemple care ilustrează ideea că adevărul presupune o „tensiune” între forțe opuse.`
