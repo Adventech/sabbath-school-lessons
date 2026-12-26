@@ -1,15 +1,5 @@
-yt-dlp "https://www.youtube.com/watch?v=e9YbnXYAefI" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "tl/hope/tl-hope-2026-04-13.mp4"
+yt-dlp "https://www.youtube.com/watch?v=i4LnA9HDtTg" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pl/pl-2026-04-13.mp4"
 
-yt-dlp "https://www.youtube.com/watch?v=iHmVXfTqpjc" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "pt/portugal/ba/pt-ba-2026-04-13.mp4"
+yt-dlp "https://www.youtube.com/watch?v=UZiwUG3Un8o" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "in/hope/in-hope-2026-04-13.mp4"
 
-yt-dlp "https://www.youtube.com/watch?v=FS9qIP_2yEk" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "es/bul/es-2026-04-13.mp4"
-
-yt-dlp "https://www.youtube.com/watch?v=60swDCcF0Cc" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ro/ro-2026-04-13.mp4"
-
-yt-dlp "https://www.youtube.com/watch?v=YoJU5l7Xn-o" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "de/ssb/de-ssb-2026-04-13.mp4"
-
-yt-dlp "https://www.youtube.com/watch?v=7UGn2fobAPY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ru/bul/ru-bul-2026-04-13.mp4"
-
-yt-dlp "https://www.youtube.com/watch?v=RIjjsOQuiCY" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ru/bol/ru-bol-2026-04-13.mp4"
-
-yt-dlp "https://www.youtube.com/watch?v=QmVwvrhHAXQ" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "ilo/ilo-2026-04-13.mp4"
+yt-dlp "https://www.youtube.com/watch?v=jQwo5hMu1w4" -S vcodec:h264,res:1080,acodec:libmp3lame --merge-output-format mp4 --no-overwrites --write-thumbnail --output "af/insig/af-insig-2026-04-13.mp4"
