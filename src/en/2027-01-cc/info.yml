@@ -4,7 +4,7 @@
   human_date: "January · February · March 2027"
   start_date: "26/12/2026"
   end_date: "26/03/2027"
-  color_primary: "##D7BC89"
+  color_primary: "#D7BC89"
   color_primary_dark: "#D3B16F"
   credits:
     - name: World Sabbath School director
