@@ -1,0 +1,30 @@
+---
+  title: "Cristo: O Personagem central das profecias"
+  description: "Quando eu era criança, lembro-me de ter conhecido uma figura marcante: um artista talentoso e, ao mesmo tempo, dedicado estudante das profecias bíblicas. Muito antes de se popularizarem os envelopamentos automotivos em vinil, ele decorou sua caminhonete com versículos bíblicos pintados à mão, em letras caprichadas. Ainda me lembro da frase pintada na tampa traseira do veículo: “O fim não está próximo; ele já chegou!”"
+  human_date: "Janeiro · Fevereiro · Março 2027"
+  start_date: "27/12/2026"
+  end_date: "27/03/2027"
+  color_primary: "#922C24"
+  color_primary_dark: "#721811"
+  splash: true
+  credits:
+    - name: Autor
+      value: "Chester Clark III"
+    - name: Editoração
+      value: "Eduardo Teixeira, Michelson Borges e Milton Andrade"
+    - name: Revisora
+      value: "Rosemara Santos"
+    - name: Tradutor
+      value: "Matheus Cardoso"
+    - name: Editor de Arte
+      value: "Thiago Lobo"
+    - name: Projeto Gráfico e Capa
+      value: "Bruna Ribeiro, Milena Ribeiro e Samuel K. Santana"
+    - name: Líder de design
+      value: "Flávio Oak"
+    - name: Líder de ilustração
+      value: "Rogério Chimello"
+    - name: Diagramação
+      value: "Renan Martin"
+    - name: Ilustrações
+      value: "Kaleb de Carvalho"

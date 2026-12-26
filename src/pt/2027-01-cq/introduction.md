@@ -1,0 +1,11 @@
+### Vista geral
+
+Quando eu era criança, lembro-me de ter conhecido uma figura marcante: um artista talentoso e, ao mesmo tempo, dedicado estudante das profecias bíblicas. Muito antes de se popularizarem os envelopamentos automotivos em vinil, ele decorou sua caminhonete com versículos bíblicos pintados à mão, em letras caprichadas. Ainda me lembro da frase pintada na tampa traseira do veículo: “O fim não está próximo; ele já chegou!”
+
+Infelizmente, embora suas intenções fossem boas, suas ideias sobre a profecia apocalíptica não seguiam critérios claros e consistentes de interpretação. Ele anunciava repetidamente cronologias para os eventos finais, incluindo a segunda vinda de Cristo. Combinações forçadas de versículos de Daniel e Apocalipse, acompanhadas de cálculos baseados em períodos proféticos, eram apresentadas como evidências para determinar quando esses eventos ocorreriam. No entanto, as datas eram constantemente reajustadas: chegavam e passavam sem que o cumprimento esperado se concretizasse.
+
+Deus nunca quis que Seu povo fizesse esse tipo de previsão, em nenhuma época, muito menos quando a história deste mundo se aproxima de seu desfecho. O apóstolo Pedro escreveu: “Assim, temos ainda mais firme a palavra dos profetas, e vocês farão bem se nela prestarem atenção, como a uma lâmpada que brilha em um lugar escuro, até que o dia clareie e a estrela da manhã nasça no coração de vocês” (2Pe 1:19, NVI). Em seguida, como que antecipando a atuação de falsos mestres, ele continuou: “Nenhuma profecia da Escritura provém de interpretação pessoal” (v. 20).
+
+Uma “interpretação pessoal” é aquela que ignora os princípios de interpretação extraídos da própria Bíblia e os substitui por opiniões humanas. Como resultado, quem propõe essa leitura muitas vezes acaba em evidência, como se fosse a fonte de descobertas ou revelações impressionantes. Em contraste, quando estudamos a Bíblia com critérios sólidos, somos capacitados a compreender as profecias por nós mesmos, e Aquele que as concedeu é exaltado.
+
+Que o estudo desta lição fortaleça sua fé não apenas na revelação divina, mas, sobretudo, em Jesus Cristo, Aquele para quem toda profecia aponta.
