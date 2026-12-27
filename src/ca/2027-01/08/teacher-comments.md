@@ -1,0 +1,52 @@
+---
+title:  Comentaris per al mestre
+date:  19/02/2027
+---
+
+#### Part I: Visió general
+
+Text clau: Apocalipsi 12:17
+
+Enfocament de l’estudi: Apocalipsi 12.
+
+Durant el seu exili a Patmos, l’apòstol Joan rep una visió del santuari diví al cel, amb un enfocament particular en l’arca de l’aliança al Lloc Santíssim (Ap 11:19). El context de Yom Kippur, el dia de l’expiació/dia del judici, constitueix el rerefons mateix de la visió d’«El Nen, l’Església i el drac» (el tema de la nostra lliçó). Enmig dels cels, que revelen l’arca de l’aliança i emfasitzen la bona nova del perdó, apareix el senyal d’una bella dona envoltada pel sol i la lluna i coronada amb 12 estrelles, una al·lusió a Jacob i Lia (Gn 37:9-11), que, juntament amb Raquel, van donar a llum les 12 tribus d’Israel (Gn 49:28) i possiblement els 12 apòstols.
+
+La dona és un símbol significatiu en la metàfora conjugal predominant en la cultura bíblica. La dona representa el poble de Déu i transmet la idea de la núvia, l’estimada de Déu. El Càntic dels Càntics i els profetes donen testimoni d’aquesta història d’amor entre Déu i el seu poble. La dona també transmet la idea de la promesa de vida i de salvació messiànica. Veiem aquesta idea ressonar en el nom de la primera dona, Eva, ḥawwāh, un nom que deriva de la paraula ḥayyîm, «vivent». El significat del nom d’Eva és una al·lusió profètica a la profecia messiànica de Gènesi 3:15, que inicia el gran conflicte al cel i a la terra entre la serp i el Nen messiànic.
+
+#### Part II: Comentari
+
+Tensió al cel. El problema del mal no es limita a l’esfera humana. El mal és un problema còsmic. Els profetes Isaïes i Ezequiel donen testimoni d’aquest conflicte antic, que va esclatar primer al cel (Is 14:12-15; Ez 28:14-18). Els textos profètics no proporcionen cap causa o context particular per explicar què va passar llavors. La irrupció del mal és irracional. Aquest esdeveniment va ser tan inesperat i sorprenent que el profeta Isaïes introdueix la seva observació, sobre aquesta irrupció, amb una interjecció, que repeteix dues vegades: «Com [...]!» «Com [...]!» (Is 14:12). Aquestes repeticions de la paraula «com» es refereixen a un pensament obscur, que va brollar del no-res al cor de Llucifer, el nom del qual significava «llum». Així, paradoxalment, de manera aberrant, la fosca va sorgir de la llum.
+
+Fent-se ressò d’aquesta idea, Ezequiel també es meravella d’aquest naixement inesperat del mal en algú que havia estat «creat» «perfecte» (Ez 28:15). Tots dos profetes, Ezequiel i Isaïes, denuncien la mateixa intenció del mal dins de Llucifer, a saber, el desig de prendre el lloc de Déu. Isaïes revela aquesta intenció dins la ment de l’àngel: «“Tu deies dins del teu cor: Pujaré al cel [...] seré semblant a l’Altíssim”» (Is 14:13, 14). De la mateixa manera, Ezequiel discerneix el mateix moviment ascendent: «“El teu cor es va exaltar”» (Ez 28:17). Els dos profetes anuncien la mateixa conseqüència: un descens des del més alt fins al més baix (Is 14:15; Ez 28:18). Satanàs, el diable, serà llançat fora del cel i etzibat a la terra (Ap 12:9).
+
+Tensió a la terra. Exiliat a la terra, Llucifer s’instal·larà immediatament al jardí de l’Edèn, un lloc que coneix molt bé, perquè li recorda l’Edèn celestial, un lloc que ell, el querubí protector, havia habitat en altre temps (Ez 28:13, 14). A l’Edèn terrenal, disfressat de bella serp, símbol del mal a l’antic Pròxim Orient i a la Bíblia (vegeu Is 27:1; compareu amb Sl 74:13, 14), va «enganyar» Eva (Gn 3:13; llegiu també Gn 3:1-5), anticipant el seu engany del «món sencer» (Ap 12:9). La profecia descriu el destí del món mitjançant la imatge d’una lluita entre la serp i la descendència de la dona. Sobre el rerefons de la desesperança i la caiguda de la humanitat, la redempció de la humanitat caiguda és predita en termes d’una lluita còsmica entre el Messies, que és la futura Descendència de la dona, i la serp present. La victòria sobre la serp, però, costarà la mort d’aquest lluitador.
+
+La profecia de Gènesi 3:15 és presentada en el text bíblic com la resposta de Déu a la tragèdia humana del pecat i la mort. Parlant a la serp, que és l’originadora del problema, Déu insereix (en el context de la maledicció i dins la perspectiva còsmica de la mort) la seva promesa i estratègia per abordar i resoldre el problema humà del pecat. Al llindar de les Sagrades Escriptures, i després ressonant en altres textos profètics, l’oracle estableix els fonaments de la teologia bíblica. El primer missatge que aprenem de Gènesi 3:15 concerneix el destí de la nostra condició humana; és, essencialment, una lluita amb significat còsmic, una pugna que enfronta les forces de la vida i del bé amb les forces de la mort i del mal.
+
+El missatge d’esperança ja és traçat en la mateixa sintaxi de Gènesi 3:15, en què la descendència que lluita, que representa la humanitat, és substituïda pel «Ell», que apunta al Senyor. Déu ha pres el lloc dels humans al camp de batalla. Aquesta increïble «substitució» es repeteix diverses vegades al llarg de les pàgines del Pentateuc, sonant com un cant repetit: «El Senyor lluitarà per vosaltres», com si l’autor bíblic estigués ple de reverència davant d’aquesta incursió divina (Ex 14:13, 14; Dt 1:30; Dt 3:22; Dt 20:2-4). Aquest mateix principi és afirmat en el text messiànic de Gènesi 3:15, on Déu promet lluitar per nosaltres, prenent el nostre lloc en la lluita contra Satanàs.
+
+La salvació per gràcia, com a obra de Déu i no nostra, és donada, doncs, des del mateix començament de la història humana, com l’única solució a la tragèdia del pecat. La jugada de Déu, però, li costarà la vida. L’«Ell» de Gènesi 3:15, que va ser identificat com el Messies davídic per 2 Samuel 7:12 i com el Senyor pel Salm 110:5, colpejarà la serp al cap, però en el mateix procés serà colpejat al taló per la serp i morirà. La mort de la serp, que significa el nostre alliberament de la mort i del mal, coincideix amb la mort de l’«Ell».
+
+Aquesta operació recorda el mecanisme misteriós del sacrifici levític, en què el perdó i, per tant, la vida del pecador, costen la vida de l’animal. Aquesta al·lusió al sacrifici levític no hauria de sorprendre en aquest context, perquè just allà, després de pronunciar-se la maledicció, es duu a terme un sacrifici real. En un gest dramàtic, Déu baixa i talla vestits per a Adam i Eva amb pells d’animals (Gn 3:21).
+
+Així, el primer missatge que aprenem de Gènesi 3:15 concerneix la salvació del món. Com explica Joan, aquesta salvació té lloc «per la sang de l’Anyell» (Ap 12:11). A aquesta sang, Joan associa, per anticipació, la sang del poble de Déu que va patir sota la persecució de la serp (Ap 12:11). En el paràgraf següent, Joan esbossa les grans línies d’aquesta persecució des del moment en què la dona (Maria/Israel) va donar a llum el Nen messiànic (Ap 12:13) fins al temps de la fi, un període de temps que havia de durar «“un temps, uns temps i la meitat d’un temps”», com va predir Daniel (Dan. 7:25; compareu amb Ap 12:14). És en aquest context de desesperança que Joan torna al seu raig d’esperança que havia expressat abans en relació amb la ira de la serp (Ap 12:17; compareu amb Ap 12:12). El fet mateix que el drac/serp estigui enutjat i impacient és el senyal que sap que ha arribat al temps de la fi i li queda poc temps; així, la ira de la serp és el senyal segur de la nostra redempció propera i imminent.
+
+El romanent. La visió de Joan del romanent escatològic segueix les guerres precedents que la serp va lliurar al cel i a la terra. Aquesta guerra concerneix el poble de Déu al final dels temps que no només guarda els manaments de Déu sinó que també té el testimoni de Jesús. En aquests darrers dies, la serp concentrarà totes les seves energies contra l’última descendència de la dona, tornant-nos així al context de Gènesi 3:15. La serp veu aquest moment com la seva última oportunitat per inclinar el món segons els seus plans. La veritat que és defensada, doncs, l’enfureix, perquè restaura el que ell ha trencat conscientment i hàbilment. Aquesta veritat reconnecta coses que Satanàs ha buscat tradicionalment separar: la llei i l’evangeli, o «els manaments de Déu i la fe de Jesús» (Ap 14:12).
+
+La veritat del temps de la fi que és proclamada farà col·lapsar la distinció artificial entre llei i gràcia, justícia i amor, judici i creació, Antic Testament i Nou, perquè és una veritat que abraça tota la Bíblia, des de la creació i el sàbat del setè dia fins al dia escatològic de l’expiació. Aquesta veritat és al cor dels missatges dels tres àngels. Així, aquesta veritat sobre el dia de l’expiació promourà la reconciliació entre jueus i cristians, així com entre els cors dels pares i els cors dels seus fills (Mal. 4:6).
+
+#### Part III: Aplicació a la vida
+
+Discutiu les preguntes següents amb la vostra classe.
+
+El mal és real (llegiu Ap 12:12).
+
+1. Quan Jacques viatjava per l’Àfrica, va trobar molta gent que parlava del diable com d’una realitat esfereïdora. Per a Joan, l’autor de l’Apocalipsi, Satanàs és qui «enganya el món sencer» (Ap 12:9). Però en la nostra cultura secular, el diable no és considerat real. Sovint és relegat a l’estatus de mite o de superstició ridícula. Com comparteixes la veritat sobre el mal amb persones que no creuen en un diable literal?
+2. Pensa en un incident de la teva vida en què vas ser víctima d’un engany. Com et vas sentir quan vas saber que t’havien enganyat?
+3. En aquesta època de notícies falses, ja no podem donar per fet que allò que veiem o llegim sigui sempre real. Per a molta gent, el mal no existeix. Com afavoreix aquesta manera de pensar l’engany?
+4. Quines són les implicacions ètiques de la negativa a afrontar la realitat del mal?
+5. Doneu exemples de persones que van cometre assassinat perquè havien perdut el sentit del mal.
+
+La tensió de la veritat (llegiu Ec 7:18).
+
+Considereu la història següent: un home va anar a un jutge i va expressar l’opinió que la vida era bella. El jutge va respondre: «Tens raó». Una altra persona va sostenir que, al contrari, la vida era dolenta. El jutge va respondre: «Tens raó». Llavors una tercera persona que assistia a aquella discussió es va aixecar i va cridar al jutge: «Com poden tenir raó tots dos?» El jutge, somrient, va respondre: «Tu també tens raó!» Trobeu, en el món de la física, en la vida i a la Bíblia, casos que il·lustrin la idea que la veritat implica «tensió» entre contraris.
