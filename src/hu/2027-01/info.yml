@@ -30,3 +30,15 @@
       value: "Szőllősy Botond"
     - name: ISBN
       value: "978-615-7060-04-3"
+    - name: Az EGW mellékletet fordította
+      value: "Bartha Sándor"
+    - name: Az EGW melléklet kiadója
+      value: "Viaţă şi Sănătate Kiadó, Pantelimon, Románia"
+    - name: Az EGW melléklet kiadás koordinátora
+      value: "Szász Ernő"
+    - name: EGW melléklet korrektúra
+      value: "Czinkotáné Szikszai Katalin"
+    - name: EGW melléklet tördelés
+      value: "Czinkota András"
+    - name: EGW melléklet ISBN
+      value: "978-606-087-891-9"
