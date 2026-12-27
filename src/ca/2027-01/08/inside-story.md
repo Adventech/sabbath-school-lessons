@@ -1,0 +1,16 @@
+---
+title:  Història de la setmana
+date:  19/02/2027
+---
+
+#### Els inicis de la missió adventista a Guinea Equatorial
+
+Als anys cinquanta, l’economia en creixement de Guinea Equatorial va atreure persones de tot l’Àfrica que buscaven noves oportunitats. Entre elles hi havia creients de Nigèria i de São Tomé i Príncipe que van portar amb ells quelcom més preciós que les possessions: la fe adventista del setè dia. Reunint-se sota els arbres per pregar, estudiar les Escriptures i animar-se mútuament, el seu grup va créixer fins que van anhelar una organització formal i una guia pastoral.
+
+El 1957, dos d’aquests pioners, Domingo Segundo, de São Tomé i Príncipe, i Jeremiah Anougwa, de Nigèria, van escriure als dirigents de l’Església dels seus països d’origen, demanant ajuda. Les seves cartes parlaven de creients que guardaven el sàbat i es reunien fidelment a Guinea Equatorial. Commoguts pel seu zel, els seus dirigents es van adreçar a l’Església Adventista d’Espanya, sol·licitant urgentment un missioner per a aquesta congregació incipient.
+
+Les seves oracions van ser contestades. El 1960, José López Gutiérrez i la seva esposa van arribar d’Espanya com a missioners. Tots dos infermers, van començar el seu ministeri en una petita clínica a casa seva. De dia, José treballava a l’hospital regional mentre la seva esposa atenia els malalts a la clínica de casa. Al vespre, els seus pacients eren convidats a estudiar la Bíblia. El missatge d’esperança es va escampar ràpidament, i el primer baptisme, el 1962, va incloure dos conversos locals, i els creients van ser organitzats oficialment com a església adventista del setè dia. El creixement va continuar amb més baptismes l’any següent i la construcció de la primera església adventista, que es va completar el 1965. Sota el lideratge del pastor Jesús Carlos Sangüesa, els primers estudiants de Guinea Equatorial van ser enviats a formar-se com a ministres al Camerun, i van tornar el 1972 per reforçar l’obra en expansió.
+
+Tot i que la turbulència política dels anys setanta va interrompre la presència missionera, els membres locals van continuar fidelment l’obra. El 1974, un graduat del Camerun va arribar a Bata, establint la primera presència adventista al continent. En uns quants mesos, 25 persones es reunien regularment per al culte del sàbat. El 1986, la creixent comunitat adventista de Guinea Equatorial va ser organitzada oficialment com a Missió de Guinea Equatorial, amb la seu a Malabo sota el lideratge del pastor Francisco Gavin. Les barreres lingüístiques van sorgir com un repte, ja que Guinea Equatorial era l’únic país de parla espanyola a la Divisió d’Àfrica Centreoccidental. Els materials evangelístics en espanyol van haver de ser adaptats de la Divisió Sud-americana, però això no va frenar el progrés de la missió. Gràcies al compromís dels treballadors i membres locals de l’Església, l’evangeli es va estendre de manera constant. Avui, aproximadament 2.500 adventistes a Guinea Equatorial són testimonis vius que les llavors de la fe plantades fa temps continuen donant fruit per al regne de Déu.
+
+_Adaptat de l’article de l’ESDA «Equatorial Guinea», escrit per Tony Ogouma, encyclopedia.adventist.org._

@@ -1,0 +1,57 @@
+---
+title:  Panduan Guru
+date:   26/02/2027
+---
+
+### Bahagian 1: Pandangan Keseluruhan
+
+**Ayat Utama:** Wahyu 13:10
+
+**Fokus Kajian:** Wahyu 13:1-10.
+
+Dalam Wahyu 12:17, kita telah mempelajari tentang naga yang sangat marah terhadap umat Tuhan dan bersedia untuk berperang melawan mereka. Penglihatan apokaliptik yang seterusnya, dalam fasal 13, menggambarkan strategi peperangan naga itu. Naga tersebut, iaitu Iblis dan Syaitan (Why. 12:9), akan menggunakan dua kuasa jahat yang mempunyai hubungan dengannya. Satu akan muncul dari laut, manakala yang satu lagi akan muncul dari bumi. Pelajaran ini akan memberikan tumpuan terhadap binatang yang pertama.
+
+Naga itu berdiri di atas pasir di tepi laut, iaitu di tempat yang sama di mana perempuan yang melambangkan umat Tuhan melarikan diri daripada naga itu, yang kemudiannya mengejarnya dan menyemburkan air seperti banjir ke arahnya. Air bah itu melambangkan musuh-musuh Pencipta, yang akan dibinasakan oleh Tuhan (Yes. 27:1; Mzm. 69:1). Binatang pertama dalam Wahyu 13 muncul dari laut. Banyak persamaan antara binatang ini dengan binatang keempat yang dilihat oleh nabi Daniel dalam fasal 7 menonjolkan kepentingan hubungan sastera antara kedua-dua petikan tersebut.
+
+Secara umum, kitab Wahyu berakar umbi dalam Kitab Suci Ibrani. Kitab ini mengandungi lebih daripada 2,000 kiasan terhadap Kitab Suci Ibrani, termasuk 400 rujukan secara langsung dan 90 petikan harfiah daripada Pentateukh dan kitab-kitab para nabi. Namun demikian, kitab Daniel merupakan kitab Perjanjian Lama yang paling banyak dirujuk oleh Yohanes. Atas sebab ini, ulasan yang menyusul akan meneruskan penafsiran penglihatan tentang binatang yang keluar dari dalam laut dalam Wahyu 13 berdasarkan hubungan khusus antara kedua-dua teks ini.
+
+### Bahagian II: Ulasan
+
+**Binatang Itu dan Naga**. Binatang pertama dalam Wahyu 13 mempunyai hubungan dengan naga, sebagaimana yang dibuktikan melalui pemerhatian berikut:
+
+1. **Penampilan Yang Sama**. Kedua-dua binatang pertama dan naga mempunyai tujuh kepala dan sepuluh tanduk (Why. 12:3; bandingkan dengan Why. 13:1). Persamaan ini menegaskan identiti binatang pertama yang bersifat syaitan.
+2. **Asal Usul Duniawi Yang Sama.** Naga itu telah dicampakkan ke bumi (Why. 12:9). Binatang pertama muncul dari laut yang berasal dari bumi. Asal usul laut ini juga membayangkan identiti jahat pada binatang pertama sebagai musuh Pencipta (Yes. 27:1; Mzm. 74:13, 14; bandingkan dengan Kej. 3:15).
+3. **Kuasa Yang Sama.** Binatang pertama menerima kuasanya daripada naga itu (Why. 13:2).
+4. **Penyembahan Yang Sama.** Kedua-dua naga dan binatang pertama disembah oleh dunia. Kuasa dan kewibawaan yang diberikan oleh naga kepada binatang pertama mencetuskan reaksi kekaguman dalam kalangan penduduk dunia, yang menurut Yohanes “hairan” (Why. 13:3, ATB) apabila mereka menyaksikan pemulihan ajaib binatang pertama, yang sembuh daripada luka yang membawa maut (Why. 13:3). Mukjizat ini, yang menyerupai kebangkitan daripada kematian, mengingatkan kita kepada kebangkitan Yesus. Oleh itu, reaksi penyembahan yang menjadi ciri penduduk dunia menggabungkan penyembahan kepada binatang pertama dengan penyembahan kepada naga itu (Why. 13:3, 4).
+
+Binatang pertama mendakwa dirinya sebagai pengganti Yesus, yang telah digantikannya. Bahasa kiasan ini merujuk kepada institusi gerejawi Rom, yang telah mengambil tempat Tuhan. Ungkapan “Siapakah yang sama seperti binatang itu?” (Why. 13:4, ATB) telah menggantikan ungkapan penyembahan klasik, “Siapakah yang sama seperti Engkau, ya TUHAN?” yang merupakan respons terhadap mukjizat Tuhan dalam peristiwa Keluaran (Kel. 15:11, ATB). Pertanyaan ini terkandung dalam nama Mikhael, yang bermaksud “Siapakah yang sama seperti Tuhan?” Binatang laut itu mempamerkan semangat yang sama untuk merampas hak-hak istimewa ilahi, seperti yang ditunjukkan oleh para pembina Menara Babel (Kej. 11:4).
+
+**Binatang Pertama Dalam Wahyu 13 Dan Binatang Keempat Dalam Daniel 7.** Binatang pertama dalam Wahyu 13 mengingatkan kita kepada binatang keempat dalam Daniel 7. Persamaan antara kedua-dua binatang tersebut adalah seperti berikut:
+
+1. **Pengenalan Yang Sama.** Kedua-dua binatang diperkenalkan oleh para nabi dengan cara yang sama: “Aku melihat” (Dan. 7:2; bandingkan dengan Why. 13:1), seolah-olah Yohanes mengalami pengalaman nubuatan yang sama seperti Daniel.
+2. **Asal Usul Laut Yang Sama.** Kedua-dua binatang muncul dari laut (Why. 13:1; bandingkan dengan Dan. 7:2, 3). Dalam kitab Daniel, ungkapan “Laut Besar” (Dan. 7:2, ATB) secara khusus merujuk pada Laut Mediterranean (Bil. 34:6; Yeh. 47:20), suatu ciri geografi yang merujuk kepada Rom, yang kuasanya dilihat oleh negara-negara Timur Tengah sebagai berasal dari Laut Mediterranean (untuk kajian lanjut, lihat tulisan apokrif 4 Ezra 11:1 dan 4 Ezra 12:11).
+3. **Ciri-Ciri Yang Sama**. Ciri-ciri binatang pertama dalam Wahyu 13 mengingatkan kita kepada empat binatang dalam Daniel 7: harimau bintang, beruang dan singa, yang disebut dalam susunan terbalik. Susunan kemunculan yang terbalik ini merupakan suatu gaya penulisan yang menekankan hubungan saling melengkapi antara kedua-dua teks nubuatan tersebut.
+4. **Penekanan Terhadap Tanduk Kecil**. Penglihatan apokaliptik dalam Wahyu 13 memberikan perhatian yang besar terhadap binatang keempat dalam Daniel 7, dengan sepuluh tanduknya, dan lebih khusus lagi terhadap kuasa yang dilambangkan oleh tanduk kecil dalam penglihatan Daniel. Seolah-olah keseluruhan penglihatan apokaliptik dalam Daniel 7 tertumpu pada tanduk kecil, yang menandakan kemuncak utamanya. Selaras dengan itu, ulasan dalam Wahyu 13:2–10 memberikan tumpuan kepada sifat, kegiatan dan nasib kuasa yang dilambangkan oleh tanduk kecil dalam Daniel 7.
+
+Persamaan Lanjut antara Binatang Pertama dalam Wahyu 13 dengan Kuasa Tanduk Kecil dalam Kitab Daniel. Binatang apokaliptik pertama dalam Wahyu 13 mempunyai beberapa ciri yang sama dengan tanduk kecil, bukan sahaja dalam Daniel 7, tetapi juga dalam Daniel 8, sebagaimana yang ditunjukkan melalui persamaan berikut:
+
+- Masa Kemunculan Yang Sama. Kemunculan binatang pertama dalam Wahyu 13 berlaku pada suatu masa selepas kelahiran Kristus (Why. 12:13), yang berlaku pada zaman pemerintahan Rom (Why. 12:14–17). Begitu juga, tanduk kecil muncul di bawah kerajaan keempat, iaitu Rom. Maklumat kronologi ini dinyatakan secara jelas dalam Daniel 7 (ayat 8). Kehadiran Rom kafir hanya tersirat dalam Daniel 8 (lihat Dan. 8:8, 9) melalui frasa “dari salah satu tanduk itu muncul suatu tanduk kecil,” iaitu tanduk kecil. “Salah satu daripadanya” merujuk kepada kerajaan tersebut, atau Rom kafir, yang daripadanya tanduk kecil, atau Rom kepausan, akhirnya muncul. Tanduk kecil itu muncul sebagai suatu kuasa apabila keseluruhan empat kerajaan terdahulu dalam Daniel 7 telah wujud; iaitu apabila naga, harimau bintang, beruang dan singa sudah pun muncul (lihat Why. 13:2).
+- Bahasa Kesombongan, Tuntutan Untuk Disembah, Serta Perampasan Hak Istimewa Dan Ketertinggian Tuhan Yang Sama. Binatang pertama dalam Wahyu 13 mempunyai mulut yang menghujat nama Tuhan, meninggikan dirinya terhadap Tuhan (Why. 13:5, 6), dan menuntut kuasa “atas setiap suku, bahasa dan bangsa” (Why. 13:7, ATB), sama seperti tanduk kecil dalam Daniel 7 dan Daniel 8 (Dan. 7:8, 25; Dan. 8:11, 12, 23). Semua penduduk dunia akan menyembah binatang pertama dalam Wahyu 13, iaitu mereka yang namanya tidak tertulis di dalam kitab kehidupan (Why. 13:4, 8), sebagaimana kuasa tanduk kecil dalam Daniel 7 dan 8 mempunyai skop sejagat dan “‘akan menelan seluruh bumi’” (Dan. 7:23, ATB; bandingkan dengan Dan. 8:23–25).
+- Kegiatan Penganiayaan Yang Sama. Binatang pertama dalam Wahyu 13 menganiaya semua orang yang tidak mahu mengikutinya dan menyembahnya (Why. 13:7), sama seperti tanduk kecil dalam Daniel 7 dan 8 (Dan. 7:25; Dan. 8:10, 24, 25). Perhatikan bahawa tempoh penganiayaan itu, iaitu “satu masa, dua masa dan setengah masa” (Why. 12:14), atau tempoh yang setara dengannya, iaitu “empat puluh dua bulan” (Why. 13:5, ATB), merujuk kepada tempoh penganiayaan yang sama, yang bermula pada tahun 538 TM dan berakhir pada tahun 1798 TM (lihat Dan. 7:25).
+- Pengharapan Dan Janji Pembenaran Yang Sama. Berbeza daripada mereka yang akan menyembah binatang pertama dalam Wahyu 13, mereka yang menentang dan tidak menyembahnya akan mempunyai nama yang tertulis di dalam kitab kehidupan Anak Domba (Why. 13:8). Dengan cara yang sama, dalam Daniel 7, nabi itu menjanjikan bahawa kekuasaan akan diambil daripada tanduk kecil dan diberikan kepada orang-orang kudus milik Tuhan Yang Maha Tinggi (Dan. 7:27). Selaras dengan itu, Daniel 8 menjanjikan bahawa zaman akhir ditandai dengan suatu Hari Pendamaian syurgawi (Dan. 8:14), yang membawa berita baik tentang keselamatan dan pendamaian bagi umat Tuhan, serta keputusan penghakiman terhadap tanduk kecil (Dan. 8:25). Peperangan besar antara kebaikan dengan kejahatan berakhir dengan kemenangan Tuhan. Kekuasaan yang diberikan oleh naga kepada binatang pertama dalam Wahyu 13 akan diambil daripadanya dan diberikan kepada mangsanya, iaitu umat Tuhan yang dianiaya (Dan. 7:27). Mengenai kuasa jahat agama-politik yang dilambangkan oleh tanduk kecil dan binatang laut dalam Wahyu 13, Daniel 8 memberikan amaran bahawa “‘dia akan dihancurkan bukan oleh tangan manusia’” (Dan. 8:25, ATB)..
+
+### Bahagian III: Penerapan
+
+Keghairahan dan tekad naga untuk menentang umat Tuhan seharusnya menyedarkan kita tentang perlunya membuat persediaan menghadapi ancaman tersebut. Apakah beberapa sifat yang diharapkan ada pada umat yang sisa, yang akan menghadapi binatang yang keluar dari dalam laut seperti yang digambarkan dalam Wahyu 13? Apakah isu utama yang akan menjadi cabaran kepada umat Tuhan pada akhir zaman? Dalam bahagian-bahagian di bawah, sila cari jawapan terhadap soalan-soalan ini dengan lebih lanjut bersama kelas anda.
+
+**Kualiti**. Sifat pertama umat Tuhan yang sisa ialah keupayaan mereka untuk mendengar Firman Tuhan (Why. 13:9). Perhatikan bahawa sifat ini pertama kali disebut dalam berkat yang memperkenalkan kitab Wahyu, yang memberkati orang yang “membaca” dan mereka yang “mendengar perkataan-perkataan nubuat ini” (Why. 1:3, ATB). Alasan di sebalik berkat ini menjadi semakin jelas apabila kita semakin menghampiri akhir zaman, “kerana waktunya sudah dekat” (Why. 1:3, ATB). Perkataan-perkataan nubuatan itu bukan sahaja harus difahami dengan akal fikiran kita (1 Raj. 3:9; Why. 2:7; Why. 3:22), tetapi juga harus mendorong kita kepada komitmen dan ketaatan (Ul. 6:4–9).
+
+Sifat kedua umat Tuhan yang sisa ialah kesabaran dan iman (Why. 13:10). Kesabaran kita harus berasaskan iman dan dipupuk olehnya.
+
+1. Bagaimanakah anda memupuk sifat kesabaran dan iman dalam perjalanan hidup anda bersama Tuhan?
+2. Apakah lagi yang boleh anda lakukan untuk memupuk komitmen, ketaatan dan pemahaman terhadap Firman Tuhan?
+
+**Penyembahan.** Isu utama yang menjadi pertaruhan pada akhir zaman, seperti yang ditunjukkan dalam Wahyu 13, ialah penyembahan—siapa yang kita sembah dan bagaimana kita menyembah. Ramai orang akan tergoda untuk menyembah binatang itu dan bukannya Tuhan (Why. 13:4).
+
+1. Memandangkan binatang itu telah menampilkan dirinya sebagai Tuhan dan akan terus berbuat demikian, bagaimanakah kita dapat melatih kepekaan rohani untuk membezakan penyembahan yang benar daripada penyembahan yang palsu?
+2. Apakah yang boleh kita lakukan supaya penyembahan kita berasaskan Tuhan dan bukannya budaya atau cita rasa kita sendiri?
