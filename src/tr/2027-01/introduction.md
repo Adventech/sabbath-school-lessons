@@ -1,0 +1,17 @@
+### Mesih: Yıldönümü, M.S. 27–2027
+
+Bu yıl özel bir yıl dönümü anıyoruz. Bu, bir ulusun kuruluşu, bir savaşın sona ermesi ya da büyük bir bilimsel başarının yıldönümü değil. Bu tür anmalar ne kadar önemli olursa olsun, İsa’nın vaftizinin 2.000. yıldönümüyle karşılaştırıldığında önemsiz kalır (bkz. Mat. 3:13–17; Mar. 1:9–11; Luk. 3:21, 22). Bu vaftiz, O’nun Mesih olarak meshedilmesiyle başlayan hizmetinin de başlangıcıydı. O’nun hizmeti, ölümü ve dirilişi sayesinde Tanrı bizi sevgili Oğlu’nda lütfuna kabul etti (bkz. Ef. 1:6). Mesih’in gerçekleştirdiği bu kurtuluş, bize bugün bu dünyada bizi yoran ve yıpratan hiçbir şeyin bulunmadığı bir dünyada sonsuz yaşam vaat ediyor. (Buna kıyasla, Apollo’nun Ay’a inişi pek de önemli görünmüyor.)
+
+Evet, tam 2.000 yıl önce, bu yıl, bu mevsimde, yarım binyıldan fazla bir süre önce verilen Daniel’in 70 haftalık peygamberlik sözünün (Dan. 9:24–27) şaşırtıcı biçimde yerine gelmesiyle, Nasıralı İsa Şeria Irmağı’nda vaftiz edildi. “İsa vaftiz olur olmaz sudan çıktı. O anda gökler açıldı ve İsa, Tanrı’nın Ruhu’nun güvercin gibi inip üzerine konduğunu gördü” (Mat. 3:16). Ve hemen ardından, o gün orada bulunanlar ve bugün bizler için göğün onayını doğrulamak amacıyla, yukarıdan Baba’nın sözleri yankılandı: “Sevgili Oğlum budur, O’ndan hoşnudum” (Mat. 3:17).
+
+İsa, bu andan itibaren, Daniel 9:24–27 ayetlerinde de bildirilen, Golgota’da doruk noktasına ulaşan yeryüzündeki üç buçuk yıllık hizmetine başladı. Golgota’da İsa, “bizler günah karşısında ölelim, doğruluk uğruna yaşayalım diye, günahlarımızı çarmıhta kendi bedeninde yüklendi” (1Pe. 2:24).
+
+Yine de, Mesih’in ilk gelişinde ne kadar sevinsek de, İsa’daki umudumuzun tam anlamıyla gerçekleşmesi O’nun ikinci gelişinde olacaktır. O zamana kadar, ölülerimiz ölüm uykusunda uyumaktadır ve biz de bu uykuya dalabiliriz. Mesih’in ilk gelişinden bu yana geçen 2.000 yıl zorlu ve acımasız geçti; üstelik koşullar giderek kötüleşiyor. Bu yüzden, bizi günaha düşmüş insanlığımızın durumundan ve onun yarattığı bu acı dolu dünyadan kurtarmak için, Kuzu olan Mesih’in Aslan olarak geri dönüşünü sabırsızlıkla bekliyoruz.
+
+Bu uzun ve zorlu yıllar boyunca cesaretimizi yitirmememize yardımcı olmak için bize son zamana dair peygamberlik sözleri verilmiştir. Bu peygamberlik sözlerinin hepsi, İsa’yı üstlendiği çeşitli ilahi görevlerle bize tanıtmaktadır.
+
+Örneğin, Daniel 2. bölümde İsa’yı bu dünyaya son verip yeni bir dünyanın yolunu açan, ikinci gelişinde geri dönecek Olan olarak görüyoruz. Daniel 7. bölümde O’nu, “insanoğluna benzer biri” olarak ve kutsalların lehine hüküm verilmesiyle ilişkili olarak görüyoruz (bkz. Dan. 7:13, 22). Daniel 8. bölümde O’nu gökteki tapınakta “Gök Ordusu’nun Önderi” olarak görüyoruz (Dan. 8:11). Daniel 9. bölümde O’nu öldürülecek olan Meshedilmiş Kişi, yani Mesih olarak görüyoruz (Dan. 9:26). Vahiy 12. bölümde O’nu Tanrı’nın tahtına alınan Çocuk olarak görüyoruz.
+
+Bunlar yalnızca birkaç örnektir. Rab, bu ve diğer peygamberlik sözleri aracılığıyla “görünür ve görünmez dünya arasına giren perdeyi” (Ellen G. White, Eğitim, s. 304) aralayarak, başka türlü göremeyeceğimiz gerçekleri bize açıklıyor. Evet, son zamana dair bu peygamberlik sözlerinde açıklanan her şeyin merkezinde İsa vardır. Bugün, 2.000 yıl sonra, O’nun vaftizini anarken, kendi başına bize hiçbir umut sunmayan bu dünyada, O’nun bize verdiği umutla seviniyoruz.
+
+_Ángel Manuel Rodríguez, Th.D., pastörlük, öğretim üyeliği ve ilahiyatçılık yaptığı meslek yaşamının ardından emekli olmuştur._
