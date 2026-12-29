@@ -55,10 +55,10 @@ Ulas kembali Daniel 2 bersama kelas anda. Kemudian, pimpin kelas anda dalam perb
 
 Minta kelas anda memperhatikan permainan bahasa dalam perkaitan antara “tanah liat” dengan “besi” dalam Daniel 2. Apakah yang ingin disampaikan oleh penulis Alkitab melalui ciri-ciri sastera berikut?
 
-(a) Percampuran?<br>
-(b) Timbal balik?<br>
-(c) Pergelutan?<br>
-(d) Persaingan?<br>
+(a) Percampuran?\
+(b) Timbal balik?\
+(c) Pergelutan?\
+(d) Persaingan?\
 (e) Kepentingan tanah liat yang melebihi besi?
 
 **Penerapan Politik**

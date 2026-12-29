@@ -64,6 +64,4 @@ Convideu els vostres alumnes a reflexionar sobre les preguntes següents com a p
 3. Com testimonien les meves paraules i converses la meva esperança en un regne de pau i de justícia?
 4. De quines maneres afecta la meva esperança en la vinguda de Crist la meva feina diària?
 5. Com afecta la meva esperança en la Segona Vinguda la relació amb el meu cònjuge i amb els meus companys?
-6. Quan va ser l’última vegada que vaig compartir amb algú de fora de l’església la meva esperança en la vinguda de Jesús?
-
-`Notes`
+6. Quan va ser l’última vegada que vaig compartir amb algú de fora de l’església la meva esperança en la vinguda de Jesús?)

@@ -83,6 +83,4 @@ Instruccions: Debateu les preguntes següents amb la vostra classe.
 2. Com doneu testimoni de l’acte de salvació de Déu a la vostra vida?
 3. Què podeu assenyalar a la vostra vida que demostri que Déu us ha alliberat de l’esclavitud del pecat i us ha donat una vida de justícia?
 4. Llegiu Gn 50:20 i Dn 12:1-3; Pr 25:21, 22 i Rm 12:20. Per què l’acte de convertir el vostre enemic en amic és qualificat com a testimoni de l’acte de redempció de Déu a la vostra vida?
-5. Demaneu als membres de la classe que recordin episodis del seu passat en què Déu va transformar el mal en bé. Convideu un voluntari a compartir un episodi amb la classe.
-
-`Notes`
+5. Demaneu als membres de la classe que recordin episodis del seu passat en què Déu va transformar el mal en bé. Convideu un voluntari a compartir un episodi amb la classe.)
