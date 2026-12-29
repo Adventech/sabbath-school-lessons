@@ -65,6 +65,4 @@ Reflexioneu sobre les declaracions següents i reaccioneu-hi, i després debateu
 
 Justícia amb amor
 
-Quin hauria d'haver estat l'enfocament correcte de l'amor amb justícia envers l'home sense sostre? I envers el nen?
-
-`Notes`
+Quin hauria d'haver estat l'enfocament correcte de l'amor amb justícia envers l'home sense sostre? I envers el nen?)
