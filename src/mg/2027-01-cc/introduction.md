@@ -1,23 +1,56 @@
-### Teny vitsivitsy momba izay hianarantsika...
+### Tany aloha sy Aty aoriana
 
-Ny tanjon'ny *Vato Fehizoro Mampiray* dia ny hitarika anao ho any amin'ny Baiboly mba hahitanao ny tantara lehibe momba an'Andriamanitra sy ny olombelona. Manomboka amin'ny taranaka voalohany tany Edena ity tantara lehibe ity ary mitohy hatramin'ny taranakao ankehitriny. Mitantara ny fiainan'ny olona izany, sy ny fifandraisan'Andriamanitry ny tontolo rehetra amin'izy ireo.
+Ny tanjon'ny lesona "Fifandraisana: Vato fehizoro" dia ny hitarika anao ho eo amin'ny Baiboly mba hahitanao ilay tantara lehibe mikasika an'Andriamanitra sy ny olona. Niainga avy tany amin'ny taranaka voalohany tao Edena izany tantara lehibe izany ka mitohy hatraty amin'izao taranaka misy anao ankehitriny izao. Mikasika ny fiainan'ny olona omban'ny fifandraisan'ilay Andriamanitr'izao rehetra izao aminy izany.
 
-Raha mitady teny avy amin'Andriamanitra izay tena marina sy tena misy ianao, dia mirakitra ny hafatry ny Soratra Masina ny *Vato Fehizoro Mampiray*, ary manentana anao hampifandray izany amin'ny fiainanao andavanandro.
+Raha mitady teny iray marina avy amin'Andriamanitra ianao, ny lesona "VATO FEHIZORO MAMPIRAY" dia misintona ny hafatry ny Soratra Masina ary mihaika anao hampifandray izany amin'ny fiainanao.
 
-Tsy vitan'ny hoe marina ny Tenin'Andriamanitra fa mafy orina toy ny vatolampy koa. Hatramin'ny taranaka voalohany nandre ny feon'Andriamanitra tao amin'ny saha tany Edena, ka hatramin'ireo olona farany hijoro eo anatrehan'i Kristy amin'ny fiaviany fanindroany, dia azo itokiana ny Tenin'Andriamanitra, ary mbola ho azo itokiana hatrany.
+Tsy vitan'ny hoe marina fotsiny ihany ny Tenin'Andriamanitra, fa azo itokiana tahaka ny vatolampy mihitsy izany. Na ho an'ireo taranaka voalohany nandre ny Tenin'Andriamanitra tao amin'ny saha Edena, na ho an'ny antokon'olona hijoro eo anatrehan'i Kristy amin'ny Fiaviany fanindroany, ny Tenin'Andriamanitra dia azo antoka ary mbola azo antoka hatrany.
 
-Tonga amintsika amin'ny alalan'ny tantaran'ireo olona nihaona taminy ny teny avy amin'Andriamanitra; nanapa-kevitra izy ireo na hanaraka Azy, na hiala aminy.
+Ny teny avy amin'Andriamanitra dia tonga amintsika ao amin'ny tantaran'ireo olona nihaona Taminy ka nandray fanapahan-kevitra hanaraka Azy na hivily lalan-kafa. **Tantara. Marina. Azo itokiana.** Hahita anankiray ianao ao amin'ny fizarana hoe "Tontolon'ny tantara" ao anatin'ny lesona tsirairay. Ny fizarana "Fanontaniana avy amin'ny tantara" kosa dia ny fahamarinana na anatra avy amin'ny tantara azonao ampiharina eo amin'ny fiainana.
 
-**Tantara marina azo itokiana.** Hahita iray amin'izany ianao ao amin'ny fizaràna *Tontolon'ny tantara* isaky ny lesona. Ny fizaràna *Fanontaniana avy amin'ny tantara* kosa hanome anao fomba hikarohana ireo fahamarinana azonao ampiharina eo amin'ny fiainanao. Hahita ireto koa ianao isaky ny lesona:
+Ho hitanao ao anatin'ny lesona tsirairay avy koa ireto manaraka ireto:
 
-- **Ny hevitrao?** — asa fisainana hanomanana ny sainao sy ny fonao ho amin'ny tantara manaraka. Isaky ny manatona tantara ao amin'ny Baiboly ianao, dia manatona azy ao anatin'ny tantara iainanao isan'andro.
-- **Fantatrao ve?** — antontan'isa na famaritana fohy izay mandalina kokoa ny tantara, na manome fampahalalana mahasoa mifandraika amin'ny lesona.
-- **Andininy fototra** — andininy iray manasongadina hevi-dehibe iray avy amin'ny tantara. Toerana tsara ihany koa izy io hahitanao andininy azonao tadidina an-tsaina sy tehirizina ho ampiasaina any aoriana.
-- **Fanantitranterana** — andininy vitsivitsy hafa avy ao amin'ny Soratra Masina izay manantitrantitra ireo hevi-dehiben'ny lesona. Mety hahita ny fifandraisan'ireo andininy ireo amin'ny tantara ao amin'ny Baiboly sy amin'ny fiainanao manokana ianao.
-- **Indray mihelatra** — topy maso fohy momba izay nosoratan'i Ellen G. White mikasika ilay tantara. Ireo tara-pahazavana kely manazava ny andalan-tsoratra ireo dia hanome anao topy maso ihany koa ny amin'izay miandry anao ao amin'ny famakiana atolotra isan-kerinandro (jereo ny *andalan-teny vakina amin'ity herinandro ity* eo amin'ny faran'ny lesona tsirairay), avy amin'ireo bokin'ny Fanahin'ny Faminaniana momba ireo tantara, andiany «Conflict of the Ages».
-- **Fijery hafa** — teny nalaina iray na roa izay hanome fahatakarana lalindalina kokoa ny hafatra fototry ny lesona.
-- **Fampiharana** — torolalana hahatonga ireo fahamarinana momba an'Andriamanitra ao amin'ny tantara ho anao manokana. Ianaro mandritra ny herinandro ny lesona ao amin'ny Baiboly ho fiomanana amin'ny Sekoly Sabata. Amin'ny Sabata dia hanana fahafahana ianao hamerina, hifanakalo hevitra ary hanitatra izay nianaranao miaraka amin'ny mpampianatra anao sy ireo mpianatra hafa ao amin'ny kilasinao. Isan'andro mandritra ny herinandro dia hotarihina handinika fizaràna iray amin'ny lesona ianao, hampifandray izany amin'ny tantara iainanao, ary hampihatra aminao manokana ny hafatra avy amin'Andriamanitra.
+- **Ny hevitrao?** — Fampiasan-tsaina natao hanomanana ny sainao sy ny fonao hifandray mivantana amin'ny tantara manaraka eo. Isaky ny mandinika tantara iray ao amin'ny Baiboly ianao dia efa ao anatin'ny tontolon-kevitry ny tantara iainanao isan'andro sahady.
+- **Fantatrao ve?** — Antontan'isa vitsivitsy na fanazavana izay mitrandraka lalindalina kokoa ny tantara na manome trangan-javatra voaporofo hoenti-manampy eo amin'ny fahazoana ny lesona.
+- **Andininy fototra** — Andininy anankiray manasongadina ny foto-kevi-dehibe ao amin'ny tantara. Fizarana lehibe ihany koa io izay ahitana ireo andininy azonao tadidiana sy tehirizina mba hampiasaina amin'ny manaraka.
+- **Fanantitranterana** — Andininy vitsivitsy hafa avy ao amin'ny Soratra Masina izay manamafy ireo foto-kevi-dehibe ao amin'ny lesona. Ho hitanao fa misy ifandraisany amin'ny tantara ara-Baiboly sy amin'ny fiainanao mihitsy koa ireo.
+- **Indray mihelatra** — Mijery izay voalazan'i EGW mikasika ny tantara. Ireo fahazavana kely mandefa ny tarany eo amin'ny andinin-tSoratra Masina ireo dia hitarika anao ihany koa hijery ireo vakiteny atolotra isan-kerinandro, hoenti-manazava ny lesona, dia ny andalan-teny ao amin'ny bokin'ny Fanahin'ny Faminaniana, azon'i EGW avy tamin'ny tsindrimandry.
+- **Fijery hafa** — Andalan-teny anankiroa nalaina avy tamin'ny boky nosoratan'olona samihafa, na mpanoratra amin'izao fotoana izao izany na teo amin'ny tantara, izay mety hanokatra fomba fijery somary miavaka mikasika ny hafatra lehibe raketin'ny lesona.
+- **Fampiharana** — Toro lalana hahatonga ireo fahamarinana momba an'Andriamanitra ao amin'ny tantara ho tena iainanao tokoa. Ity fizarana ity no anombohy ny fianarana raha hianatra manokana ity lesona ity ianao, mialoha na aorian'ny hianarana azy any amin'ny kilasin'ny Sekoly Sabata. Isan'andro mandritra ny herinandro dia hotarihina handinika ny anankiray amin'ireo fizarana ao anatin'ny lesona ireo ianao, sy hampifandray izany amin'ny tantara iainanao ary hampihatra eo amin'ny fiainanao manokana ny hafatra avy amin'Andriamanitra.
+- **Fanamarihana** — Aza hadinoina ny mijery ny drafitra ho an'ny vakiteny.
 
-Tongasoa eto amin'ny *Vato Fehizoro Mampiray*. — Ny Mpandrindra
+### Fanafohezan-teny ampiasaina mandritra ny fianarana
 
-FANAMARIHANA: Aza adino ny mijery ny fandaharam-pamakiana.
+- **and.**: andininy
+- **Apôk.**: Apôkalipsy, TV
+- **Asa.**: Asan'ny Apôstôly, TV
+- **b.**: boky (volume)
+- **Deo.**: Deoterônômia, TT
+- **Efes.**: Epistily ho an'ny Efesianina, TV
+- **EGW**: Ellen Gould White
+- **Ezek.**: Ezekiela, TT
+- **Mpits.**: Mpitsara, TT
+- **Eks.**: Eksôdôsy, TT
+- **Gen.**: Genesisy, TT
+- **GC**: The Great Controversy / Hery Mifanandrina, EGW
+- **Gal.**: Galatianina, TV
+- **HM**: Hery Mifanandrina / The Great Controversy, EGW
+- **Hôs.**: Hôseà, TT
+- **IFM**: Ilay Fitiavana Mandresy / The Desire of Ages, EGW
+- **Isa.**: Isaia, TT
+- **Jak.**: Jakôba, TV
+- **Jao.**: Jaona, TV
+- **Jer.**: Jeremia, TT
+- **Lev.**: Levitikôsy, TT
+- **Lio.**: Lioka, TV
+- **Kôr.**: Kôrintianina, TV
+- **Mat.**: Matio, TV
+- **Ohab.**: Ohabolana, TT
+- **Pet.**: Petera, TV
+- **Rôm.**: Rômanina, TV
+- **Sal.**: Salamo, TT
+- **t.**: takila
+- **tt.**: takila roa fara fahakeliny
+- **TT**: Testamenta Taloha
+- **TV**: Testamenta Vaovao
+- **VM**: Vavolombelona Mahery
