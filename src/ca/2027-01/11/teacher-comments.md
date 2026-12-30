@@ -55,6 +55,4 @@ Aplicació ètica: Els missatges dels tres àngels també afecten la manera com 
 
 Aplicació d’adoració: El manament del primer àngel d’«adorar-lo» (Ap 14:7) fa referència a la manera com responem a Déu com a Creador, mentre estudiem i compartim la seva Paraula i mentre preguem i cantem himnes. El manament «adoreu-lo» també inclou la manera com tractem la terra com a creació seva (ecologia), gaudim del do de l’aliment de Déu (dieta) i tractem el nostre cos (salut).
 
-Aplicació teològica: Els missatges dels tres àngels tracten de la llei i l’evangeli, que vol dir «els manaments de Déu i la fe de Jesús» (Ap 14:12). Quan estudieu, prediqueu o ensenyeu, considereu què té a dir Déu des dels dos Testaments, que són els dos testimonis que es mantenen davant el Senyor de tota la terra (Ap 11:3–6; llegiu també Za 4:3, 11–14).
-
-`Notes`
+Aplicació teològica: Els missatges dels tres àngels tracten de la llei i l’evangeli, que vol dir «els manaments de Déu i la fe de Jesús» (Ap 14:12). Quan estudieu, prediqueu o ensenyeu, considereu què té a dir Déu des dels dos Testaments, que són els dos testimonis que es mantenen davant el Senyor de tota la terra (Ap 11:3–6; llegiu també Za 4:3, 11–14).)

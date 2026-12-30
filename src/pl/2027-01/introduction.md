@@ -10,6 +10,8 @@ Przez te i podobne proroctwa Pan odsuwa zasłonę „między światem widzialnym
 
 ---
 
+{"style": {"text": {"size": "sm"}}}
 <sup>1</sup> Ellen G. White, Wychowanie, Warszawa 1992, s. 213.
 
+{"style": {"text": {"size": "sm"}}}
 <sup>2</sup> Autorem Lekcji Biblijnych 1/2027 jest dr Ángel Manuel Rodríguez, emerytowany pastor, wykładowca akademicki i teolog. Był między innymi dyrektorem Instytutu Badań Biblijnych przy Generalnej Konferencji Kościoła Adwentystów Dnia Siódmego (przyp. tłum.).

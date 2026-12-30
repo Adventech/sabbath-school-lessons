@@ -28,11 +28,11 @@ Yesaya 53 terletak di bahagian akhir satu rangkaian nyanyian dalam kitab Yesaya 
 
 Nyanyian keempat, iaitu Yesaya 53, merupakan yang paling panjang antara Nyanyian-nyanyian Hamba dan menjadi kemuncak dari segi penulisan serta tema bagi keseluruhan nyanyian tersebut. Teks nyanyian keempat ini dibahagikan kepada lima bahagian, setiap satunya terdiri daripada tiga ayat, dan disusun dalam struktur kiastik:
 
-A Pemuliaan Hamba (Yes. 52:13–15)<br>
-B Penghinaan terhadap Hamba (Yes. 53:1–3)<br>
-C Pendamaian oleh Hamba (Yes. 53:4–6)<br>
-B1 Penghinaan terhadap Hamba (Yes. 53:7–9)<br>
-A1 Pemuliaan Hamba (Yes. 53:10–12)
+- A Pemuliaan Hamba (Yes. 52:13–15)
+	- B Penghinaan terhadap Hamba (Yes. 53:1–3)
+		- C Pendamaian oleh Hamba (Yes. 53:4–6)
+	- B1 Penghinaan terhadap Hamba (Yes. 53:7–9)
+- A1 Pemuliaan Hamba (Yes. 53:10–12)
 
 Idea utama petikan ini ialah penderitaan dan kematian Hamba untuk tujuan pendamaian. Idea ini muncul dalam lapan daripada dua belas ayat (Yes. 53:4–8 dan Yes. 53:10–12). Idea ini juga ditekankan dengan lebih kuat dalam bahagian tengah (Yes. 53:4–6) dan diterangkan menggunakan istilah serta gambaran yang diambil secara langsung daripada sistem ibadah dalam kitab Imamat.
 
