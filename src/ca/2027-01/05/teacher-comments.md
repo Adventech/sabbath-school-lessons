@@ -59,6 +59,4 @@ Cert o fals: El requisit previ per entendre les Escriptures és el reconeixement
 La pregària suplicant. Després d’escorcollar els textos, Daniel prega a Déu que perdoni i actuï a favor del seu poble. Aquesta súplica, que conté set pregàries explícites, és la pregària més llarga del llibre de Daniel.
 
 1. Identifiqueu les set parts de la pregària de Daniel a Daniel 9.
-2. Irònicament, l’àngel respon dient que havia sentit la pregària de Daniel «al començament» (Dan. 9:23), tot i que va tardar a respondre. Tanmateix, per què es pot argumentar que aquesta pregària, i el retard posterior de la resposta, van ser necessaris per a l’enteniment de la visió per part de Daniel?
-
-`Notes`
+2. Irònicament, l’àngel respon dient que havia sentit la pregària de Daniel «al començament» (Dan. 9:23), tot i que va tardar a respondre. Tanmateix, per què es pot argumentar que aquesta pregària, i el retard posterior de la resposta, van ser necessaris per a l’enteniment de la visió per part de Daniel?)
