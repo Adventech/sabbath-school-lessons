@@ -1,0 +1,20 @@
+---
+  audio:
+    - artist: Суботня Школа
+      tracks:
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2026-12-26.m4a
+          target: uk/2027-01/01/01
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2026-12-27.m4a
+          target: uk/2027-01/01/02
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2026-12-28.m4a
+          target: uk/2027-01/01/03
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2026-12-29.m4a
+          target: uk/2027-01/01/04
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2026-12-30.m4a
+          target: uk/2027-01/01/05
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2027-01-01.m4a
+          target: uk/2027-01/01/06
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2027-01-02.m4a
+          target: uk/2027-01/01/07
+        - src: https://sabbath-school-media-tmp.s3.us-east-1.amazonaws.com/audio/uk/2027-01/2027-01-03.m4a
+          target: uk/2027-01/02/01
