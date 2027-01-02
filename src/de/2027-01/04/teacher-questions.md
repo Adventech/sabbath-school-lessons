@@ -22,7 +22,7 @@ date:   22/01/2027
 
 Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
 
--   **"Im drittes Jahr Belsazars"** – Wer war Belsazar? Wo befinden wir
+-   **"Im dritten Jahr Belsazars"** – Wer war Belsazar? Wo befinden wir
     uns hier geschichtlich?
     -   Übersicht Kapitel 5-8
         -   Kapitel 5: beschreibt Belsazars und Babylons Untergang
@@ -55,8 +55,8 @@ Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
         wächst?
     -   Wie versteht ihr die Aussage, dass das Horn einige vom Heer des
         Himmels auf die Erde wirft?
-        -   (Parallele zu Daniel 7,25; Sterne: anhand von Daniel 12,2 &
-            Genesis 12,1-3 = Engel oder Gläubige).
+        -   (Parallele zu Daniel 7,25; Sterne: anhand von Daniel 12,3 &
+            Genesis 15,5 = Engel oder Gläubige).
 
 **Daniel 8,11–12**
 
@@ -81,7 +81,7 @@ Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
             > über das Seleukidische Reich (eines der 4 Nachfolgereiche
             > Alexanders des Großen). Er verbot die jüdische
             > Religionsausübung und schändete 167 v. Chr. den Tempel.
-            > Dieser wurde 164 n. Chr. wieder eingeweiht. Manche
+            > Dieser wurde 164 v. Chr. wieder eingeweiht. Manche
             > Evangelikale sehen hier einen Zeitraum von 2300 Morgen-
             > und Abendopfern = 1150 buchstäblichen Tagen, die der
             > Tempel in Jerusalem entweiht war. **Probleme mit dieser
@@ -95,7 +95,7 @@ Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
             > ebenfalls Rom ist. 2.) Es geht in der Prophetie in Daniel
             > 2-7 immer um ganze Reiche, nicht um Einzelherrscher.
             > Antiochus regierte eine extrem kurze Zeit und blieb
-            > letztlich ganz unbedeutend. Er war nur der 7. von 27
+            > letztlich ganz unbedeutend. Er war nur der 8. von 27
             > Königen der Seleukiden. 3.) Wenn wir codierte Zeitspannen
             > in anderen prophetischen Texten mit dem Jahr-Tag-Prinzip
             > auslegen (z. B. die 70 Wochen aus Daniel 9 oder die 1260
@@ -132,7 +132,7 @@ Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
             -   Hintergründe: In der Bibel sind "codierte Zeitspannen"
                 im Kontext einer prophetischen Vision (70 Wochen, 42
                 Monate, 3 1/2 Zeiten, 1260 Tage) auch an anderen Stellen
-                nicht wörtlich zu verstehen. Außerdem wirf Daniel 9
+                nicht wörtlich zu verstehen. Außerdem wirft Daniel 9
                 Licht auf Daniel 8, wo die 70 Wochen auch von der
                 Perserzeit bis zum Messias ins 1. Jahrhundert n. Chr.
                 reichen. Buchstäblich verstanden wären die 2300 Abend
@@ -153,7 +153,7 @@ Ergänzende Fragen/Informationen zu den Hintergründen von Daniel 8:
     zu verstehen? Wer könnte dir dabei helfen?
 -   Warum messen wir diesem Kapitel als Adventisten so viel Bedeutung
     zu?
--   Was bedeutete es für uns heute, zu wissen, dass das Heiligtum wieder
+-   Was bedeutet es für uns heute, zu wissen, dass das Heiligtum wieder
     gereinigt wird?
 
 Weitere Fragen oder Ideen? - du bist herzlich zur Mitarbeit eingeladen:

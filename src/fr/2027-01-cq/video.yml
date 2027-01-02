@@ -1,2 +1,7 @@
 ---
-  video: []
+  video:
+    - artist: Entre 2 versets
+      clips:
+        - src: https://sabbath-school-media-tmp.s3.amazonaws.com/fr/ca/fr-ca-inv-2027-01-01.mp4
+          target: fr/2027-01-cq/01
+          thumbnail: https://sabbath-school-media-tmp.s3.amazonaws.com/fr/ca/fr-ca-inv-2027-01-01.webp
