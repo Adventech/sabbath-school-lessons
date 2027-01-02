@@ -1,0 +1,16 @@
+---
+  title: "Stórkostlegir heimsendaspádómar"
+  description: "Á þessu ári höldum við upp á einstök tímamót."
+  human_date: "Janúar · Febrúar · Mars 2027"
+  start_date: "26/12/2026"
+  end_date: "26/03/2027"
+  color_primary: "#2E4161"
+  color_primary_dark: "#1E2C44"
+  splash: true
+  credits:
+    - name: Lexíuhöfundur
+      value: "Ángel Manuel Rodríguez, Th.D."
+    - name: Þýðing
+      value: "Einar Valgeir Arason"
+    - name: Prófarkalestur
+      value: "Stefán Stefánsson og Vigdís Linda Jack"
