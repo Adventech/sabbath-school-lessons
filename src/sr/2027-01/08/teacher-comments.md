@@ -1,0 +1,48 @@
+---
+title:  Dete, Crkva i Aždaja – Otkrivenje 12. poglavlje
+date:  19/02/2027
+---
+
+### PRVI DEO: OPŠTI PREGLED
+
+**Ključni tekstovi:** Otkrivenje 12,17
+
+**Središte proučavanja:** Otkrivenje 12
+
+Tokom svog izgnanstva na Patmosu, apostol Jovan dobija viziju božanske svetinje na nebu, sa posebnim fokusom na kovčeg zaveta u Svetinji nad svetinjama (Otkrivenje 11,19). Kontekst Jom Kipura, Dana pomirenja/dana suda, čini samu pozadinu vizije „Deteta, Crkve i Aždaje“ (tema naše lekcije). Usred neba, koje otkriva kovčeg zaveta i ističe dobru vest o oproštaju greha, pojavljuje se znak prelepe žene okružene suncem i mesecom i krunisane sa 12 zvezda, što je aluzija na Jakova i Liju (1. Mojsijeva 37,9-11), koji su, računajući i Rahilju, doneli na svet 12 plemena Izrailjevih (1. Mojsijeva 49,28).
+
+Žena je značajan simbol u bračnoj metafori koja preovladava u biblijskoj kulturi. Žena predstavlja Božji narod i predstavlja ideju neveste, Božje voljene. Pesma nad pesmama i proroci svedoče o ovoj ljubavnoj vezi između Boga i Njegovog naroda. Žena takođe prenosi ideju obećanja života i mesijanskog spasenja. Ovu ideju vidimo kao eho u imenu prve žene, Eve, *ḥawwāh*, ime koje potiče od reči *ḥayyîm*, „živa“. Značenje Evinog imena je proročka aluzija na mesijansko proročanstvo u tekstu 1. Mojsijeva 3,15, koje pokreće veliki sukob na nebu i na zemlji između zmije i mesijanskog deteta.
+
+### DRUGI DEO: KOMENTAR
+
+**Napetost na nebu.** Problem zla nije ograničen samo na ljudsku sferu. Zlo je kosmički problem. Proroci Isaija i Jezekilj svedoče o ovom drevnom sukobu, koji je prvo izbio na nebu (Isaija 14,12-15; Jezekilj 28,14-18). Proročki tekstovi ne pružaju nikakav poseban uzrok ili kontekst koji bi objasnio šta se tada dogodilo. Izbijanje zla je iracionalno. Ovaj događaj je bio toliko neočekivan i zapanjujući, da prorok Isaija uvodi svoju opasku, u vezi sa ovim izbijanjem, uzvikom, koji ponavlja dva puta: „Kako...?“ „Kako...?“ (Isaija 14,12). Ova ponavljanja reči „kako“ odnose se na nejasnu misao, koja je izbila niotkuda u srcu Lucifera, čije ime je značilo „svetlonoša“. Tako je paradoksalno iz svetlosti nastala tama.
+
+Kao eho ove ideje, Jezekilj se takođe čudi zbog ovog neočekivanog rođenja zla od strane nekoga ko je bio stvoren kao „savršen“ (Jezekilj 28,15). Oba proroka, Jezekilj i Isaija, osuđuju istu zlu nameru Lucifera, naime, želju da se zauzme Božje mesto. Isaija otkriva ovu težnju začetu u umu palog anđela: „A govorio si u srcu svom: izaći ću na nebo… izjednačiću se s višnjim“ (Isaija 14,13.14). Slično tome, Jezekilj uočava isto to: „Srce se tvoje ponese“ (Jezekilj 28,17). Dva proroka predviđaju istu posledicu: silazak sa najvišeg na najniže mesto (Isaija 14,15; Jezekilj 28,18). Sotona, đavo, biće zbačen sa neba i bačen na zemlju (Otkrivenje 12,9).
+
+**Napetost na zemlji.** Prognan na zemlju, Lucifer će se odmah nastaniti u Edemskom vrtu, mestu koje mu je najpoznatije, jer ga podseća na nebeski Edem, mesto koje je on, heruvim zaklanjač, nekada naseljavao (Jezekilj 28,13.14). U zemaljskom Edemu, prerušen u prelepu zmiju, simbol zla na drevnom Bliskom istoku i u Bibliji (videti Isaija 27,1; uporediti sa tekstom Psalam 74,13.14), on je „prevario“ Evu (1. Mojsijeva 3,13; takođe pročitati 1. Mojsijeva 3,1-5), planirajući svoju obmanu „celog sveta“ (Otkrivenje 12,9). Proročanstvo opisuje sudbinu sveta kroz sliku borbe između zmije i ženinog potomstva. Iskupljenje palog čovečanstva je predviđeno u smislu kosmičke borbe između Mesije, koji je budući potomak žene, i sadašnje zmije. Međutim, pobeda nad zmijom koštaće života ovog borca. Proročanstvo dato u tekstu 1. Mojsijeva 3,15 predstavljeno je u biblijskoj naraciji kao Božji odgovor na ljudsku tragediju greha i smrti. Obraćajući se zmiji, koja je tvorac problema, Bog dodaje - u kontekst kletve i unutar kosmičke perspektive smrti - svoje obećanje i strategiju da se pozabavi i reši problem ljudskog greha. Na početku Svetog pisma, a zatim odjekujući kroz druge proročke tekstove, proročanstvo postavlja osnove biblijske teologije. Prva poruka koju učimo iz teksta 1. Mojsijeva 3,15 tiče se sudbine našeg ljudskog stanja; to je, u suštini, borba koja ima kosmički značaj, borba koja suprotstavlja sile života i dobra silama smrti i zla. Poruka nade već se može pratiti u samoj sintaksi teksta 1. Mojsijeva 3,15, u kojoj se seme koje se bori, a predstavlja čovečanstvo, zamenjuje sa „On“, što ukazuje na Gospoda. Bog je zauzeo mesto ljudi na bojnom polju. Ova neverovatna zamena se ponavlja nekoliko puta na stranicama Petoknjižja, imajući prizvuk refrena: „Gospod će se boriti za vas“, kao da je biblijski autor imao strahopoštovanje pred ovim božanskim upadom (2. Mojsijeva 14,13.14; 5. Mojsijeva 1,30; 5. Mojsijeva 3,22; 5. Mojsijeva 20,2-4). Isti princip je potvrđen u mesijanskom tekstu 1. Mojsijeva 3,15, gde Bog obećava da će se boriti za nas, zauzimajući naše mesto u borbi protiv sotone.
+
+Spasenje blagodaću, kao Božje delo, a ne naše, dato je, dakle, od samog početka ljudske istorije, kao jedino rešenje za tragediju greha. Božji potez, međutim, koštaće Ga života. „On“ iz teksta 1. Mojsijeva 3,15, koji je identifikovan kao Davidov Mesija u stihu 2. Samuilova 7,12 i kao Gospod u tekstu Psalam 110,5, zgaziće glavu zmije, ali će u istom procesu zmija Njega ugristi za petu i umreće. Smrt zmije, koja znači naše izbavljenje od smrti i zla, poklapa se sa smrću „Njega“.
+
+Ovo dešavanje podseća na misteriozni mehanizam levitske žrtve, u kojoj oproštaj, a samim tim i život grešnika, imaju za cenu život nevine životinje. Ova aluzija na levitsku žrtvu ne bi trebalo da bude iznenađujuća u ovom kontekstu, jer se stvarno žrtvovanje obavlja upravo tu, nakon što je izrečena kletva. U dramatičnom gestu, Bog silazi i pravi odeću za Adama i Evu od životinjskih koža (1. Mojsijeva 3.21).
+
+Dakle, prva poruka koju saznajemo iz teksta 1. Mojsijeva 3,15 tiče se spasenja sveta. Kako Jovan objašnjava, ovo spasenje se dešava „krvlju jagnjetovom“ (Otkrivenje 12,11). Jovan ovoj krvi, predviđajući, dodaje krv Božjeg naroda koji je patio pod zmijinim progonom (Otkrivenje 12,11). U sledećem pasusu, Jovan skicira glavne crte tog progona od trenutka kada je žena (Marija/Izrailj) rodila Mesijansko Dete (Otkrivenje 12,13), sve do vremena kraja, vremenskog perioda koji bi trebalo da traje „vreme i vremena i pola vremena“, kako je Danilo predvideo (Danilo 7,25; uporediti sa tekstom Otkrivenje 12,14). Upravo u tom kontekstu beznađa, Jovan se vraća svom bljesku nade koji je prethodno izrazio u vezi sa zmijinim gnevom (Otkrivenje 12,17; uporediti sa tekstom Otkrivenje 12,12). Sama činjenica da je aždaja/zmija ljuta i nestrpljiva, znak je da ona zna da je stigla do vremena kraja i da joj je ostalo malo vremena; stoga je zmijin gnev siguran znak našeg bliskog i neizbežnog iskupljenja.
+
+**Ostatak.** Jovanova vizija eshatološkog ostatka prati prethodne ratove koje je zmija vodila na nebu i na zemlji. Ovaj rat se tiče Božjeg naroda na kraju vremena koji ne samo da drži Božje zapovesti već ima i svedočanstvo Isusovo. U ovim poslednjim danima, zmija će usmeriti svu svoju energiju protiv poslednjeg potomstva žene, vraćajući nas tako u kontekst teksta 1. Mojsijeva 3,15. Zmija vidi ovaj trenutak kao svoju poslednju priliku da upravlja svetom prema svojim planovima. Istina koja se zastupa, dakle, nju razbesni, jer obnavlja ono što je svesno i vešto prekršila. Ova istina ponovo povezuje stvari koje je sotona tradicionalno nastojao da razdvoji: zakon i jevanđelje, ili „zapovesti Božije i veru Isusovu“ (Otkrivenje 14,12).
+
+Istina o poslednjem vremenu koja se objavljuje srušiće veštačku razliku između zakona i blagodati, pravde i ljubavi, suda i stvaranja, starog i novog zaveta, jer je to istina koja obuhvata celu Bibliju, od stvaranja i sedmog dana subote do eshatološkog Dana pomirenja. Ova istina je u srži trostruke anđeoske poruke. Dakle, ova istina o Danu pomirenja promovisaće pomirenje između Jevreja i hrišćana, kao i između srca očeva i srca njihove dece (Malahija 4,6).
+
+### TREĆI DEO: PRIMENA U ŽIVOTU
+
+Razgovarajte o sledećim pitanjima u svojim razredima.
+
+**Zlo je stvarno (pročitajte Otkrivenje 12,12).**
+
+1. Dok je Žak putovao po Africi, sreo se sa mnogim ljudima koji su govorili o đavolu kao o zastrašujućoj stvarnosti. Za autora Otkrivenja, sotona je onaj koji „vara ceo svet“ (Otkrivenje 12,9). Ali u našoj sekularnoj kulturi, đavo se ne smatra stvarnim. Često je sveden na status mita ili smešnog sujeverja. Kako delite istinu o zlu sa ljudima koji ne veruju u bukvalnog đavola?
+2. Razmislite o incidentu u svom životu u kojem ste bili žrtva obmane. Kako ste se osećali kada ste saznali da ste prevareni?
+3. U ovom dobu lažnih vesti, više ne možemo pretpostaviti da li je ono što gledamo ili čitamo uvek stvarno. Za mnoge ljude zlo ne postoji. Kako se ovaj način razmišljanja može smatrati obmanom?
+4. Koje su etičke posledice u odbijanja suočavanja sa stvarnošću o postojanja zla?
+5. Navedite primere ljudi koji su počinili ubistvo zato što su izgubili osećaj za zlo.
+
+**Napetost unutar istine (pročitajte tekst Propovednik 7,18).**
+
+Razmotrite sledeću priču: čovek je došao kod sudije i izrazio mišljenje da je život lep. Sudija je odgovorio: „U pravu ste“. Druga osoba je tvrdila da je, naprotiv, život loš. Sudija je odgovorio: „U pravu ste“. Zatim je treća osoba koja je prisustvovala toj diskusiji ustala i viknula na sudiju: „Kako mogu oboje biti u pravu?“ Sudija je, osmehujući se, odgovorio: „I vi ste u pravu!“ Pronađite, u svetu fizike, u životu i u Bibliji, slučajeve koji ilustruju ideju da istina podrazumeva „napetost“ između suprotnosti.
